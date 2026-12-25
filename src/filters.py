@@ -275,6 +275,12 @@ def evaluate_job_for_profile(job: Job, profile: dict[str, Any]) -> MatchResult:
     if excl_lang:
         return MatchResult(matched=False, profile_id=profile_id, reason=f"excluded_language:{excl_lang}")
 
+    # 2.5. Global title exclusions (apply across all role groups)
+    global_excl = profile.get("exclude_title", []) or []
+    global_hit = next((kw for kw in global_excl if phrase_in_text(kw, title_clean)), None)
+    if global_hit:
+        return MatchResult(matched=False, profile_id=profile_id, reason=f"excluded_title:{global_hit}")
+
     # 3. Role group matching (ordered — first matching group wins, e.g. Data Center before IT Support!)
     matched_group: dict[str, Any] | None = None
     matched_role_terms: list[str] = []

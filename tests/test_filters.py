@@ -172,6 +172,61 @@ class TestJobRadarFilters(unittest.TestCase):
         )
         self.assertEqual(infer_workmode(job), "remote")
 
+    def test_datacenter_mep_electrical_hvac_and_database_roles_excluded(self) -> None:
+        noisy_titles = [
+            "Lead Engineer Electrical Low Voltage (Data Center)",
+            "Senior Electrical Extra Low Voltage Engineer (Data Center TSG)",
+            "Principal HVAC Engineer (Data Center)",
+            "Electric Systems Technician - Data Center",
+            "PostgreSQL Database Support Engineer - EMEA (Remote)",
+            "MongoDB Database Support Engineer (Remote)",
+            "Database Support Engineer (EMEA)",
+        ]
+        for title in noisy_titles:
+            job = Job(
+                title=title,
+                company="TestCorp",
+                location="Bucharest, Romania",
+                url=f"https://example.com/{abs(hash(title))}",
+                source="test",
+                workmode="hybrid",
+            )
+            res = evaluate_job_for_profile(job, self.profile)
+            self.assertFalse(res.matched, f"Expected '{title}' to be excluded, got {res}")
+
+    def test_state_reconcile_prunes_newly_excluded_jobs_and_keeps_valid_ones(self) -> None:
+        import tempfile
+        from src.state import StateStore
+
+        with tempfile.TemporaryDirectory() as tmp:
+            store = StateStore(path=Path(tmp) / "state.json")
+            valid_job = Job(
+                title="Technical Support Engineer",
+                company="Bitdefender",
+                location="Bucharest",
+                url="https://example.com/valid",
+                source="greenhouse:scbitdefendersrl",
+            )
+            valid_job.profile_matches = {"personal": {"score": 70}}
+            noisy_job = Job(
+                title="Principal HVAC Engineer (Data Center)",
+                company="AECOM",
+                location="Bucharest",
+                url="https://example.com/hvac",
+                source="smartrecruiters:AECOM2",
+            )
+            noisy_job.profile_matches = {"personal": {"score": 90}}
+
+            store.upsert_job(valid_job)
+            store.upsert_job(noisy_job)
+            store.mark_notified(valid_job.fingerprint, "personal")
+
+            removed = store.reconcile_profiles([self.profile], evaluate_job_for_profile)
+            self.assertEqual(removed, 1)
+            self.assertIn(valid_job.fingerprint, store.data["jobs"])
+            self.assertNotIn(noisy_job.fingerprint, store.data["jobs"])
+            self.assertTrue(store.is_notified(valid_job.fingerprint, "personal"))
+
 
 if __name__ == "__main__":
     unittest.main()

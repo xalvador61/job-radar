@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T21:06:28Z",
-  "total_jobs": 24,
+  "generated_at": "2026-12-25T21:15:38Z",
+  "total_jobs": 17,
   "profiles": [
     {
       "id": "personal",
@@ -96,48 +96,13 @@
     {
       "name": "ATS (workday)",
       "kind": "ats",
-      "status": "partial",
-      "fetched": 131,
+      "status": "ok",
+      "fetched": 177,
       "companies": 6,
-      "errors": 2
+      "errors": 0
     }
   ],
   "jobs": [
-    {
-      "id": "aa3d5511417bedd3",
-      "title": "MongoDB Database Support Engineer (Remote)",
-      "company": "Percona",
-      "location": "Americas, Madrid, Bucharest, Sao Paulo, Buenos Aires, Rome, Zagreb, Mexico City, Warsaw, Lisbon, Montevideo",
-      "workmode": "remote",
-      "url": "https://jobs.ashbyhq.com/percona/412f18cf-9329-4b74-89fa-7fae7aee022f",
-      "source": "ashby:percona",
-      "sources": [
-        "ashby:percona"
-      ],
-      "posted_at": "2026-06-05T16:33:36.524+00:00",
-      "first_seen_at": "2026-12-25T20:43:01Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "If you are passionate about all things MongoDB, love helping customers succeed, and want to play a critical role in the evolution of technical support for open source databases, Percona's MongoDB Engineer position was made for you. You will serve on the front line, providing our",
-      "profiles": {
-        "personal": {
-          "score": 100,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
-          "badges": [],
-          "matched_keywords": [
-            "support engineer",
-            "linux",
-            "troubleshooting",
-            "vmware",
-            "azure",
-            "aws"
-          ],
-          "match_reason": "city_match"
-        }
-      }
-    },
     {
       "id": "bb38ba25cf3e0155",
       "title": "Tier III Service Desk Engineer",
@@ -182,126 +147,6 @@
             "ticketing"
           ],
           "match_reason": "remote_region_match"
-        }
-      }
-    },
-    {
-      "id": "06f45e653037b962",
-      "title": "Principal Extra Low Voltage Engineer (Data Center TSG)",
-      "company": "AECOM",
-      "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
-      "workmode": "hybrid",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000166914609",
-      "source": "smartrecruiters:AECOM2",
-      "sources": [
-        "smartrecruiters:AECOM2"
-      ],
-      "posted_at": "2026-12-14T10:23:12.715Z",
-      "first_seen_at": "2026-12-25T20:43:01Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "",
-      "profiles": {
-        "personal": {
-          "score": 93,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
-          "badges": [],
-          "matched_keywords": [
-            "data center"
-          ],
-          "match_reason": "city_match"
-        }
-      }
-    },
-    {
-      "id": "52ba36cf5ec59844",
-      "title": "Lead Engineer Electrical Low Voltage (Data Center)",
-      "company": "AECOM",
-      "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
-      "workmode": "hybrid",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000168247247",
-      "source": "smartrecruiters:AECOM2",
-      "sources": [
-        "smartrecruiters:AECOM2"
-      ],
-      "posted_at": "2026-12-21T14:46:37.695Z",
-      "first_seen_at": "2026-12-25T20:43:01Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "",
-      "profiles": {
-        "personal": {
-          "score": 93,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
-          "badges": [],
-          "matched_keywords": [
-            "data center"
-          ],
-          "match_reason": "city_match"
-        }
-      }
-    },
-    {
-      "id": "5f9688f9f1ee1859",
-      "title": "Senior Electrical Extra Low Voltage Engineer (Data Center TSG)",
-      "company": "AECOM",
-      "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
-      "workmode": "hybrid",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000166915339",
-      "source": "smartrecruiters:AECOM2",
-      "sources": [
-        "smartrecruiters:AECOM2"
-      ],
-      "posted_at": "2026-12-14T10:25:54.236Z",
-      "first_seen_at": "2026-12-25T20:43:01Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "",
-      "profiles": {
-        "personal": {
-          "score": 93,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
-          "badges": [],
-          "matched_keywords": [
-            "data center"
-          ],
-          "match_reason": "city_match"
-        }
-      }
-    },
-    {
-      "id": "6abacac469066f3e",
-      "title": "Principal HVAC Engineer (Data Center)",
-      "company": "AECOM",
-      "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
-      "workmode": "hybrid",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000163700904",
-      "source": "smartrecruiters:AECOM2",
-      "sources": [
-        "smartrecruiters:AECOM2"
-      ],
-      "posted_at": "2026-11-25T14:36:25.274Z",
-      "first_seen_at": "2026-12-25T20:43:01Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "",
-      "profiles": {
-        "personal": {
-          "score": 93,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
-          "badges": [],
-          "matched_keywords": [
-            "data center"
-          ],
-          "match_reason": "city_match"
         }
       }
     },
@@ -440,39 +285,6 @@
       }
     },
     {
-      "id": "2f7161b65912fff7",
-      "title": "Database Support Engineer (EMEA)",
-      "company": "Supabase",
-      "location": "Remote, EMEA",
-      "workmode": "remote",
-      "url": "https://jobs.ashbyhq.com/supabase/3889002e-536e-4046-a330-70e942b0cc96",
-      "source": "ashby:supabase",
-      "sources": [
-        "ashby:supabase"
-      ],
-      "posted_at": "2025-12-17T21:45:16.304+00:00",
-      "first_seen_at": "2026-12-25T20:43:01Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABO",
-      "profiles": {
-        "personal": {
-          "score": 82,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
-          "badges": [],
-          "matched_keywords": [
-            "support engineer",
-            "linux",
-            "troubleshooting",
-            "aws"
-          ],
-          "match_reason": "remote_region_match"
-        }
-      }
-    },
-    {
       "id": "b2ccc944cf456c7f",
       "title": "Operations Engineer",
       "company": "OneMarketData",
@@ -515,37 +327,6 @@
             "jira"
           ],
           "match_reason": "remote_region_match"
-        }
-      }
-    },
-    {
-      "id": "29b7c0468f7eb0b6",
-      "title": "PostgreSQL Database Support Engineer - EMEA (Remote)",
-      "company": "Percona",
-      "location": "EMEA, Bucharest, Dublin, UK, Warsaw, Lisbon, Frankfurt, Paris",
-      "workmode": "remote",
-      "url": "https://jobs.ashbyhq.com/percona/99ee2a07-7925-4b8e-9b3c-fb5e43cacc50",
-      "source": "ashby:percona",
-      "sources": [
-        "ashby:percona"
-      ],
-      "posted_at": "2026-07-24T09:08:01.643+00:00",
-      "first_seen_at": "2026-12-25T20:43:01Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "Percona Support is a global, elite team of engineers who love getting to the bottom of weird and interesting database behaviour. We understand our customers’ business needs and the nuances of their technical environments. This allows us to help our customers see the big picture a",
-      "profiles": {
-        "personal": {
-          "score": 75,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
-          "badges": [],
-          "matched_keywords": [
-            "support engineer",
-            "linux"
-          ],
-          "match_reason": "city_match"
         }
       }
     },
@@ -737,15 +518,15 @@
       "excerpt": "R31469",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "it asset management"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "match_reason": "city_match"
         }
       }
     },

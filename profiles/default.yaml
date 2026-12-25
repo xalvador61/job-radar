@@ -126,6 +126,45 @@ languages:
         - espanol
         - castellano
 
+# Excluderi globale din titlu (se aplica peste TOATE categoriile: Data Center + IT Support)
+exclude_title:
+  # Constructii / MEP / electrice / HVAC (non-IT Data Center)
+  - electric
+  - electrical
+  - electrician
+  - electromecanic
+  - electrotehnic
+  - hvac
+  - low voltage
+  - extra low voltage
+  - high voltage
+  - medium voltage
+  - mechanical
+  - mep
+  - plumbing
+  - fire detection
+  - fire suppression
+  - fire suppresion
+  - fire alarm
+  - substation
+  - switchgear
+  - chiller
+  - generator
+  - commissioning
+  - bms
+  # Roluri specializate DBA / baze de date
+  - postgresql
+  - postgres
+  - mongodb
+  - mysql
+  - mariadb
+  - oracle db
+  - oracle database
+  - database support
+  - database engineer
+  - database administrator
+  - dba
+
 # Grupuri de reguli — permite niveluri diferite de senioritate per tip de rol!
 role_groups:
   - id: datacenter
@@ -176,11 +215,6 @@ role_groups:
       - architect
       - quantity surveyor
       - real estate
-      - plumbing
-      - fire detection
-      - fire suppression
-      - fire suppresion
-      - fire alarm
       - program planner
       - intern
       - internship
@@ -318,8 +352,8 @@ search_queries:
     - { keywords: "Technical Support Spanish", location: "Bucharest" }
     - { keywords: "NOC Technician", location: "Bucharest" }
   jsearch:
-    # Ruleaza automat maxim o data la 4 ore ca sa ramana 100% in limita gratuita RapidAPI (~180 req/luna)
-    interval_hours: 4
+    # 2 query-uri o data la 8 ore = max 180 req/luna (ramane 100% in limita gratuita de 200 req/luna)
+    interval_hours: 8
     queries:
       - "IT Support OR Service Desk OR Helpdesk in Bucharest Romania"
       - "Data Center Technician OR Data Center Engineer OR NOC in Bucharest Romania"

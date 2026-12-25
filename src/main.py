@@ -62,7 +62,7 @@ def collect_queries(profiles: list[dict[str, Any]]) -> tuple[list[str], list[dic
     peviitor_q: list[str] = []
     jooble_q: list[dict[str, str]] = []
     jsearch_q: list[str] = []
-    jsearch_interval = 4.0
+    jsearch_interval: float | None = None
 
     for prof in profiles:
         sq = prof.get("search_queries", {}) or {}
@@ -72,7 +72,11 @@ def collect_queries(profiles: list[dict[str, Any]]) -> tuple[list[str], list[dic
         if isinstance(js_cfg, dict):
             jsearch_q.extend(js_cfg.get("queries") or [])
             if js_cfg.get("interval_hours"):
-                jsearch_interval = min(jsearch_interval, float(js_cfg["interval_hours"]))
+                val = float(js_cfg["interval_hours"])
+                jsearch_interval = val if jsearch_interval is None else min(jsearch_interval, val)
+
+    if jsearch_interval is None:
+        jsearch_interval = 8.0
 
     peviitor_q = list(dict.fromkeys(peviitor_q))
     jsearch_q = list(dict.fromkeys(jsearch_q))
@@ -160,6 +164,10 @@ def run_scan(
         is_new, _ = state.upsert_job(job)
         if is_new:
             new_count += 1
+
+    reconciled_removed = state.reconcile_profiles(profiles, evaluate_job_for_profile)
+    if reconciled_removed:
+        print(f"[INFO] Pruned {reconciled_removed} stored job(s) that no longer match updated profile filters.")
 
     print(f"[INFO] Matched: {len(matched_jobs)} currently open ({new_count} brand-new in state).")
 

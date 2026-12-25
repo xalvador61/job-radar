@@ -3,23 +3,62 @@ from __future__ import annotations
 import os
 from typing import Any
 
+import requests
+
 from ..models import Job
 from ..state import StateStore
 from .base import make_session, safe_get_json, strip_html
 
 
-JSEARCH_URL = "https://jsearch.p.rapidapi.com/search"
+OPENWEB_NINJA_URL = "https://api.openwebninja.com/jsearch/search"
+RAPIDAPI_JSEARCH_URL = "https://jsearch.p.rapidapi.com/search"
+
+
+def _query_jsearch(
+    session: requests.Session,
+    api_key: str,
+    params: dict[str, str],
+) -> Any:
+    """Support both OpenWeb Ninja direct keys (x-api-key) and RapidAPI keys (x-rapidapi-key)."""
+    # OpenWeb Ninja direct keys start with 'ak_'; RapidAPI keys are 50-char keys often containing 'msh'
+    prefer_openweb = api_key.startswith("ak_")
+
+    routes = (
+        [
+            (OPENWEB_NINJA_URL, {"x-api-key": api_key}),
+            (RAPIDAPI_JSEARCH_URL, {"x-rapidapi-key": api_key, "x-rapidapi-host": "jsearch.p.rapidapi.com"}),
+        ]
+        if prefer_openweb
+        else [
+            (RAPIDAPI_JSEARCH_URL, {"x-rapidapi-key": api_key, "x-rapidapi-host": "jsearch.p.rapidapi.com"}),
+            (OPENWEB_NINJA_URL, {"x-api-key": api_key}),
+        ]
+    )
+
+    last_exc: Exception | None = None
+    for idx, (url, headers) in enumerate(routes):
+        try:
+            return safe_get_json(session, url, params=params, headers=headers, timeout=15)
+        except requests.HTTPError as exc:
+            last_exc = exc
+            status = exc.response.status_code if exc.response is not None else None
+            if idx == 0 and status in (401, 403):
+                continue
+            raise
+    if last_exc:
+        raise last_exc
+    return {}
 
 
 def fetch_jsearch(
     queries: list[str],
     state: StateStore,
-    interval_hours: float = 4.0,
+    interval_hours: float = 8.0,
 ) -> tuple[list[Job], dict[str, Any]]:
-    """Fetch Google for Jobs listings via RapidAPI JSearch when JSEARCH_API_KEY is configured.
+    """Fetch Google for Jobs listings via JSearch (OpenWeb Ninja or RapidAPI).
 
     Automatically throttled by interval_hours so 24/7 cron scans stay comfortably inside
-    the RapidAPI free tier (~200 requests/month).
+    the free tier (200 requests/month hard limit).
     """
     api_key = (os.environ.get("JSEARCH_API_KEY") or "").strip()
     if not api_key:
@@ -50,19 +89,15 @@ def fetch_jsearch(
         }
 
     session = make_session()
-    headers = {
-        "x-rapidapi-key": api_key,
-        "x-rapidapi-host": "jsearch.p.rapidapi.com",
-    }
     jobs: list[Job] = []
     seen_urls: set[str] = set()
     errors = 0
 
     for query in queries:
         try:
-            data = safe_get_json(
+            data = _query_jsearch(
                 session,
-                JSEARCH_URL,
+                api_key,
                 params={
                     "query": query,
                     "page": "1",
@@ -70,8 +105,6 @@ def fetch_jsearch(
                     "date_posted": "3days",
                     "country": "ro",
                 },
-                headers=headers,
-                timeout=15,
             )
         except Exception as exc:
             errors += 1

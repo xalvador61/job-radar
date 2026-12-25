@@ -142,6 +142,47 @@ class StateStore:
             del jobs_map[job_id]
         return len(to_delete)
 
+    def reconcile_profiles(
+        self,
+        profiles: list[dict[str, Any]],
+        evaluate_fn: Any,
+    ) -> int:
+        """Re-evaluate stored jobs against current profile filters so tightened rules clean the dashboard immediately."""
+        jobs_map = self.data["jobs"]
+        removed = 0
+        to_delete: list[str] = []
+
+        for job_id, rec in jobs_map.items():
+            job = Job(
+                title=rec.get("title", ""),
+                company=rec.get("company", ""),
+                location=rec.get("location", ""),
+                url=rec.get("url", ""),
+                source=rec.get("source", ""),
+                workmode=rec.get("workmode", "unknown"),
+                description=rec.get("excerpt", ""),
+                posted_at=rec.get("posted_at"),
+                salary=rec.get("salary"),
+                tags=rec.get("tags", []),
+                fingerprint=job_id,
+                sources=rec.get("sources", []),
+            )
+            existing_profiles = rec.get("profiles", {})
+            for prof in profiles:
+                pid = str(prof["id"])
+                if pid not in existing_profiles:
+                    continue
+                res = evaluate_fn(job, prof)
+                if not res.matched:
+                    del existing_profiles[pid]
+            if not existing_profiles:
+                to_delete.append(job_id)
+
+        for job_id in to_delete:
+            del jobs_map[job_id]
+            removed += 1
+        return removed
+
     def active_jobs(self) -> list[dict[str, Any]]:
         records = list(self.data["jobs"].values())
         records.sort(

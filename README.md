@@ -43,7 +43,7 @@ Mergi în repository-ul tău pe GitHub → **Settings → Secrets and variables 
 | `TELEGRAM_BOT_TOKEN` | **Da** | De la `@BotFather` pe Telegram |
 | `TELEGRAM_CHAT_ID` | **Da** | ID-ul tău numeric de Telegram (ex. de la `@userinfobot`) |
 | `JOOBLE_API_KEY` | Opțional (recomandat) | Gratuit pe [ro.jooble.org/api/about](https://ro.jooble.org/api/about) |
-| `JSEARCH_API_KEY` | Opțional | Plan gratuit (Basic / 200 req/lună) pe RapidAPI → **JSearch** |
+| `JSEARCH_API_KEY` | Opțional | Plan gratuit (200 req/lună, fără card) pe [openwebninja.com/api/jsearch](https://www.openwebninja.com/api/jsearch) sau [RapidAPI JSearch](https://rapidapi.com/letscrape-6bRBa3QguO5/api/jsearch/pricing) |
 
 ### 3. Activează Dashboard-ul pe GitHub Pages (1 click)
 1. Mergi la **Settings → Pages**.
