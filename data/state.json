@@ -1,14 +1,18 @@
 {
-  "bootstrapped_profiles": {},
+  "bootstrapped_profiles": {
+    "personal": "2026-12-25T21:06:28Z"
+  },
   "jobs": {
     "06f45e653037b962": {
       "company": "AECOM",
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "06f45e653037b962",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-12-14T10:23:12.715Z",
       "profiles": {
         "personal": {
@@ -40,7 +44,9 @@
       "id": "0c119b0c8bcb4349",
       "last_seen_at": "2026-12-25T20:43:01Z",
       "location": "Bucharest",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "Posted 7 Days Ago",
       "profiles": {
         "personal": {
@@ -70,9 +76,11 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "160dc43b198e1b96",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Bucuresti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-12-25T13:23:30.545Z",
       "profiles": {
         "personal": {
@@ -104,9 +112,11 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "1625af15b02962bb",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Bucuresti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-12-25T13:23:30.545Z",
       "profiles": {
         "personal": {
@@ -138,9 +148,11 @@
       "excerpt": "Percona Support is a global, elite team of engineers who love getting to the bottom of weird and interesting database behaviour. We understand our customers’ business needs and the nuances of their technical environments. This allows us to help our customers see the big picture a",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "29b7c0468f7eb0b6",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "EMEA, Bucharest, Dublin, UK, Warsaw, Lisbon, Frankfurt, Paris",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-07-24T09:08:01.643+00:00",
       "profiles": {
         "personal": {
@@ -171,9 +183,11 @@
       "excerpt": "REQ-10125320",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "2c5c4f9cc57269f3",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Bucharest - Dacia One",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "Posted Yesterday",
       "profiles": {
         "personal": {
@@ -203,9 +217,11 @@
       "excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABO",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "2f7161b65912fff7",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Remote, EMEA",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2025-12-17T21:45:16.304+00:00",
       "profiles": {
         "personal": {
@@ -238,9 +254,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "52ba36cf5ec59844",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-12-21T14:46:37.695Z",
       "profiles": {
         "personal": {
@@ -270,9 +288,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5955559345c27832",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "București",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-12-25T13:00:53.209Z",
       "profiles": {
         "personal": {
@@ -304,9 +324,11 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5dc95c529cbdaced",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Remote, EMEA",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-07-31T19:04:49.027+00:00",
       "profiles": {
         "personal": {
@@ -337,9 +359,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5f9688f9f1ee1859",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-12-14T10:25:54.236Z",
       "profiles": {
         "personal": {
@@ -369,9 +393,11 @@
       "excerpt": "<p>This is a fast-paced engineering role in Linux-based software-defined infrastructure and applications, covering all layers of the stack, including bare metal, virtualization (KVM) and containerization (Docker and LXC/LXD), storage (Ceph and Linux filesystems), networking (OVS,",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "6348f25410520633",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Home based - Worldwide",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-08-05T18:23:33-04:00",
       "profiles": {
         "personal": {
@@ -405,9 +431,11 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "63cf828550e8f57b",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Remote, EMEA",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2025-05-30T20:36:32.528+00:00",
       "profiles": {
         "personal": {
@@ -438,9 +466,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "6abacac469066f3e",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-11-25T14:36:25.274Z",
       "profiles": {
         "personal": {
@@ -470,9 +500,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "a41365983c72d3c1",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "București",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-12-04T15:25:32Z",
       "profiles": {
         "personal": {
@@ -502,9 +534,11 @@
       "excerpt": "If you are passionate about all things MongoDB, love helping customers succeed, and want to play a critical role in the evolution of technical support for open source databases, Percona's MongoDB Engineer position was made for you. You will serve on the front line, providing our",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "aa3d5511417bedd3",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Americas, Madrid, Bucharest, Sao Paulo, Buenos Aires, Rome, Zagreb, Mexico City, Warsaw, Lisbon, Montevideo",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-06-05T16:33:36.524+00:00",
       "profiles": {
         "personal": {
@@ -539,9 +573,11 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ae7aea9c4fd76e7f",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Home based - Worldwide",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-08-05T18:23:33-04:00",
       "profiles": {
         "personal": {
@@ -575,9 +611,11 @@
       "excerpt": "<h2>&nbsp;</h2> <h2>About the job</h2> <p>The world’s most critical--and at risk--business applications have been neglected for far too long. Onapsis eliminates this blind spot by providing cybersecurity solutions dedicated to business-critical applications. Whether running on pr",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "afefa34356aa6bb2",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Bucharest, Bucharest, Romania",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-12-04T11:23:47-05:00",
       "profiles": {
         "personal": {
@@ -611,9 +649,11 @@
       "excerpt": "clouddevops | DevOps | Senior | Python AWS Docker Cloud Linux Airflow AWS Ansible CI/CD Cloud Confluence DevOps Docker EC2 JIRA Kubernetes Linux Perl Python Terraform English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "b2ccc944cf456c7f",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "NJ, US, Romania",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2022-11-10T00:00:00.000+02:00",
       "profiles": {
         "personal": {
@@ -659,9 +699,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "b973e287e2dd23e7",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "București",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-12-25T13:02:51.331Z",
       "profiles": {
         "personal": {
@@ -692,9 +734,11 @@
       "excerpt": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 S",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "bb38ba25cf3e0155",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Worldwide",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-12-07T01:10:52",
       "profiles": {
         "personal": {
@@ -741,9 +785,11 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "c88b801fc21a4ee2",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Home based - Worldwide",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-08-05T18:23:33-04:00",
       "profiles": {
         "personal": {
@@ -775,9 +821,11 @@
       "excerpt": "support | Support | Regular | API PHP CSS HTML5 Linux Support JavaScript Linux Marketing MongoDB PHP Web Vue API CSS HTML5 English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "f25f07932e65ba53",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Bucuresti, Romania",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2025-11-12T00:00:00.000+02:00",
       "profiles": {
         "personal": {
@@ -821,9 +869,11 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ff2d33c4e7756864",
-      "last_seen_at": "2026-12-25T20:43:01Z",
+      "last_seen_at": "2026-12-25T21:06:25Z",
       "location": "Home based - Worldwide",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "personal"
+      ],
       "posted_at": "2026-08-05T18:23:33-04:00",
       "profiles": {
         "personal": {
@@ -851,7 +901,7 @@
       "workmode": "remote"
     }
   },
-  "last_scan_at": "2026-12-25T20:43:01Z",
+  "last_scan_at": "2026-12-25T21:06:28Z",
   "source_last_run": {},
   "version": 1
 }
