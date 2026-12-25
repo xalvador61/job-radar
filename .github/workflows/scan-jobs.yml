@@ -1,0 +1,93 @@
+name: Job Radar Scan (24/7)
+
+on:
+  schedule:
+    # Ruleaza 24/7 la fiecare 20 de minute (alerta cat mai rapida!)
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (afiseaza mesajele in logs fara sa trimita pe Telegram)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: job-radar-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Job Radar scanner
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+          JSEARCH_API_KEY: ${{ secrets.JSEARCH_API_KEY }}
+          DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python -m src.main --dry-run --no-save
+          else
+            python -m src.main
+          fi
+
+      - name: Commit updated state and dashboard data (only when changed)
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          # Avoid noisy commits if only generated_at/last_scan_at timestamps changed without new/updated jobs
+          python - << 'EOF'
+          import json, subprocess, sys
+
+          def changed_jobs():
+              try:
+                  old_raw = subprocess.check_output(["git", "show", "HEAD:docs/data/jobs.json"], text=True)
+                  old_data = json.loads(old_raw)
+              except Exception:
+                  return True
+              new_data = json.load(open("docs/data/jobs.json", encoding="utf-8"))
+              if [j["id"] for j in old_data.get("jobs", [])] != [j["id"] for j in new_data.get("jobs", [])]:
+                  return True
+              try:
+                  old_state = json.loads(subprocess.check_output(["git", "show", "HEAD:data/state.json"], text=True))
+                  new_state = json.load(open("data/state.json", encoding="utf-8"))
+                  if old_state.get("bootstrapped_profiles") != new_state.get("bootstrapped_profiles"):
+                      return True
+                  if old_state.get("source_last_run") != new_state.get("source_last_run"):
+                      return True
+                  old_notif = {k: v.get("notified_profiles", []) for k, v in old_state.get("jobs", {}).items()}
+                  new_notif = {k: v.get("notified_profiles", []) for k, v in new_state.get("jobs", {}).items()}
+                  if old_notif != new_notif:
+                      return True
+              except Exception:
+                  return True
+              return False
+
+          sys.exit(0 if changed_jobs() else 1)
+          EOF
+          if [ $? -eq 0 ]; then
+            git config user.name "job-radar-bot"
+            git config user.email "job-radar-bot@users.noreply.github.com"
+            git add data/state.json docs/data/jobs.json
+            git commit -m "chore(scan): update job listings & state"
+            git pull --rebase origin main || true
+            git push
+          else
+            echo "No new jobs or notification state changes; skipping commit."
+          fi

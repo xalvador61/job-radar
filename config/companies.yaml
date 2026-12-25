@@ -1,0 +1,120 @@
+# Direct company ATS boards verified for Bucharest / Romania & EMEA Remote hiring.
+# Anyone can add or remove companies here — jobs appear on ATS boards hours before aggregators!
+
+greenhouse:
+  # Major Bucharest / Romania presence
+  - slug: scbitdefendersrl
+    name: Bitdefender
+  - slug: onapsis
+    name: Onapsis
+  - slug: ionos2
+    name: IONOS (1&1)
+  - slug: xebiacee
+    name: Xebia CEE
+  # EMEA / Remote-friendly cloud, infra & security companies
+  - slug: cloudflare
+    name: Cloudflare
+  - slug: datadog
+    name: Datadog
+  - slug: stripe
+    name: Stripe
+  - slug: gitlab
+    name: GitLab
+  - slug: elastic
+    name: Elastic
+  - slug: canonical
+    name: Canonical
+  - slug: purestorage
+    name: Pure Storage
+  - slug: okta
+    name: Okta
+  - slug: twilio
+    name: Twilio
+  - slug: fastly
+    name: Fastly
+  - slug: netskope
+    name: Netskope
+  - slug: edgeconnex
+    name: EdgeConneX
+  - slug: druva
+    name: Druva
+
+smartrecruiters:
+  # Filtered directly to Romania (country=ro)
+  - slug: AECOM2
+    name: AECOM
+    country: ro
+  - slug: BoschGroup
+    name: Bosch
+    country: ro
+  - slug: Endava
+    name: Endava
+    country: ro
+  - slug: Continental
+    name: Continental
+    country: ro
+  - slug: Eurofins
+    name: Eurofins
+    country: ro
+  - slug: SAPITBusinessSysteme
+    name: SAP Romania
+    country: ro
+  - slug: Ubisoft2
+    name: Ubisoft
+    country: ro
+  - slug: Sutherland
+    name: Sutherland
+    country: ro
+  - slug: NielsenIQ
+    name: NielsenIQ
+    country: ro
+
+ashby:
+  # Bucharest hubs & EMEA remote infra/data center companies
+  - slug: uipath
+    name: UiPath
+  - slug: sophos
+    name: Sophos
+  - slug: percona
+    name: Percona
+  - slug: crusoe
+    name: Crusoe
+  - slug: supabase
+    name: Supabase
+  - slug: linear
+    name: Linear
+  - slug: posthog
+    name: PostHog
+
+workday:
+  # Verified Workday career endpoints for major Bucharest IT / Service Desk employers
+  - host: soti.wd3.myworkdayjobs.com
+    tenant: soti
+    site: Careers
+    name: SOTI
+    search_text: Bucharest
+  - host: flsmidth.wd3.myworkdayjobs.com
+    tenant: flsmidth
+    site: FLS_Global
+    name: FLSmidth
+    search_text: Bucharest
+  - host: ing.wd3.myworkdayjobs.com
+    tenant: ing
+    site: ICSGBLCOR
+    name: ING Hubs Romania
+    search_text: Bucharest
+  - host: lseg.wd3.myworkdayjobs.com
+    tenant: lseg
+    site: Careers
+    name: LSEG
+    search_text: Bucharest
+  - host: nxp.myworkdayjobs.com
+    tenant: nxp
+    site: careers
+    name: NXP Semiconductors
+    search_text: Bucharest
+  - host: genpact.wd108.myworkdayjobs.com
+    tenant: genpact
+    site: External_Careers
+    name: Genpact
+    search_text: Bucharest

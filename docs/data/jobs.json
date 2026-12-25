@@ -1,0 +1,908 @@
+{
+  "generated_at": "2026-12-25T20:43:01Z",
+  "total_jobs": 24,
+  "profiles": [
+    {
+      "id": "personal",
+      "name": "IT Support & Data Center — Bucuresti",
+      "role_groups": [
+        {
+          "id": "datacenter",
+          "label": "Data Center & Infra Ops",
+          "emoji": "🏢"
+        },
+        {
+          "id": "it_support",
+          "label": "IT Support & Service Desk",
+          "emoji": "🛠️"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "peviitor.ro",
+      "kind": "public_api",
+      "status": "ok",
+      "fetched": 89,
+      "errors": 1
+    },
+    {
+      "name": "devjob.ro",
+      "kind": "public_api",
+      "status": "ok",
+      "fetched": 134,
+      "errors": 0
+    },
+    {
+      "name": "remotive.com",
+      "kind": "remote_board",
+      "status": "ok",
+      "fetched": 12,
+      "errors": 0
+    },
+    {
+      "name": "himalayas.app",
+      "kind": "remote_board",
+      "status": "ok",
+      "fetched": 20,
+      "errors": 0
+    },
+    {
+      "name": "jobicy.com",
+      "kind": "remote_board",
+      "status": "ok",
+      "fetched": 100,
+      "errors": 0
+    },
+    {
+      "name": "jooble.org (RO)",
+      "kind": "optional_api",
+      "status": "skipped (no JOOBLE_API_KEY)",
+      "fetched": 0,
+      "errors": 0
+    },
+    {
+      "name": "jsearch (Google Jobs)",
+      "kind": "optional_api",
+      "status": "skipped (no JSEARCH_API_KEY)",
+      "fetched": 0,
+      "errors": 0
+    },
+    {
+      "name": "ATS (greenhouse)",
+      "kind": "ats",
+      "status": "ok",
+      "fetched": 3811,
+      "companies": 17,
+      "errors": 0
+    },
+    {
+      "name": "ATS (smartrecruiters)",
+      "kind": "ats",
+      "status": "ok",
+      "fetched": 321,
+      "companies": 9,
+      "errors": 0
+    },
+    {
+      "name": "ATS (ashby)",
+      "kind": "ats",
+      "status": "ok",
+      "fetched": 581,
+      "companies": 7,
+      "errors": 0
+    },
+    {
+      "name": "ATS (workday)",
+      "kind": "ats",
+      "status": "ok",
+      "fetched": 177,
+      "companies": 6,
+      "errors": 0
+    }
+  ],
+  "jobs": [
+    {
+      "id": "bb38ba25cf3e0155",
+      "title": "Tier III Service Desk Engineer",
+      "company": "Unio Digital",
+      "location": "Worldwide",
+      "workmode": "remote",
+      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "source": "remotive.com",
+      "sources": [
+        "remotive.com"
+      ],
+      "posted_at": "2026-12-07T01:10:52",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [
+        "azure",
+        "cisco",
+        "security",
+        "video",
+        "documentation",
+        "hardware",
+        "helpdesk",
+        "onboarding",
+        "MSP",
+        "ticketing"
+      ],
+      "excerpt": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 S",
+      "profiles": {
+        "personal": {
+          "score": 100,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "service desk",
+            "networking",
+            "cisco",
+            "hardware",
+            "cabling",
+            "azure",
+            "ticketing"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
+    {
+      "id": "aa3d5511417bedd3",
+      "title": "MongoDB Database Support Engineer (Remote)",
+      "company": "Percona",
+      "location": "Americas, Madrid, Bucharest, Sao Paulo, Buenos Aires, Rome, Zagreb, Mexico City, Warsaw, Lisbon, Montevideo",
+      "workmode": "remote",
+      "url": "https://jobs.ashbyhq.com/percona/412f18cf-9329-4b74-89fa-7fae7aee022f",
+      "source": "ashby:percona",
+      "sources": [
+        "ashby:percona"
+      ],
+      "posted_at": "2026-06-05T16:33:36.524+00:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "If you are passionate about all things MongoDB, love helping customers succeed, and want to play a critical role in the evolution of technical support for open source databases, Percona's MongoDB Engineer position was made for you. You will serve on the front line, providing our",
+      "profiles": {
+        "personal": {
+          "score": 100,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux",
+            "troubleshooting",
+            "vmware",
+            "azure",
+            "aws"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "52ba36cf5ec59844",
+      "title": "Lead Engineer Electrical Low Voltage (Data Center)",
+      "company": "AECOM",
+      "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
+      "workmode": "hybrid",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000168247247",
+      "source": "smartrecruiters:AECOM2",
+      "sources": [
+        "smartrecruiters:AECOM2"
+      ],
+      "posted_at": "2026-12-21T14:46:37.695Z",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "personal": {
+          "score": 93,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "5f9688f9f1ee1859",
+      "title": "Senior Electrical Extra Low Voltage Engineer (Data Center TSG)",
+      "company": "AECOM",
+      "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
+      "workmode": "hybrid",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000166915339",
+      "source": "smartrecruiters:AECOM2",
+      "sources": [
+        "smartrecruiters:AECOM2"
+      ],
+      "posted_at": "2026-12-14T10:25:54.236Z",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "personal": {
+          "score": 93,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "06f45e653037b962",
+      "title": "Principal Extra Low Voltage Engineer (Data Center TSG)",
+      "company": "AECOM",
+      "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
+      "workmode": "hybrid",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000166914609",
+      "source": "smartrecruiters:AECOM2",
+      "sources": [
+        "smartrecruiters:AECOM2"
+      ],
+      "posted_at": "2026-12-14T10:23:12.715Z",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "personal": {
+          "score": 93,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "6abacac469066f3e",
+      "title": "Principal HVAC Engineer (Data Center)",
+      "company": "AECOM",
+      "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
+      "workmode": "hybrid",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000163700904",
+      "source": "smartrecruiters:AECOM2",
+      "sources": [
+        "smartrecruiters:AECOM2"
+      ],
+      "posted_at": "2026-11-25T14:36:25.274Z",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "personal": {
+          "score": 93,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "ae7aea9c4fd76e7f",
+      "title": "Software Support Engineer",
+      "company": "Canonical",
+      "location": "Home based - Worldwide",
+      "workmode": "remote",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/6635593",
+      "source": "greenhouse:canonical",
+      "sources": [
+        "greenhouse:canonical"
+      ],
+      "posted_at": "2026-08-05T18:23:33-04:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
+      "profiles": {
+        "personal": {
+          "score": 91,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux",
+            "networking",
+            "troubleshooting",
+            "virtualization"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
+    {
+      "id": "6348f25410520633",
+      "title": "Sustaining Operations Engineer",
+      "company": "Canonical",
+      "location": "Home based - Worldwide",
+      "workmode": "remote",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/3737190",
+      "source": "greenhouse:canonical",
+      "sources": [
+        "greenhouse:canonical"
+      ],
+      "posted_at": "2026-08-05T18:23:33-04:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "<p>This is a fast-paced engineering role in Linux-based software-defined infrastructure and applications, covering all layers of the stack, including bare metal, virtualization (KVM) and containerization (Docker and LXC/LXD), storage (Ceph and Linux filesystems), networking (OVS,",
+      "profiles": {
+        "personal": {
+          "score": 91,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "operations engineer",
+            "linux",
+            "networking",
+            "troubleshooting",
+            "virtualization"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
+    {
+      "id": "5955559345c27832",
+      "title": "technical support with spanish",
+      "company": "Randstad Romania Srl",
+      "location": "București",
+      "workmode": "unknown",
+      "url": "https://www.randstad.ro/locuri-de-munca/technical-support-with-spanish_bucuresti_5549",
+      "source": "peviitor.ro",
+      "sources": [
+        "peviitor.ro"
+      ],
+      "posted_at": "2026-12-25T13:00:53.209Z",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "personal": {
+          "score": 85,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [
+            "🇪🇸 Spaniola"
+          ],
+          "matched_keywords": [
+            "technical support"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "afefa34356aa6bb2",
+      "title": "Technical Support Specialist Level 1  - Night Shift",
+      "company": "Onapsis",
+      "location": "Bucharest, Bucharest, Romania",
+      "workmode": "unknown",
+      "url": "https://job-boards.greenhouse.io/onapsis/jobs/8926569002",
+      "source": "greenhouse:onapsis",
+      "sources": [
+        "greenhouse:onapsis"
+      ],
+      "posted_at": "2026-12-04T11:23:47-05:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "<h2>&nbsp;</h2> <h2>About the job</h2> <p>The world’s most critical--and at risk--business applications have been neglected for far too long. Onapsis eliminates this blind spot by providing cybersecurity solutions dedicated to business-critical applications. Whether running on pr",
+      "profiles": {
+        "personal": {
+          "score": 84,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support specialist",
+            "networking",
+            "troubleshooting",
+            "ticketing"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "2f7161b65912fff7",
+      "title": "Database Support Engineer (EMEA)",
+      "company": "Supabase",
+      "location": "Remote, EMEA",
+      "workmode": "remote",
+      "url": "https://jobs.ashbyhq.com/supabase/3889002e-536e-4046-a330-70e942b0cc96",
+      "source": "ashby:supabase",
+      "sources": [
+        "ashby:supabase"
+      ],
+      "posted_at": "2025-12-17T21:45:16.304+00:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABO",
+      "profiles": {
+        "personal": {
+          "score": 82,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux",
+            "troubleshooting",
+            "aws"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
+    {
+      "id": "b2ccc944cf456c7f",
+      "title": "Operations Engineer",
+      "company": "OneMarketData",
+      "location": "NJ, US, Romania",
+      "workmode": "remote",
+      "url": "https://devjob.ro/jobs/OneMarketData-Operations-Engineer",
+      "source": "devjob.ro",
+      "sources": [
+        "devjob.ro"
+      ],
+      "posted_at": "2022-11-10T00:00:00.000+02:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [
+        "Python",
+        "AWS",
+        "Docker",
+        "Cloud",
+        "Linux",
+        "Airflow",
+        "Ansible",
+        "CI/CD",
+        "Confluence",
+        "DevOps",
+        "EC2",
+        "JIRA"
+      ],
+      "excerpt": "clouddevops | DevOps | Senior | Python AWS Docker Cloud Linux Airflow AWS Ansible CI/CD Cloud Confluence DevOps Docker EC2 JIRA Kubernetes Linux Perl Python Terraform English",
+      "profiles": {
+        "personal": {
+          "score": 80,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "operations engineer",
+            "linux",
+            "aws",
+            "jira"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
+    {
+      "id": "f25f07932e65ba53",
+      "title": "Technical Support",
+      "company": "TheMarketer International SRL",
+      "location": "Bucuresti, Romania",
+      "workmode": "on-site",
+      "url": "https://devjob.ro/jobs/TheMarketer-International-SRL-Technical-Support",
+      "source": "devjob.ro",
+      "sources": [
+        "devjob.ro"
+      ],
+      "posted_at": "2025-11-12T00:00:00.000+02:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [
+        "API",
+        "PHP",
+        "CSS",
+        "HTML5",
+        "Linux",
+        "Support",
+        "JavaScript",
+        "Marketing",
+        "MongoDB",
+        "Web",
+        "Vue",
+        "English"
+      ],
+      "excerpt": "support | Support | Regular | API PHP CSS HTML5 Linux Support JavaScript Linux Marketing MongoDB PHP Web Vue API CSS HTML5 English",
+      "profiles": {
+        "personal": {
+          "score": 75,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "linux"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "ff2d33c4e7756864",
+      "title": "Cloud Support Engineer",
+      "company": "Canonical",
+      "location": "Home based - Worldwide",
+      "workmode": "remote",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/2456563",
+      "source": "greenhouse:canonical",
+      "sources": [
+        "greenhouse:canonical"
+      ],
+      "posted_at": "2026-08-05T18:23:33-04:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
+      "profiles": {
+        "personal": {
+          "score": 75,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux",
+            "ticketing"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
+    {
+      "id": "29b7c0468f7eb0b6",
+      "title": "PostgreSQL Database Support Engineer - EMEA (Remote)",
+      "company": "Percona",
+      "location": "EMEA, Bucharest, Dublin, UK, Warsaw, Lisbon, Frankfurt, Paris",
+      "workmode": "remote",
+      "url": "https://jobs.ashbyhq.com/percona/99ee2a07-7925-4b8e-9b3c-fb5e43cacc50",
+      "source": "ashby:percona",
+      "sources": [
+        "ashby:percona"
+      ],
+      "posted_at": "2026-07-24T09:08:01.643+00:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Percona Support is a global, elite team of engineers who love getting to the bottom of weird and interesting database behaviour. We understand our customers’ business needs and the nuances of their technical environments. This allows us to help our customers see the big picture a",
+      "profiles": {
+        "personal": {
+          "score": 75,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "c88b801fc21a4ee2",
+      "title": "Associate Linux Support Engineer",
+      "company": "Canonical",
+      "location": "Home based - Worldwide",
+      "workmode": "remote",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/6448444",
+      "source": "greenhouse:canonical",
+      "sources": [
+        "greenhouse:canonical"
+      ],
+      "posted_at": "2026-08-05T18:23:33-04:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
+      "profiles": {
+        "personal": {
+          "score": 70,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux support",
+            "linux"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
+    {
+      "id": "63cf828550e8f57b",
+      "title": "Support Engineer (EMEA)",
+      "company": "Supabase",
+      "location": "Remote, EMEA",
+      "workmode": "remote",
+      "url": "https://jobs.ashbyhq.com/supabase/c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+      "source": "ashby:supabase",
+      "sources": [
+        "ashby:supabase"
+      ],
+      "posted_at": "2025-05-30T20:36:32.528+00:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
+      "profiles": {
+        "personal": {
+          "score": 70,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
+    {
+      "id": "5dc95c529cbdaced",
+      "title": "Support Engineer (EMEA - Weekends)",
+      "company": "Supabase",
+      "location": "Remote, EMEA",
+      "workmode": "remote",
+      "url": "https://jobs.ashbyhq.com/supabase/590a0742-97f1-47f4-81a2-567efc939ae2",
+      "source": "ashby:supabase",
+      "sources": [
+        "ashby:supabase"
+      ],
+      "posted_at": "2026-07-31T19:04:49.027+00:00",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
+      "profiles": {
+        "personal": {
+          "score": 70,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
+    {
+      "id": "1625af15b02962bb",
+      "title": "Business Technical Support Specialist",
+      "company": "Bitdefender Srl",
+      "location": "Bucuresti",
+      "workmode": "on-site",
+      "url": "https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4908018101",
+      "source": "greenhouse:scbitdefendersrl",
+      "sources": [
+        "peviitor.ro",
+        "greenhouse:scbitdefendersrl"
+      ],
+      "posted_at": "2026-12-25T13:23:30.545Z",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
+      "profiles": {
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support specialist"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "160dc43b198e1b96",
+      "title": "Technical Support Engineer",
+      "company": "Bitdefender Srl",
+      "location": "Bucuresti",
+      "workmode": "on-site",
+      "url": "https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5036847101",
+      "source": "greenhouse:scbitdefendersrl",
+      "sources": [
+        "peviitor.ro",
+        "greenhouse:scbitdefendersrl"
+      ],
+      "posted_at": "2026-12-25T13:23:30.545Z",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
+      "profiles": {
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support engineer"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "b973e287e2dd23e7",
+      "title": "IT Support Analyst - Local IT & Support",
+      "company": "Metro Digital Romania S.R.L.",
+      "location": "București",
+      "workmode": "remote",
+      "url": "https://careers.metro.digital/job/it-support-analyst-local-it-and-support-in-soseaua-pipera-43-bucuresti-jid-34715",
+      "source": "peviitor.ro",
+      "sources": [
+        "peviitor.ro"
+      ],
+      "posted_at": "2026-12-25T13:02:51.331Z",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it support",
+            "support analyst"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "a41365983c72d3c1",
+      "title": "OPERATOR SUPORT TEHNIC PENTRU SERVICII DE COMUNICATII ELECTRONICE",
+      "company": "Gts Telecom Srl",
+      "location": "București",
+      "workmode": "hybrid",
+      "url": "https://mediere.anofm.ro/app/module/mediere/job/3445669",
+      "source": "peviitor.ro",
+      "sources": [
+        "peviitor.ro"
+      ],
+      "posted_at": "2026-12-04T15:25:32Z",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "suport tehnic"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "0c119b0c8bcb4349",
+      "title": "IT Asset Management Analyst",
+      "company": "FLSmidth",
+      "location": "Bucharest",
+      "workmode": "unknown",
+      "url": "https://flsmidth.wd3.myworkdayjobs.com/FLS_Global/job/Bucharest/IT-Asset-Management-Analyst_R31469",
+      "source": "workday:flsmidth",
+      "sources": [
+        "workday:flsmidth"
+      ],
+      "posted_at": "Posted 7 Days Ago",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "R31469",
+      "profiles": {
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it asset management"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "2c5c4f9cc57269f3",
+      "title": "Operations Engineer @ING Hubs Romania",
+      "company": "ING Hubs Romania",
+      "location": "Bucharest - Dacia One",
+      "workmode": "unknown",
+      "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Bucharest---Dacia-One/Operations-Engineer--ING-Hubs-Romania_REQ-10125320",
+      "source": "workday:ing",
+      "sources": [
+        "workday:ing"
+      ],
+      "posted_at": "Posted Yesterday",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "REQ-10125320",
+      "profiles": {
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "operations engineer"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    }
+  ]
+}

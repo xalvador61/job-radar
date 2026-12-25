@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Job Radar · București & Remote</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <h1>Job Radar</h1>
+          <p class="subtitle" id="profile-subtitle">IT Support &amp; Data Center · București + Remote</p>
+        </div>
+      </div>
+      <div class="topbar-meta">
+        <span class="meta-pill" id="last-scan">Se încarcă...</span>
+        <select id="profile-select" class="select-control hidden" aria-label="Profil"></select>
+        <button id="btn-sources" class="btn-ghost" type="button">Surse</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="sources-panel" class="sources-panel hidden" aria-label="Status surse">
+      <div class="sources-header">
+        <h2>Surse monitorizate</h2>
+        <span class="muted">Actualizare automată 24/7 prin GitHub Actions</span>
+      </div>
+      <div id="sources-grid" class="sources-grid"></div>
+    </section>
+
+    <section class="stats-grid" aria-label="Statistici">
+      <button class="stat-card" data-quick="all" type="button">
+        <span class="stat-label">Joburi potrivite</span>
+        <span class="stat-value" id="stat-total">0</span>
+      </button>
+      <button class="stat-card" data-quick="fresh" type="button">
+        <span class="stat-label">Noi (ultimele 24h)</span>
+        <span class="stat-value accent-emerald" id="stat-fresh">0</span>
+      </button>
+      <button class="stat-card" data-quick="datacenter" type="button">
+        <span class="stat-label">🏢 Data Center &amp; NOC</span>
+        <span class="stat-value accent-indigo" id="stat-dc">0</span>
+      </button>
+      <button class="stat-card" data-quick="spanish" type="button">
+        <span class="stat-label">🇪🇸 Bonus Spaniolă</span>
+        <span class="stat-value accent-amber" id="stat-spanish">0</span>
+      </button>
+    </section>
+
+    <section class="controls-card" aria-label="Filtre">
+      <div class="search-row">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Caută după titlu, companie, skill (ex: Linux, NOC, Spanish, Bitdefender)..."
+          autocomplete="off"
+        />
+        <select id="sort-select" class="select-control" aria-label="Sortare">
+          <option value="newest">Cele mai noi</option>
+          <option value="score">Cel mai mare scor</option>
+          <option value="company">Companie (A-Z)</option>
+        </select>
+      </div>
+
+      <div class="filter-rows">
+        <div class="filter-group" id="status-filters">
+          <span class="filter-label">Status:</span>
+          <button class="chip active" data-status="active" type="button">Active</button>
+          <button class="chip" data-status="saved" type="button">⭐ Salvate</button>
+          <button class="chip" data-status="applied" type="button">✅ Aplicate</button>
+          <button class="chip" data-status="hidden" type="button">🚫 Ascunse</button>
+        </div>
+
+        <div class="filter-group" id="group-filters">
+          <span class="filter-label">Categorie:</span>
+          <button class="chip active" data-group="all" type="button">Toate</button>
+          <button class="chip" data-group="datacenter" type="button">🏢 Data Center</button>
+          <button class="chip" data-group="it_support" type="button">🛠️ IT Support</button>
+        </div>
+
+        <div class="filter-group" id="workmode-filters">
+          <span class="filter-label">Mod lucru:</span>
+          <button class="chip active" data-wm="all" type="button">Toate</button>
+          <button class="chip" data-wm="on-site" type="button">On-site</button>
+          <button class="chip" data-wm="hybrid" type="button">Hybrid</button>
+          <button class="chip" data-wm="remote" type="button">Remote</button>
+        </div>
+
+        <div class="filter-group">
+          <button class="chip" id="chip-spanish" type="button">🇪🇸 Doar cu Spaniolă</button>
+          <button class="chip" id="chip-fresh" type="button">⚡ Doar noi (&lt;24h)</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="results-bar">
+      <span id="results-count" class="muted">Se încarcă joburile...</span>
+      <div class="tracker-actions">
+        <button id="btn-export" class="btn-link" type="button">Exportă statusuri</button>
+        <label class="btn-link" for="import-file">Importă</label>
+        <input id="import-file" type="file" accept="application/json" class="hidden" />
+      </div>
+    </div>
+
+    <section id="jobs-list" class="jobs-list" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer container">
+    <span>Job Radar · Alerte instant 24/7 pe Telegram + Dashboard static GitHub Pages</span>
+    <span>Statusurile (Salvat / Aplicat / Ascuns) se păstrează local în browser.</span>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

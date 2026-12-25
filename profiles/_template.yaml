@@ -1,0 +1,75 @@
+# Template de profil pentru prieteni!
+# 1. Copiaza acest fisier ca profiles/<numele_tau>.yaml (fara "_" la inceput!)
+# 2. Modifica enabled: true, orasele, rolurile si limbile tale
+# 3. Adauga secretul TELEGRAM_CHAT_ID_<NUME> in GitHub Repo -> Settings -> Secrets -> Actions
+
+id: template_friend
+name: "Exemplu Profil Prieten"
+enabled: false
+
+telegram:
+  chat_id_env: TELEGRAM_CHAT_ID_FRIEND
+  max_alerts_per_run: 10
+
+location:
+  cities:
+    - bucharest
+    - bucuresti
+    - bucurești
+  include_remote: true
+  include_hybrid: true
+  remote_allowed_regions:
+    - romania
+    - românia
+    - emea
+    - europe
+    - worldwide
+    - global
+    - anywhere
+  remote_blocked_regions:
+    - us only
+    - united states
+    - uk only
+    - canada only
+    - india
+
+languages:
+  exclude:
+    - german
+    - deutsch
+    - dutch
+    - french
+    - italian
+  bonus: []
+
+role_groups:
+  - id: main_role
+    label: "Rol Principal"
+    emoji: "💼"
+    base_score: 60
+    include_title:
+      - qa engineer
+      - software tester
+      - automation tester
+    exclude_title:
+      - senior
+      - lead
+      - manager
+      - director
+      - intern
+
+boost_keywords:
+  - { keyword: "python", points: 10 }
+  - { keyword: "playwright", points: 12 }
+  - { keyword: "cypress", points: 10 }
+
+search_queries:
+  peviitor:
+    - "qa"
+    - "tester"
+  jooble:
+    - { keywords: "QA Engineer", location: "Bucharest" }
+  jsearch:
+    interval_hours: 6
+    queries:
+      - "QA Engineer OR Software Tester in Bucharest Romania"
