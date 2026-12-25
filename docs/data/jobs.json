@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T21:34:39Z",
-  "total_jobs": 46,
+  "generated_at": "2026-12-25T21:37:21Z",
+  "total_jobs": 50,
   "profiles": [
     {
       "id": "personal",
@@ -63,11 +63,11 @@
       "errors": 0
     },
     {
-      "name": "jsearch (Google Jobs)",
+      "name": "jsearch (openwebninja:v2)",
       "kind": "optional_api",
-      "status": "error",
-      "fetched": 0,
-      "errors": 2
+      "status": "ok",
+      "fetched": 20,
+      "errors": 0
     },
     {
       "name": "ATS (greenhouse)",
@@ -103,6 +103,129 @@
     }
   ],
   "jobs": [
+    {
+      "id": "e7336291ccacf740",
+      "title": "Senior System Engineer for Mission Critical Systems",
+      "company": "Rohde & Schwarz",
+      "location": "Bucharest, Bucharest, Romania",
+      "workmode": "unknown",
+      "url": "https://ro.linkedin.com/jobs/view/senior-system-engineer-for-mission-critical-systems-at-rohde-schwarz-4502974125",
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "posted_at": "2026-12-23T21:00:00.000Z",
+      "first_seen_at": "2026-12-25T21:37:19Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Build the technologies that keep the world connected and safe. At Rohde & Schwarz, 15,000+ colleagues across 70+ countries carry forward 90+ years of independent, family-owned innovation. Combining deep engineering expertise with high vertical integration, we develop advanced sof",
+      "profiles": {
+        "personal": {
+          "score": 100,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "mission critical",
+            "linux",
+            "cisco",
+            "hardware"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "b1011f66f496aca1",
+      "title": "Desktop Operations Engineer",
+      "company": "ThunderSoft",
+      "location": "Bucharest, Romania",
+      "workmode": "unknown",
+      "url": "https://ro.linkedin.com/jobs/view/desktop-operations-engineer-at-thundersoft-4504640124",
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "posted_at": "2026-12-23T21:00:00.000Z",
+      "first_seen_at": "2026-12-25T21:37:19Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "operations engineer"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "3738ae1316d327b0",
+      "title": "Customer Support Analyst - Oracle Hospitality OPERA Applications Support | late shift & weekend coverage",
+      "company": "Oracle",
+      "location": "Bucharest, Bucharest, Romania",
+      "workmode": "unknown",
+      "url": "https://ro.linkedin.com/jobs/view/customer-support-analyst-oracle-hospitality-opera-applications-support-late-shift-weekend-coverage-at-oracle-4495442336",
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "posted_at": "2026-12-24T21:00:00.000Z",
+      "first_seen_at": "2026-12-25T21:37:19Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support analyst"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "5691cb55d19f8f84",
+      "title": "Client Service Desk Agent",
+      "company": "Worldline",
+      "location": "Bucharest, Bucharest, Romania",
+      "workmode": "unknown",
+      "url": "https://ro.linkedin.com/jobs/view/client-service-desk-agent-at-worldline-4506179189",
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "posted_at": "2026-12-24T21:00:00.000Z",
+      "first_seen_at": "2026-12-25T21:37:19Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "service desk"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
     {
       "id": "01f48ec88d527165",
       "title": "Senior Advisor, Data Center Cabling Project Management",
