@@ -1,5 +1,27 @@
 (() => {
   const STORAGE_KEY = "job_radar_tracker_v1";
+  const PROFILE_KEY = "job_radar_profile_v1";
+
+  function trackerKeyFor(profileId) {
+    return profileId === "personal" ? STORAGE_KEY : `${STORAGE_KEY}_${profileId}`;
+  }
+
+  function loadTracker(profileId = "personal") {
+    try {
+      const raw = localStorage.getItem(trackerKeyFor(profileId));
+      return raw ? JSON.parse(raw) : {};
+    } catch {
+      return {};
+    }
+  }
+
+  function saveTracker() {
+    try {
+      localStorage.setItem(trackerKeyFor(state.profileId), JSON.stringify(state.tracker));
+    } catch {
+      // ignore storage quota errors
+    }
+  }
 
   const state = {
     data: null,
@@ -11,24 +33,12 @@
     onlyFresh: false,
     search: "",
     sort: "newest",
-    tracker: loadTracker(),
+    tracker: loadTracker("personal"),
   };
 
-  function loadTracker() {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      return raw ? JSON.parse(raw) : {};
-    } catch {
-      return {};
-    }
-  }
-
-  function saveTracker() {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.tracker));
-    } catch {
-      // ignore storage quota errors
-    }
+  function getActiveProfile() {
+    const profiles = state.data?.profiles || [];
+    return profiles.find((p) => p.id === state.profileId) || profiles[0] || null;
   }
 
   function escapeHtml(str) {
@@ -68,6 +78,21 @@
     return state.data.jobs.filter((job) => job.profiles && job.profiles[state.profileId]);
   }
 
+  function renderGroupFilters() {
+    const container = document.getElementById("group-filters");
+    const prof = getActiveProfile();
+    const groups = prof?.role_groups || [];
+    const buttons = [
+      `<span class="filter-label">Categorie:</span>`,
+      `<button class="chip ${state.groupFilter === "all" ? "active" : ""}" data-group="all" type="button">Toate</button>`,
+      ...groups.map(
+        (g) =>
+          `<button class="chip ${state.groupFilter === g.id ? "active" : ""}" data-group="${escapeHtml(g.id)}" type="button">${escapeHtml(g.emoji || "💼")} ${escapeHtml(g.label)}</button>`
+      ),
+    ];
+    container.innerHTML = buttons.join("");
+  }
+
   function renderSources() {
     const grid = document.getElementById("sources-grid");
     const sources = state.data?.sources || [];
@@ -97,15 +122,30 @@
   function renderStats(profileJobs) {
     const visibleJobs = profileJobs.filter((j) => state.tracker[j.id] !== "hidden");
     const freshCount = visibleJobs.filter((j) => hoursSince(j.first_seen_at) <= 24).length;
-    const dcCount = visibleJobs.filter(
-      (j) => j.profiles[state.profileId]?.role_group_id === "datacenter"
+
+    const prof = getActiveProfile();
+    const primaryGroup = prof?.role_groups?.[0];
+    const primaryGroupId = primaryGroup?.id || "datacenter";
+    const groupCount = visibleJobs.filter(
+      (j) => j.profiles[state.profileId]?.role_group_id === primaryGroupId
     ).length;
     const esCount = visibleJobs.filter((j) => isSpanishJob(j.profiles[state.profileId])).length;
 
     document.getElementById("stat-total").textContent = String(visibleJobs.length);
     document.getElementById("stat-fresh").textContent = String(freshCount);
-    document.getElementById("stat-dc").textContent = String(dcCount);
+    document.getElementById("stat-dc").textContent = String(groupCount);
+    const groupLabelEl = document.getElementById("stat-group-label");
+    if (groupLabelEl && primaryGroup) {
+      groupLabelEl.textContent = `${primaryGroup.emoji || "💼"} ${primaryGroup.label}`;
+    }
     document.getElementById("stat-spanish").textContent = String(esCount);
+
+    const hasSpanish = esCount > 0 || state.profileId === "personal";
+    document.getElementById("chip-spanish").classList.toggle("hidden", !hasSpanish);
+    const spanishCard = document.getElementById("stat-card-spanish");
+    if (spanishCard) {
+      spanishCard.classList.toggle("hidden", !hasSpanish);
+    }
   }
 
   function renderJobs() {
@@ -287,8 +327,9 @@
     document.querySelectorAll(".stat-card").forEach((card) => {
       card.addEventListener("click", () => {
         const mode = card.dataset.quick;
+        const primaryGroupId = getActiveProfile()?.role_groups?.[0]?.id || "datacenter";
         state.statusFilter = "active";
-        state.groupFilter = mode === "datacenter" ? "datacenter" : "all";
+        state.groupFilter = mode === "group" ? primaryGroupId : "all";
         state.onlyFresh = mode === "fresh";
         state.onlySpanish = mode === "spanish";
 
@@ -318,10 +359,20 @@
 
     document.getElementById("profile-select").addEventListener("change", (e) => {
       state.profileId = e.target.value;
-      const prof = (state.data?.profiles || []).find((p) => p.id === state.profileId);
+      try {
+        localStorage.setItem(PROFILE_KEY, state.profileId);
+      } catch {
+        // ignore storage errors
+      }
+      state.groupFilter = "all";
+      state.onlySpanish = false;
+      state.tracker = loadTracker(state.profileId);
+      document.getElementById("chip-spanish").classList.remove("active");
+      const prof = getActiveProfile();
       if (prof) {
         document.getElementById("profile-subtitle").textContent = prof.name;
       }
+      renderGroupFilters();
       renderJobs();
     });
 
@@ -330,7 +381,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "job-radar-tracker.json";
+      a.download = `job-radar-tracker-${state.profileId}.json`;
       a.click();
       URL.revokeObjectURL(url);
     });
@@ -360,20 +411,34 @@
       state.data = await resp.json();
 
       const profiles = state.data.profiles || [];
-      if (profiles.length > 0) {
-        state.profileId = profiles[0].id;
-        document.getElementById("profile-subtitle").textContent = profiles[0].name;
+      let savedProfileId = null;
+      try {
+        savedProfileId = localStorage.getItem(PROFILE_KEY);
+      } catch {
+        savedProfileId = null;
+      }
+      const initialProfile =
+        profiles.find((p) => p.id === savedProfileId) ||
+        profiles.find((p) => p.id === "personal") ||
+        profiles[0];
+
+      if (initialProfile) {
+        state.profileId = initialProfile.id;
+        state.tracker = loadTracker(state.profileId);
+        document.getElementById("profile-subtitle").textContent = initialProfile.name;
       }
       if (profiles.length > 1) {
         const sel = document.getElementById("profile-select");
         sel.innerHTML = profiles
           .map((p) => `<option value="${escapeHtml(p.id)}">${escapeHtml(p.name)}</option>`)
           .join("");
+        sel.value = state.profileId;
         sel.classList.remove("hidden");
       }
 
       document.getElementById("last-scan").textContent =
         `Ultima scanare: ${formatRelativeTime(state.data.generated_at)}`;
+      renderGroupFilters();
       renderSources();
       renderJobs();
     } catch (err) {

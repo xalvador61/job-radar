@@ -2,7 +2,7 @@
 # Pentru prieteni: copiati profiles/_template.yaml intr-un fisier nou (ex: profiles/alex.yaml)
 
 id: personal
-name: "IT Support & Data Center — Bucuresti"
+name: "Sorin · IT Support & Data Center"
 enabled: true
 
 telegram:

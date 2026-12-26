@@ -227,6 +227,32 @@ class TestJobRadarFilters(unittest.TestCase):
             self.assertNotIn(noisy_job.fingerprint, store.data["jobs"])
             self.assertTrue(store.is_notified(valid_job.fingerprint, "personal"))
 
+    def test_ana_profile_excludes_spanish_and_matches_admin_work(self) -> None:
+        ana_profiles = load_profiles(Path(__file__).resolve().parent.parent / "profiles", only_id="ana")
+        self.assertEqual(len(ana_profiles), 1)
+        ana = ana_profiles[0]
+
+        spanish_role = Job(
+            title="Technical Support Specialist with Spanish",
+            company="Randstad",
+            location="Bucharest, Romania",
+            url="https://example.com/ana-es",
+            source="peviitor.ro",
+        )
+        admin_role = Job(
+            title="Administrative Assistant",
+            company="LocalCorp",
+            location="București, Romania",
+            url="https://example.com/ana-admin",
+            source="jooble.org",
+            workmode="hybrid",
+            description="Back office coordination, Excel reporting, ticketing.",
+        )
+        self.assertFalse(evaluate_job_for_profile(spanish_role, ana).matched)
+        res = evaluate_job_for_profile(admin_role, ana)
+        self.assertTrue(res.matched)
+        self.assertEqual(res.role_group_id, "admin_work")
+
 
 if __name__ == "__main__":
     unittest.main()

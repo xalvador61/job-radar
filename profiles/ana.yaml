@@ -1,0 +1,395 @@
+# Profil Ana — Bucuresti (on-site / hybrid) + Remote
+# Exclude inclusiv limba Spaniola si include roluri de Admin / Back Office / Operations Coordinator.
+
+id: ana
+name: "Ana · Admin & IT Support"
+enabled: true
+
+telegram:
+  # Adauga ID-ul numeric de Telegram al Anei in GitHub Secrets sub numele TELEGRAM_CHAT_ID_ANA
+  chat_id_env: TELEGRAM_CHAT_ID_ANA
+  max_alerts_per_run: 12
+
+location:
+  cities:
+    - bucharest
+    - bucuresti
+    - bucurești
+    - ilfov
+    - pipera
+    - voluntari
+    - otopeni
+  include_remote: true
+  include_hybrid: true
+  remote_allowed_regions:
+    - romania
+    - românia
+    - bucharest
+    - bucuresti
+    - bucurești
+    - emea
+    - europe
+    - european union
+    - worldwide
+    - global
+    - anywhere
+    - international
+    - cet
+    - eet
+  remote_blocked_regions:
+    - us only
+    - usa only
+    - united states
+    - north america
+    - canada only
+    - uk only
+    - united kingdom only
+    - germany only
+    - france only
+    - netherlands only
+    - spain only
+    - poland only
+    - latam
+    - apac
+    - india
+    - australia
+    - singapore
+    - brazil
+    - mexico
+    - philippines
+
+# Filtre de limbi: exclude toate limbile straine nevorbite, INCLUSIV Spaniola
+languages:
+  exclude:
+    - spanish
+    - spaniola
+    - spaniolă
+    - español
+    - espanol
+    - castellano
+    - german
+    - deutsch
+    - germana
+    - germană
+    - dutch
+    - nederlands
+    - flemish
+    - olandeza
+    - olandeză
+    - french
+    - français
+    - francais
+    - franceza
+    - franceză
+    - italian
+    - italiano
+    - italiana
+    - italiană
+    - polish
+    - polski
+    - poloneza
+    - poloneză
+    - portuguese
+    - português
+    - portugues
+    - portugheza
+    - portugheză
+    - hungarian
+    - magyar
+    - maghiara
+    - maghiară
+    - czech
+    - slovak
+    - bulgarian
+    - greek
+    - turkish
+    - swedish
+    - norwegian
+    - danish
+    - finnish
+    - arabic
+    - japanese
+    - chinese
+    - mandarin
+    - korean
+    - hebrew
+    - russian
+    - serbian
+    - croatian
+  bonus: []
+
+# Excluderi globale din titlu (constructii/MEP + DBA)
+exclude_title:
+  - electric
+  - electrical
+  - electrician
+  - electromecanic
+  - electrotehnic
+  - hvac
+  - low voltage
+  - extra low voltage
+  - high voltage
+  - medium voltage
+  - mechanical
+  - mep
+  - plumbing
+  - fire detection
+  - fire suppression
+  - fire suppresion
+  - fire alarm
+  - substation
+  - switchgear
+  - chiller
+  - generator
+  - commissioning
+  - bms
+  - postgresql
+  - postgres
+  - mongodb
+  - mysql
+  - mariadb
+  - oracle db
+  - oracle database
+  - database support
+  - database engineer
+  - database administrator
+  - dba
+
+role_groups:
+  - id: admin_work
+    label: "Admin & Operations"
+    emoji: "📋"
+    base_score: 60
+    include_title:
+      - administrative assistant
+      - administrative specialist
+      - administrative coordinator
+      - admin assistant
+      - admin specialist
+      - admin coordinator
+      - office admin
+      - office administrator
+      - office manager
+      - office coordinator
+      - back office
+      - back-office
+      - data entry
+      - operations coordinator
+      - operations assistant
+      - operations specialist
+      - project coordinator
+      - executive assistant
+      - personal assistant
+      - workplace coordinator
+      - facilities coordinator
+      - receptionist
+      - front desk
+      - secretar
+      - secretara
+      - asistent administrativ
+      - asistent manager
+      - operator introducere date
+      - document controller
+      - billing coordinator
+      - order management
+      - hr admin
+      - hr assistant
+      - hr coordinator
+      - people operations
+      - it coordinator
+      - it asset management
+    exclude_title:
+      - senior
+      - sr.
+      - sr
+      - director
+      - vp
+      - vice president
+      - head of
+      - chief
+      - intern
+      - internship
+      - working student
+      - student
+      - practica
+      - practică
+      - sales
+      - account executive
+      - business development
+      - software developer
+      - software engineer
+      - fullstack
+      - frontend
+      - backend
+
+  - id: datacenter
+    label: "Data Center & Infra Ops"
+    emoji: "🏢"
+    base_score: 65
+    include_title:
+      - data center
+      - datacenter
+      - data centre
+      - colocation
+      - critical facilities
+      - mission critical
+      - dc technician
+      - dc engineer
+      - dcops
+      - dceo
+      - dcot
+      - rack and stack
+      - server hardware
+      - hardware technician
+      - hardware engineer
+      - cabling technician
+      - fiber optic technician
+      - infrastructure technician
+      - infrastructure operations
+      - noc technician
+      - noc engineer
+      - noc specialist
+      - network operations
+    exclude_title:
+      - sales
+      - account executive
+      - account manager
+      - business development
+      - recruiter
+      - talent acquisition
+      - marketing
+      - finance
+      - legal
+      - procurement
+      - supply chain
+      - alliance manager
+      - structural
+      - bim
+      - civil engineer
+      - architect
+      - quantity surveyor
+      - real estate
+      - program planner
+      - intern
+      - internship
+      - student
+      - director
+      - vp
+      - vice president
+      - head of
+
+  - id: it_support
+    label: "IT Support & Service Desk"
+    emoji: "🛠️"
+    base_score: 55
+    include_title:
+      - it support
+      - technical support
+      - tech support
+      - helpdesk
+      - help desk
+      - service desk
+      - servicedesk
+      - desktop support
+      - workplace support
+      - end user support
+      - end-user support
+      - field support
+      - field technician
+      - onsite support
+      - on-site support
+      - it onsite
+      - it specialist
+      - it technician
+      - it analyst
+      - systems support
+      - system support
+      - infrastructure support
+      - application support
+      - l1 support
+      - l2 support
+      - tier 1 support
+      - tier 2 support
+      - level 1 support
+      - level 2 support
+      - support specialist
+      - support engineer
+      - support analyst
+      - suport tehnic
+      - suport it
+      - tehnician it
+      - junior sysadmin
+      - junior system administrator
+      - junior linux admin
+      - linux support
+      - junior network
+      - operations engineer
+      - incident response analyst
+      - it asset management
+    exclude_title:
+      - senior
+      - sr.
+      - sr
+      - lead
+      - team lead
+      - principal
+      - staff
+      - manager
+      - director
+      - head of
+      - architect
+      - vp
+      - chief
+      - kernel
+      - intern
+      - internship
+      - working student
+      - student
+      - practica
+      - practică
+      - customer care
+      - call center
+      - telemarketing
+      - sales support
+      - hr support
+      - payroll support
+      - accounting support
+      - financial support
+      - order support
+      - billing support
+      - software developer
+      - software engineer
+      - fullstack
+      - frontend
+      - backend
+
+boost_keywords:
+  - { keyword: "excel", points: 10 }
+  - { keyword: "microsoft office", points: 8 }
+  - { keyword: "servicenow", points: 8 }
+  - { keyword: "sap", points: 7 }
+  - { keyword: "jira", points: 6 }
+  - { keyword: "administrative", points: 8 }
+  - { keyword: "back office", points: 8 }
+  - { keyword: "data entry", points: 8 }
+  - { keyword: "ticketing", points: 6 }
+  - { keyword: "linux", points: 8 }
+  - { keyword: "troubleshooting", points: 6 }
+  - { keyword: "itil", points: 6 }
+
+search_queries:
+  peviitor:
+    - "admin"
+    - "administrativ"
+    - "back office"
+    - "office"
+    - "coordinator"
+  jooble:
+    - { keywords: "Administrative Assistant", location: "Bucharest" }
+    - { keywords: "Office Administrator", location: "Bucharest" }
+    - { keywords: "Back Office", location: "Bucharest" }
+    - { keywords: "Data Entry", location: "Bucharest" }
+  jsearch:
+    # Lasam gol ca sa nu depasim limita gratuita de 200 req/luna pe JSearch (folosim rezultatele deja aduse de profilul lui Sorin)
+    interval_hours: 8
+    queries: []
