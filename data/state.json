@@ -1,5 +1,6 @@
 {
   "bootstrapped_profiles": {
+    "ana": "2026-12-26T09:29:04Z",
     "personal": "2026-12-25T21:06:28Z"
   },
   "jobs": {
@@ -8,9 +9,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "0023ee30ed99de48",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "București",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-25T13:30:45.830Z",
       "profiles": {
         "ana": {
@@ -44,9 +47,11 @@
       "excerpt": "...Te căutăm! Epi TSA își mărește echipa și angajează Front Desk / Recepționer/ă. Căutăm o persoană organizată, atentă la detalii și apropiată de pacienți, care să ne ajute ca activitatea de la recepție să meargă bine în fiecare zi. Ce vei face: ➡ vei întâmpina pacienții...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "016af899a6292e03",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-12T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -76,10 +81,11 @@
       "excerpt": "...SUMMARY LeadDell Technologies is enabling the next generation of AI and HPC infrastructure at unprecedented scale. Our Data Center Cabling Project Management team leads the successful deployment of complex physical network infrastructures that support large GPU clusters...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "01f48ec88d527165",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-24T00:00:00.0000000",
       "profiles": {
@@ -122,9 +128,11 @@
       "excerpt": "...finanțare nerambursabilă: Electric-UP, Casa Verde Fotovoltaice, Start-UP Nation, Fondul de Modernizare Deschidem primul post administrativ din creșterea echipei în 2026. &##128188; Postul Cauți un job stabil într-o echipă mică, dar serioasă, unde munca ta chiar contează...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "07a4011adba251ac",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-23T06:53:11.0000000",
       "profiles": {
         "ana": {
@@ -154,10 +162,11 @@
       "excerpt": "...Job Description Summary Job Description ADMS Solutions & Support Engineer Location: Hybrid / Remote (Europe) Powering the grid requires unwavering reliability. As a Solutions & Support Engineer for our Advanced Distribution Management System (ADMS) software...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "0a78f65b40102eef",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-22T00:00:00.0000000",
       "profiles": {
@@ -199,9 +208,11 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "0aee08a050f8682b",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Home based - EMEA",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-08-05T18:23:33-04:00",
       "profiles": {
         "ana": {
@@ -265,9 +276,11 @@
       "excerpt": "...scris și vorbit); - Ai cunoștințe bune ale pachetului Microsoft Office (Word, Excel, PowerPoint, Outlook Express) și de navigare pe... ...tale: - Desfășurarea de activități de secretariat și suport administrativ pentru departamentele companiei; - Asigurarea necesarului de...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "0d1b8fe2c1e554d9",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2025-12-12T05:58:11.7570000",
       "profiles": {
         "ana": {
@@ -299,10 +312,11 @@
       "excerpt": "Junior Tehnician Suport Tehnic și Integrare Sisteme - București, Cotroceni CS Vision instalează și pune în funcțiune sisteme electronice și de rețea. Căutăm un absolvent sau o absolventă de facultate tehnică, la început de drum profesional, care vrea să învețe și să...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "0f4578515e251e7f",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-04T17:20:01.1769564+00:00",
       "profiles": {
@@ -344,10 +358,11 @@
       "excerpt": "...The Data Center Deputy Design Manager supports the Design Manager in leading the multidisciplinary design delivery for complex Data Center projects across the EC portfolio. This role coordinates design teams, ensures adherence to AECOM’s design and delivery standards,...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "1380d5f661af511e",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-16T10:26:47.2201156+00:00",
       "profiles": {
@@ -389,10 +404,11 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "160dc43b198e1b96",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucuresti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-25T13:23:30.545Z",
       "profiles": {
@@ -437,10 +453,11 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "1625af15b02962bb",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucuresti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-25T13:23:30.545Z",
       "profiles": {
@@ -555,9 +572,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "3cd9132b171f30b7",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "București",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-25T13:02:15.967Z",
       "profiles": {
         "ana": {
@@ -587,9 +606,11 @@
       "excerpt": "...Our GBS Regional Delivery Partner is looking for a Executive Assistant to join our Bucharest office. This role is temporary... ...of What You’ll Be Doing Provide high-level executive and administrative support , ensuring professionalism, discretion, and confidentiality...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "43978d43f335b4e7",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-10T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -620,10 +641,11 @@
       "excerpt": "Aera Technology is a pioneer in the growing category of Decision Intelligence Platforms and a Leader in the Gartner® Magic Quadrant™ for 2026 – the technology to digitize, augment, and automate decision-making processes with AI and machine learning. Through our AI decision...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "468bc1677610dd21",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-11-17T15:55:16.1400659+00:00",
       "profiles": {
@@ -665,9 +687,11 @@
       "excerpt": "Despre acest job MASPEX ROMANIA SRL angajează Asistent Manager în Bucuresti Sectorul 2 . Ce ne dorim de la tine Să ai studii medii sau superioare și să te descurci cu programele de birou. Să te exprimi corect și clar, atât în scris, cât și în conversații...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "4fc45b1eb8230c96",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti, Sectorul 2",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-07T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -697,10 +721,11 @@
       "excerpt": "How do we picture you? You have availability to work in shifts. You have hardware troubleshooting experience. You own specific knowledge of equipment used by GTS: Cisco, Juniper, Huawei, Alcatel. You have technical knowledge and you like to put your passion ...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "508b078acc0e05fb",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-10T13:00:17.0184140+00:00",
       "profiles": {
@@ -746,10 +771,11 @@
       "excerpt": "...third-party datacenters, in 190 countries and more than 400 locations. We deliver the work our clients order and engage independent technicians who live near those datacenters to carry out the hands-on jobs. Your contract is with RM Staffing B.V., the Reboot Monkey...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "5680dbf1071fd333",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-05T00:00:00.0000000",
       "profiles": {
@@ -825,7 +851,7 @@
       "excerpt": "Job description Ești o persoană organizată, îți place să găsești soluții și vorbești fluent limbile spaniolă și engleză? Alătură-te unei companii multinaționale de top, cu prezență în 130 de țări și peste 16.500 de angajați, specializată în soluții de igienă, curățenie...",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5955559345c27832",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "București",
       "notified_profiles": [
         "personal"
@@ -862,9 +888,11 @@
       "excerpt": "...and other departments to support daily business operations; Assist in implementing and updating pricing structures in the company... ...suppliers are accurately registered in the system; Provide administrative support for projects and initiatives, including document...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "5ae8f7d4dfc9c7e7",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-10T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -895,9 +923,11 @@
       "excerpt": "...își dezvolte o carieră în domeniul serviciilor și vânzărilor. Vei face parte dintr-o echipă care gestionează activități de Back Office, apeluri outbound și telesales în sectorul energetic . Rolul presupune atât gestionarea informațiilor și a solicitărilor în aplicațiile...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "5b69edaf7859fa54",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-11T20:11:21.6570000",
       "profiles": {
         "ana": {
@@ -927,10 +957,11 @@
       "excerpt": "...Mission We have a job opportunity for a Primary Technical Support Engineer for Romania role in our team. In this role, you will improve... ...written communication skills are required. #LI-AP What's in it for you? Possibility to work from home according to internal policy...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "5c2f914135efdaeb",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-16T08:48:40.1389976+00:00",
       "profiles": {
@@ -974,10 +1005,11 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5dc95c529cbdaced",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-07-31T19:04:49.027+00:00",
       "profiles": {
@@ -1021,10 +1053,11 @@
       "excerpt": "<p>This is a fast-paced engineering role in Linux-based software-defined infrastructure and applications, covering all layers of the stack, including bare metal, virtualization (KVM) and containerization (Docker and LXC/LXD), storage (Ceph and Linux filesystems), networking (OVS,",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "6348f25410520633",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-08-05T18:23:33-04:00",
       "profiles": {
@@ -1072,10 +1105,11 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "63cf828550e8f57b",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2025-05-30T20:36:32.528+00:00",
       "profiles": {
@@ -1119,9 +1153,11 @@
       "excerpt": "...been bringing hospitality into the world of work, always putting service and experience first. A profitable operator, Mindspace has over... ...will report directly to the Senior Community Manager. The Front Desk Associate is an integral part of our family and is the heart and.",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "66f303abeddbf0af",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-16T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -1151,9 +1187,11 @@
       "excerpt": "...Receptionist Duties skills, including answering calls, directing inquiries, and managing appointments. Solid Clerical Skills, such as data entry, record keeping, and handling basic administrative tasks. Excellent Communication abilities, with clear, professional...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "693e210cf72da6e6",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-18T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -1185,9 +1223,11 @@
       "excerpt": "Căutăm o persoana organizată, calmă și fermă în comunicare, care își dorește să lucreze într-un mediu cu standarde înalte, ritm susținut și responsabilitate reală față de experiența pacientei. Responsabilitati: Întâmpinarea pacientelor, check-in, check-out și ghidare...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "70ca90ba314e5cdc",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-05T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -1217,10 +1257,11 @@
       "excerpt": "...the energy transition through the people behind our systems. Our global IT teams keep critical services running, secure, and accessible across borders and time zones. As an L2 Transverse Support Engineer in our Identity & Access department, you play a direct role in...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "729c0a915fc11b39",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-18T00:00:00.0000000",
       "profiles": {
@@ -1262,9 +1303,11 @@
       "excerpt": "...asigurând o punte de comunicare transparentă și eficientă între acționariat, obiectivele comerciale, echipele medicale și cele administrative. Ce vei face concret: Optimizare și digitalizare: Vei identifica blocajele operaționale și vei implementa soluții digitale...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "7637fa8badba3bcc",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-16T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -1295,10 +1338,11 @@
       "excerpt": "...Job Description: Field Technician Airbus Defence and Space is one of the three Divisions of the Airbus Group and Europe’s Number 1 defence and space company. It is the world’s second largest space company and one of the top 10 defence companies globally. Airbus Defence...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "787728eb8f5e9e1d",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-11-22T08:48:35.5145284+00:00",
       "profiles": {
@@ -1340,9 +1384,11 @@
       "excerpt": "...adhesive with deadlines; Researching skills, detail-oriented and ability to be a person of action; Must be skillful in Microsoft Office package. Good to have: ~ Experience - at least 6 months in financial banking services; What you'll get in return? ~...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "7978a386a26121f9",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-11-20T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -1373,9 +1419,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8005f03d99082dfe",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Alba Iulia, Arad, Bacău, Baia Mare, Bistrița, Brașov, Brăila, București, Cluj-Napoca, Constanța, Mediaș, Oradea, Piatra Neamț, Satu-Mare, Târgu Mureș, Timișoara, Turda, Iași, Sibiu",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-25T13:28:13.375Z",
       "profiles": {
         "ana": {
@@ -1408,9 +1456,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "822bdff81b6dfaa6",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-21T12:21:51.513Z",
       "profiles": {
         "ana": {
@@ -1440,9 +1490,11 @@
       "excerpt": "Căutăm colegă pentru recepția locația de pe Strada Polonă Nr. 95-99, București, Sector 1. Dacă îți place să lucrezi cu oamenii, ești organizată, atentă la detalii și îți dorești să faci parte dintr-o ̆ ̆ ̦̆̆̆ ̦ ̆, ne-ar plăcea să te cunoaștem. Program de lucru: Part...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "85c7786a9ef0cadb",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-14T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -1472,9 +1524,11 @@
       "excerpt": "...Job Description As (Junior) Office Coordinator, you will be the person who keeps our office, our events and our team running smoothly... ..., marketing and HR support with office coordination and administrative responsibilities. You will work closely with colleagues, clients..",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "85ddabe96acdd412",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-23T08:49:11.7786449+00:00",
       "profiles": {
         "ana": {
@@ -1505,10 +1559,11 @@
       "excerpt": "...employer prides itself on delivering excellence and fostering a supportive, high-performing workplace. ✔ Work model: Hybrid ✔ Office... ...Requirements Bachelor's degree. Previous experience in technical service. Fluent in English (spoken and written) - C1 level....",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "8832790c4e29abbc",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-11-02T00:00:00.0000000",
       "profiles": {
@@ -1550,9 +1605,11 @@
       "excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABO",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8900dedd9b5d40a8",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Remote, EMEA",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-09T19:56:01.946+00:00",
       "profiles": {
         "ana": {
@@ -1582,9 +1639,11 @@
       "excerpt": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities. ROLE SUMMARY Sophos is a global leader in cybersecurity, protecting organizations of all sizes from advanced cyber threats. The Office",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8b5d355fd13cc948",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucharest, Romania",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-10-30T16:01:12.607+00:00",
       "profiles": {
         "ana": {
@@ -1614,9 +1673,11 @@
       "excerpt": "...Front Desk Receptionist (Bucharest - Băneasa) Locație: Zona Băneasa, București Te invităm să te alături echipei Băneasa Tumor... ...actualizează datele pacienților în sistem; Se ocupă de încasarea serviciilor medicale și emiterea documentelor fiscale aferente; Verifică...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8f508ab8d6676fd5",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-21T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -1647,10 +1708,11 @@
       "excerpt": "...este autonomy Un inginer bun în arhitectura retelei si intelege procesele tehnice si de fibra optica Ce vei face In rolul de Data Center Expert vei gestiona activitati de operare si mentenanta pentru echipamentele CORE asignate DataCenter, asigurand calitatea si...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "92c52d00046d2217",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-18T10:49:08.6300000",
       "profiles": {
@@ -1693,9 +1755,11 @@
       "excerpt": "...menținerea unei bune organizări a agendei medicilor Înregistrarea și actualizarea datelor pacienților în sistem Încasarea serviciilor și emiterea documentelor fiscale Oferirea de informații despre servicii, tratamente și tarife Menținerea unei comunicări eficiente...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "93a0efa92c0d3890",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-19T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -1726,10 +1790,11 @@
       "excerpt": "...cloud resource utilization. Role Overview As part of the support center for our Partner's EU Customers, we are seeking the most... ...major telecom Customers. Telecom experience is essential because it provides a foundation for understanding the technical components...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "95619c2eaf722b04",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-11-28T08:31:53.0968934+00:00",
       "profiles": {
@@ -1771,10 +1836,11 @@
       "excerpt": "...solution providers next-generation managed services, enabling them to create world-class... ...experts, we provide an elevated managed service experience for a variety of clients. At Jolera... ...high-profile issues to the Service Desk Manager for appropriate handling and rout",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "9875169352e6b08f",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-11T08:09:02.8800000",
       "profiles": {
@@ -1816,10 +1882,11 @@
       "excerpt": "...provide cutting-edge connectivity solutions and technologies to ensure a vast array of devices stay seamlessly connected. Senior NOC Engineer - Romania About the role You will protect production service availability across the Wireless Logic estate. You will...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "9f172298b3eb23e7",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-18T08:30:32.0245400+00:00",
       "profiles": {
@@ -1861,10 +1928,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "a41365983c72d3c1",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "București",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-04T15:25:32Z",
       "profiles": {
@@ -1906,10 +1974,11 @@
       "excerpt": "As a member of the Support organization, your focus is to deliver post-sales support and solutions to the Oracle customer base while serving as an advocate for customer needs. This involves resolving post-sales non-technical customer inquiries via phone and electronic means...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "a48792dd84f9b504",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-24T00:00:00.0000000",
       "profiles": {
@@ -1953,9 +2022,11 @@
       "excerpt": "...nedeterminată Modalitate selectie: Interviu Responsabilitati: Administrarea echipamentelor de mijloace fixe ale companiei, de la predare... ...mărfurilor și documentelor aferente; Activități administrative, precum gestionarea cardurilor de acces, comenzile de...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "a4c7bae64f17891a",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-12T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -1986,10 +2057,11 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ae7aea9c4fd76e7f",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-08-05T18:23:33-04:00",
       "profiles": {
@@ -2037,10 +2109,11 @@
       "excerpt": "...qualification in IT, Computer Science or a related field, or equivalent practical experience Previous experience in IT support, helpdesk or IT service operations Experience working with IT service management or ticketing platforms, ideally Ivanti Neurons for ITSM....",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "af3a85bf07f23abd",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-18T17:17:30.6227321+00:00",
       "profiles": {
@@ -2086,10 +2159,11 @@
       "excerpt": "<h2>&nbsp;</h2> <h2>About the job</h2> <p>The world’s most critical--and at risk--business applications have been neglected for far too long. Onapsis eliminates this blind spot by providing cybersecurity solutions dedicated to business-critical applications. Whether running on pr",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "afefa34356aa6bb2",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucharest, Bucharest, Romania",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-04T11:23:47-05:00",
       "profiles": {
@@ -2174,10 +2248,11 @@
       "excerpt": "clouddevops | DevOps | Senior | Python AWS Docker Cloud Linux Airflow AWS Ansible CI/CD Cloud Confluence DevOps Docker EC2 JIRA Kubernetes Linux Perl Python Terraform English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "b2ccc944cf456c7f",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "NJ, US, Romania",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2022-11-10T00:00:00.000+02:00",
       "profiles": {
@@ -2237,10 +2312,11 @@
       "excerpt": "...third-party datacenters, in 190 countries and more than 400 locations. We deliver the work our clients order and engage independent technicians who live near those datacenters to carry out the hands-on jobs. Your contract is with RM Staffing B.V., the Reboot Monkey...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "b51056b4f5201421",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Chiajna, județul Ilfov",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-03T00:00:00.0000000",
       "profiles": {
@@ -2282,10 +2358,11 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "b973e287e2dd23e7",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "București",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-25T13:02:51.331Z",
       "profiles": {
@@ -2329,10 +2406,11 @@
       "excerpt": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 S",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "bb38ba25cf3e0155",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Worldwide",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-07T01:10:52",
       "profiles": {
@@ -2392,10 +2470,11 @@
       "excerpt": "...via phone and electronic means, as well as, technical questions regarding the use of and troubleshooting for our Electronic Support Services. A primary point of contact for customers, you are responsible for facilitating customer relationships with Support and providing...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "c1c9682ef94ddf8e",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-24T00:00:00.0000000",
       "profiles": {
@@ -2439,10 +2518,11 @@
       "excerpt": "About Remote Labs SRL Remote Labs SRL is a Romanian education and training company, founded in 2019, that makes hands-on technical training available to anyone, anywhere. We connect real laboratory equipment, servers and test devices to the internet, so students, professionals...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "c524d207a5581ba8",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-11-16T18:26:36.5409429+00:00",
       "profiles": {
@@ -2486,10 +2566,11 @@
       "excerpt": "Overview Microsoft Customer and Partner Solutions-Core (MCAPS) accelerates customer outcomes and business growth. By uniting product, engineering, marketing, sales, customer success, and partners around a common customer mission, we help customers realize value faster...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "c643dbd0a4b5b224",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-19T08:47:45.5643023+00:00",
       "profiles": {
@@ -2531,10 +2612,11 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "c88b801fc21a4ee2",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-08-05T18:23:33-04:00",
       "profiles": {
@@ -2580,10 +2662,11 @@
       "excerpt": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew. We seek to ignite that passion by setting high standards, championing teamwork, and creating work-life harmony as we collectively navigate rapid growth...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "c9929bb3e9882430",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-11-16T13:02:02.1530000",
       "profiles": {
@@ -2627,10 +2710,11 @@
       "excerpt": "...Service team, you will act as a technical Center of Expertise, supporting customers, installers, service partners, and field service... ...day could look like? Let’s dive in: Provide expert technical support for residential energy storage solutions, including inverters,...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "d5e02bf07314b28d",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-11-03T13:16:29.1000000",
       "profiles": {
@@ -2672,10 +2756,11 @@
       "excerpt": "...We are looking for an experienced Data Support Engineer (L1-L2) to join a technical support team responsible for monitoring, troubleshooting... ...SQL, REST APIs, JSON, and , combined with an understanding of IT service management processes and CI/CD practices. The role...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "d7e3a89f6c3ed268",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-10T00:00:00.0000000",
       "profiles": {
@@ -2719,9 +2804,11 @@
       "excerpt": "...Despre acest job Post disponibil: Secretar Administrativ în Bucuresti Sectorul 4 . Detalii post Salariu: 4325 - 5000 RON brut (brut) Tip contract: Cu durată nedeterminată Program: Cu normă întreagă Data începerii: 2026-12-07 Domeniu: Altele...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "dc059d92ec8379ac",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti, Sectorul 4",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-11T11:02:21.3930000",
       "profiles": {
         "ana": {
@@ -2788,10 +2875,11 @@
       "excerpt": "...Science, System Engineering, or a related field, or equivalent practical experience. At least 1 year of experience in IT support, helpdesk, or system administration. Confident use of Windows: installation, configuration, and troubleshooting. Experience with a...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "e7ca3f32a0aeb3a7",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-07T11:19:59.7858776+00:00",
       "profiles": {
@@ -2835,9 +2923,11 @@
       "excerpt": "...appropriate party of visitor arrival or direct visitors to appropriate office, department or employee. Maintain a professional and friendly... ...and confirm proper information for delivery. Office and Administrative Support Order office supplies, re-stock supply rooms, and...",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "ea759a0a4248d5bc",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
-      "notified_profiles": [],
+      "notified_profiles": [
+        "ana"
+      ],
       "posted_at": "2026-12-11T00:00:00.0000000",
       "profiles": {
         "ana": {
@@ -2868,10 +2958,11 @@
       "excerpt": "...About the role Join our Application Management Services team to provide Tier 2 support for the Millennium Capacity Management solution. You will help customers investigate and resolve application issues, manage support tickets, and maintain reliable healthcare workflows...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "ec1a3ba58ee52451",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-11-09T00:00:00.0000000",
       "profiles": {
@@ -2915,10 +3006,11 @@
       "excerpt": "support | Support | Regular | API PHP CSS HTML5 Linux Support JavaScript Linux Marketing MongoDB PHP Web Vue API CSS HTML5 English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "f25f07932e65ba53",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucuresti, Romania",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2025-11-12T00:00:00.000+02:00",
       "profiles": {
@@ -2975,10 +3067,11 @@
       "excerpt": "...matters at a company where you matter. Your Impact As a Technical Support Engineer, you will provide Level 1 and Level 2 technical support... ...The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "f3f0b518ddca420e",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-11-09T15:01:53.9095407+00:00",
       "profiles": {
@@ -3022,10 +3115,11 @@
       "excerpt": "...As a Technical Support Engineer , you will be a key part of our Service, Support, Training and Logistics Center (SSTLC) at Quantum Systems... ...company that not only values diversity, but actively promotes it. Regardless of gender, age, ethnic origin, religion, sexual...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "f88a9fea327c63e8",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-06T08:49:49.1001476+00:00",
       "profiles": {
@@ -3069,10 +3163,11 @@
       "excerpt": "...solving, and making a meaningful impact? Join Oracle Health as a Support Engineer and help support the technology that connects... ...troubleshooting. Good understanding of databases, applications, or general IT concepts. Excellent written and verbal communication skills...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "fdad16aaa30dedae",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-11-17T00:00:00.0000000",
       "profiles": {
@@ -3116,10 +3211,11 @@
       "excerpt": "About Remote Labs SRL Remote Labs SRL is a Romanian education and training company, founded in 2019, that makes hands-on technical training available to anyone, anywhere. We connect real laboratory equipment, servers and test devices to the internet, so students, professionals...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "ff25164b140d28f1",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Bucureşti",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-11-16T18:26:36.3981321+00:00",
       "profiles": {
@@ -3161,10 +3257,11 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ff2d33c4e7756864",
-      "last_seen_at": "2026-12-26T09:21:03Z",
+      "last_seen_at": "2026-12-26T09:28:59Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-08-05T18:23:33-04:00",
       "profiles": {
@@ -3206,7 +3303,7 @@
       "workmode": "remote"
     }
   },
-  "last_scan_at": "2026-12-26T09:21:04Z",
+  "last_scan_at": "2026-12-26T09:29:04Z",
   "source_last_run": {
     "jsearch": "2026-12-26T07:25:39Z"
   },
