@@ -51,7 +51,7 @@ jobs:
         if: ${{ github.event.inputs.dry_run != 'true' }}
         run: |
           # Avoid noisy commits if only generated_at/last_scan_at timestamps changed without new/updated jobs
-          python - << 'EOF'
+          if python - << 'EOF'
           import json, subprocess, sys
 
           def changed_jobs():
@@ -80,7 +80,7 @@ jobs:
 
           sys.exit(0 if changed_jobs() else 1)
           EOF
-          if [ $? -eq 0 ]; then
+          then
             git config user.name "job-radar-bot"
             git config user.email "job-radar-bot@users.noreply.github.com"
             git add data/state.json docs/data/jobs.json
