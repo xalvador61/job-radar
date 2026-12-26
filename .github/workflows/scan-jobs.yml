@@ -1,9 +1,8 @@
 name: Job Radar Scan (24/7)
 
 on:
-  schedule:
-    # Ruleaza 24/7 la fiecare 20 de minute (alerta cat mai rapida!)
-    - cron: "*/20 * * * *"
+  # Declansat punctual la fiecare 20 de minute prin cron-job.org (sau manual din tab-ul Actions).
+  # GitHub Actions native `schedule:` are cozi lente / drop-uri de cateva ore, asa ca folosim workflow_dispatch.
   workflow_dispatch:
     inputs:
       dry_run:

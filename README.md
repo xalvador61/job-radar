@@ -51,8 +51,26 @@ Mergi în repository-ul tău pe GitHub → **Settings → Secrets and variables 
 3. Selectează branch **`main`** și folder **`/docs`**, apoi apasă **Save**.
 4. În ~1 minut, dashboard-ul va fi live la `https://<username>.github.io/<repo>/`.
 
-### 4. Testează imediat
-Mergi la tab-ul **Actions → Job Radar Scan (24/7) → Run workflow**. Vei primi primul mesaj pe Telegram în ~30 de secunde!
+### 4. Programează scanarea punctuală la 20 min prin `cron-job.org` (gratuit)
+Cron-ul intern din GitHub Actions poate sări peste rulări cu orele; cu `cron-job.org` pornește punctual din 20 în 20 de minute:
+1. Creează un **Fine-grained Personal Access Token** pe GitHub ([github.com/settings/personal-access-tokens/new](https://github.com/settings/personal-access-tokens/new)):
+   - **Repository access:** `Only select repositories` → selectează doar `job-radar`
+   - **Repository permissions:** `Actions` → **Read and write** *(nimic altceva!)*
+2. Pe [cron-job.org](https://console.cron-job.org/) creează un nou Cronjob:
+   - **URL:** `https://api.github.com/repos/<username>/job-radar/actions/workflows/scan-jobs.yml/dispatches`
+   - **Execution schedule:** `Every 20 minutes` *(ex. Custom → minute `0, 20, 40`)*
+   - Tab-ul **Advanced**:
+     - **Request method:** `POST`
+     - **Headers:**
+       - `Authorization`: `Bearer <TOKENUL_TAU_GITHUB>`
+       - `Accept`: `application/vnd.github+json`
+       - `Content-Type`: `application/json`
+       - `X-GitHub-Api-Version`: `2022-11-28`
+     - **Request body:** `{"ref":"main"}`
+3. Apasă **Test run** → un răspuns **`204 No Content`** confirmă că GitHub a pornit scanarea!
+
+### 5. Testează imediat
+Mergi la tab-ul **Actions → Job Radar Scan (24/7) → Run workflow** (sau folosește **Test run** din `cron-job.org`). Vei primi primul mesaj pe Telegram în ~30 de secunde!
 
 ---
 
