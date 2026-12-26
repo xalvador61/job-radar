@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:37:21Z",
+  "generated_at": "2026-12-26T01:00:57Z",
   "total_jobs": 50,
   "profiles": [
     {
@@ -63,10 +63,10 @@
       "errors": 0
     },
     {
-      "name": "jsearch (openwebninja:v2)",
+      "name": "jsearch (Google Jobs)",
       "kind": "optional_api",
-      "status": "ok",
-      "fetched": 20,
+      "status": "throttled (runs every 8h)",
+      "fetched": 0,
       "errors": 0
     },
     {
@@ -121,48 +121,18 @@
       "excerpt": "Build the technologies that keep the world connected and safe. At Rohde & Schwarz, 15,000+ colleagues across 70+ countries carry forward 90+ years of independent, family-owned innovation. Combining deep engineering expertise with high vertical integration, we develop advanced sof",
       "profiles": {
         "personal": {
-          "score": 100,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "mission critical",
             "linux",
             "cisco",
             "hardware"
           ],
-          "match_reason": "city_match"
-        }
-      }
-    },
-    {
-      "id": "b1011f66f496aca1",
-      "title": "Desktop Operations Engineer",
-      "company": "ThunderSoft",
-      "location": "Bucharest, Romania",
-      "workmode": "unknown",
-      "url": "https://ro.linkedin.com/jobs/view/desktop-operations-engineer-at-thundersoft-4504640124",
-      "source": "jsearch:LinkedIn",
-      "sources": [
-        "jsearch:LinkedIn"
-      ],
-      "posted_at": "2026-12-23T21:00:00.000Z",
-      "first_seen_at": "2026-12-25T21:37:19Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "",
-      "profiles": {
-        "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
-          "badges": [],
-          "matched_keywords": [
-            "operations engineer"
-          ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 100
         }
       }
     },
@@ -184,15 +154,15 @@
       "excerpt": "",
       "profiles": {
         "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         }
       }
     },
@@ -214,15 +184,45 @@
       "excerpt": "",
       "profiles": {
         "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "service desk"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
+        }
+      }
+    },
+    {
+      "id": "b1011f66f496aca1",
+      "title": "Desktop Operations Engineer",
+      "company": "ThunderSoft",
+      "location": "Bucharest, Romania",
+      "workmode": "unknown",
+      "url": "https://ro.linkedin.com/jobs/view/desktop-operations-engineer-at-thundersoft-4504640124",
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "posted_at": "2026-12-23T21:00:00.000Z",
+      "first_seen_at": "2026-12-25T21:37:19Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "personal": {
+          "badges": [],
+          "match_reason": "city_match",
+          "matched_keywords": [
+            "operations engineer"
+          ],
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         }
       }
     },
