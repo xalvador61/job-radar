@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:00:57Z",
+  "generated_at": "2026-12-26T07:25:46Z",
   "total_jobs": 50,
   "profiles": [
     {
@@ -63,17 +63,17 @@
       "errors": 0
     },
     {
-      "name": "jsearch (Google Jobs)",
+      "name": "jsearch (openwebninja:v2)",
       "kind": "optional_api",
-      "status": "throttled (runs every 8h)",
-      "fetched": 0,
+      "status": "ok",
+      "fetched": 20,
       "errors": 0
     },
     {
       "name": "ATS (greenhouse)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 3811,
+      "fetched": 3812,
       "companies": 17,
       "errors": 0
     },
@@ -121,18 +121,18 @@
       "excerpt": "Build the technologies that keep the world connected and safe. At Rohde & Schwarz, 15,000+ colleagues across 70+ countries carry forward 90+ years of independent, family-owned innovation. Combining deep engineering expertise with high vertical integration, we develop advanced sof",
       "profiles": {
         "personal": {
+          "score": 100,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "mission critical",
             "linux",
             "cisco",
             "hardware"
           ],
-          "role_group_emoji": "🏢",
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "score": 100
+          "match_reason": "city_match"
         }
       }
     },
@@ -151,18 +151,20 @@
       "first_seen_at": "2026-12-25T21:37:19Z",
       "salary": null,
       "tags": [],
-      "excerpt": "",
+      "excerpt": "Job Description The Technical Support Analyst is responsible for 1st level support for Oracle Hospitality OPERA product suite (OPERA PMS, OXI, OWS, S&C, Reporting & Analytics) and associated hotel interfaces. Oracle Hospitality is looking for talented professionals, this is your",
       "profiles": {
         "personal": {
-          "badges": [],
-          "match_reason": "city_match",
-          "matched_keywords": [
-            "support analyst"
-          ],
-          "role_group_emoji": "🛠️",
+          "score": 78,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support analyst",
+            "troubleshooting",
+            "vmware"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -181,18 +183,18 @@
       "first_seen_at": "2026-12-25T21:37:19Z",
       "salary": null,
       "tags": [],
-      "excerpt": "",
+      "excerpt": "Who We Are Worldline helps businesses of all shapes and sizes to accelerate their growth journey - quickly, simply, and securely. We are the innovators at the heart of the payments technology industry, shaping how the world pays and gets paid. Our technology powers the growth of",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "service desk"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "match_reason": "city_match"
         }
       }
     },
