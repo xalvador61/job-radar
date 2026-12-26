@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:29:04Z",
+  "generated_at": "2026-12-26T10:21:02Z",
   "total_jobs": 77,
   "profiles": [
     {
@@ -59,7 +59,7 @@
       "name": "remotive.com",
       "kind": "remote_board",
       "status": "ok",
-      "fetched": 12,
+      "fetched": 11,
       "errors": 0
     },
     {
@@ -118,9 +118,9 @@
       "name": "ATS (workday)",
       "kind": "ats",
       "status": "partial",
-      "fetched": 65,
+      "fetched": 171,
       "companies": 6,
-      "errors": 4
+      "errors": 1
     }
   ],
   "jobs": [
@@ -2708,6 +2708,47 @@
       }
     },
     {
+      "id": "0c119b0c8bcb4349",
+      "title": "IT Asset Management Analyst",
+      "company": "FLSmidth",
+      "location": "Bucharest",
+      "workmode": "unknown",
+      "url": "https://flsmidth.wd3.myworkdayjobs.com/FLS_Global/job/Bucharest/IT-Asset-Management-Analyst_R31469",
+      "source": "workday:flsmidth",
+      "sources": [
+        "workday:flsmidth"
+      ],
+      "posted_at": "Posted 7 Days Ago",
+      "first_seen_at": "2026-12-25T20:43:01Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "R31469",
+      "profiles": {
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it asset management"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "it asset management"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
       "id": "5dc95c529cbdaced",
       "title": "Support Engineer (EMEA - Weekends)",
       "company": "Supabase",
@@ -2839,36 +2880,6 @@
       }
     },
     {
-      "id": "0c119b0c8bcb4349",
-      "title": "IT Asset Management Analyst",
-      "company": "FLSmidth",
-      "location": "Bucharest",
-      "workmode": "unknown",
-      "url": "https://flsmidth.wd3.myworkdayjobs.com/FLS_Global/job/Bucharest/IT-Asset-Management-Analyst_R31469",
-      "source": "workday:flsmidth",
-      "sources": [
-        "workday:flsmidth"
-      ],
-      "posted_at": "Posted 7 Days Ago",
-      "first_seen_at": "2026-12-25T20:43:01Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "R31469",
-      "profiles": {
-        "personal": {
-          "badges": [],
-          "match_reason": "city_match",
-          "matched_keywords": [
-            "it asset management"
-          ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
-        }
-      }
-    },
-    {
       "id": "160dc43b198e1b96",
       "title": "Technical Support Engineer",
       "company": "Bitdefender Srl",
@@ -2974,15 +2985,26 @@
       "excerpt": "REQ-10125320",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "operations engineer"
           ],
-          "role_group_emoji": "🛠️",
+          "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "operations engineer"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
