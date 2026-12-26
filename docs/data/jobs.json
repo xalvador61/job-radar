@@ -1,10 +1,31 @@
 {
-  "generated_at": "2026-12-26T07:25:46Z",
-  "total_jobs": 50,
+  "generated_at": "2026-12-26T09:21:04Z",
+  "total_jobs": 77,
   "profiles": [
     {
+      "id": "ana",
+      "name": "Ana · Admin & IT Support",
+      "role_groups": [
+        {
+          "id": "admin_work",
+          "label": "Admin & Operations",
+          "emoji": "📋"
+        },
+        {
+          "id": "datacenter",
+          "label": "Data Center & Infra Ops",
+          "emoji": "🏢"
+        },
+        {
+          "id": "it_support",
+          "label": "IT Support & Service Desk",
+          "emoji": "🛠️"
+        }
+      ]
+    },
+    {
       "id": "personal",
-      "name": "IT Support & Data Center — Bucuresti",
+      "name": "Sorin · IT Support & Data Center",
       "role_groups": [
         {
           "id": "datacenter",
@@ -24,7 +45,7 @@
       "name": "peviitor.ro",
       "kind": "public_api",
       "status": "ok",
-      "fetched": 89,
+      "fetched": 107,
       "errors": 1
     },
     {
@@ -59,14 +80,14 @@
       "name": "jooble.org (RO)",
       "kind": "optional_api",
       "status": "ok",
-      "fetched": 180,
+      "fetched": 300,
       "errors": 0
     },
     {
-      "name": "jsearch (openwebninja:v2)",
+      "name": "jsearch (Google Jobs)",
       "kind": "optional_api",
-      "status": "ok",
-      "fetched": 20,
+      "status": "throttled (runs every 8h)",
+      "fetched": 0,
       "errors": 0
     },
     {
@@ -97,12 +118,853 @@
       "name": "ATS (workday)",
       "kind": "ats",
       "status": "partial",
-      "fetched": 65,
+      "fetched": 40,
       "companies": 6,
-      "errors": 4
+      "errors": 5
     }
   ],
   "jobs": [
+    {
+      "id": "0d1b8fe2c1e554d9",
+      "title": "SECRETARA - BUCURESTI - mun.",
+      "company": "Profiles Recruitment",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-8742832162002284117?aq=6296711777918961798&brelb=100&bscr=36.472286&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=9101&p=1&pos=6&rgn=9&scr=36.472286",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2025-12-12T05:58:11.7570000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...scris și vorbit); - Ai cunoștințe bune ale pachetului Microsoft Office (Word, Excel, PowerPoint, Outlook Express) și de navigare pe... ...tale: - Desfășurarea de activități de secretariat și suport administrativ pentru departamentele companiei; - Asigurarea necesarului de...",
+      "profiles": {
+        "ana": {
+          "score": 88,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "secretara",
+            "excel",
+            "microsoft office"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "7978a386a26121f9",
+      "title": "Junior Back Office with Italian_Unicredit S.p.A (Hybrid)",
+      "company": "UniCredit SpA Milano - Sucursala Romania",
+      "location": "Bucureşti",
+      "workmode": "hybrid",
+      "url": "https://ro.jooble.org/desc/2046752601722451395?aq=8895264890191780855&brelb=100&bscr=37.90989&cid=153&ckey=Back+Office&elckey=-7792116548531973697&jobAge=875&p=1&pos=18&rgn=9&scr=37.90989",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-11-20T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...adhesive with deadlines; Researching skills, detail-oriented and ability to be a person of action; Must be skillful in Microsoft Office package. Good to have: ~ Experience - at least 6 months in financial banking services; What you'll get in return? ~...",
+      "profiles": {
+        "ana": {
+          "score": 86,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "back office",
+            "microsoft office"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "693e210cf72da6e6",
+      "title": "Receptionist",
+      "company": "Jovsky Studio",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-8383026217709325510?aq=2083234438866665318&brelb=110&bscr=73.65814&cid=153&ckey=Data+Entry&elckey=6251961984796902563&jobAge=203&p=1&pos=4&rgn=9&scr=73.65814",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-18T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...Receptionist Duties skills, including answering calls, directing inquiries, and managing appointments. Solid Clerical Skills, such as data entry, record keeping, and handling basic administrative tasks. Excellent Communication abilities, with clear, professional...",
+      "profiles": {
+        "ana": {
+          "score": 86,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "receptionist",
+            "administrative",
+            "data entry"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "0023ee30ed99de48",
+      "title": "Summit Expert Business Consultant, Back Office",
+      "company": "Finastra Romania S.R.L.",
+      "location": "București",
+      "workmode": "unknown",
+      "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/Bucharest/Summit-Expert-Business-Consultant--Back-Office_REQ0926_0037475",
+      "source": "peviitor.ro",
+      "sources": [
+        "peviitor.ro"
+      ],
+      "posted_at": "2026-12-25T13:30:45.830Z",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [
+        "sql",
+        "ai",
+        "automation"
+      ],
+      "excerpt": "",
+      "profiles": {
+        "ana": {
+          "score": 78,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "back office"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "5ae8f7d4dfc9c7e7",
+      "title": "Administrative Assistant (fixed-term)",
+      "company": "METRO România",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/4823391458595815686?aq=6296711777918961798&brelb=100&bscr=67.21388&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=395&p=1&pos=1&rgn=9&scr=67.21388",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-10T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...and other departments to support daily business operations; Assist in implementing and updating pricing structures in the company... ...suppliers are accurately registered in the system; Provide administrative support for projects and initiatives, including document...",
+      "profiles": {
+        "ana": {
+          "score": 78,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "administrative assistant",
+            "administrative"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "a4c7bae64f17891a",
+      "title": "Secretar Administrativ",
+      "company": "ASEE",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/473123629716086429?aq=6296711777918961798&brelb=110&bscr=34.45459&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=347&p=1&pos=10&rgn=9&scr=34.45459",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-12T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...nedeterminată Modalitate selectie: Interviu Responsabilitati: Administrarea echipamentelor de mijloace fixe ale companiei, de la predare... ...mărfurilor și documentelor aferente; Activități administrative, precum gestionarea cardurilor de acces, comenzile de...",
+      "profiles": {
+        "ana": {
+          "score": 78,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "secretar",
+            "administrative"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "43978d43f335b4e7",
+      "title": "Executive Assistant - 12 months",
+      "company": "Kellanova",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-7301519126369286918?aq=6296711777918961798&brelb=100&bscr=33.60694&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=395&p=1&pos=12&rgn=9&scr=33.60694",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-10T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...Our GBS Regional Delivery Partner is looking for a Executive Assistant to join our Bucharest office. This role is temporary... ...of What You’ll Be Doing Provide high-level executive and administrative support , ensuring professionalism, discretion, and confidentiality...",
+      "profiles": {
+        "ana": {
+          "score": 78,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "executive assistant",
+            "administrative"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "7637fa8badba3bcc",
+      "title": "office coordinator.",
+      "company": "Randstad",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/8203772347609859617?aq=6296711777918961798&brelb=100&bscr=26.288528&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=251&p=1&pos=19&rgn=9&scr=26.288528",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-16T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...asigurând o punte de comunicare transparentă și eficientă între acționariat, obiectivele comerciale, echipele medicale și cele administrative. Ce vei face concret: Optimizare și digitalizare: Vei identifica blocajele operaționale și vei implementa soluții digitale...",
+      "profiles": {
+        "ana": {
+          "score": 78,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "office coordinator",
+            "administrative"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "ea759a0a4248d5bc",
+      "title": "Office Manager",
+      "company": "Omya Calcita s.r.l",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-8234020911237519828?aq=6296711777918961798&brelb=100&bscr=24.387512&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=371&p=1&pos=26&rgn=9&scr=24.387512",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-11T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...appropriate party of visitor arrival or direct visitors to appropriate office, department or employee. Maintain a professional and friendly... ...and confirm proper information for delivery. Office and Administrative Support Order office supplies, re-stock supply rooms, and...",
+      "profiles": {
+        "ana": {
+          "score": 78,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "office manager",
+            "administrative"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "85ddabe96acdd412",
+      "title": "(Junior) Office Coordinator - Full-time | On-site | Immediate start | Open to different levels of experience",
+      "company": "Roland Berger",
+      "location": "Bucureşti",
+      "workmode": "on-site",
+      "url": "https://ro.jooble.org/desc/3022560558026011457?aq=6296711777918961798&brelb=100&bscr=23.425411&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=74&p=1&pos=28&rgn=9&scr=23.425411",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-23T08:49:11.7786449+00:00",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...Job Description As (Junior) Office Coordinator, you will be the person who keeps our office, our events and our team running smoothly... ..., marketing and HR support with office coordination and administrative responsibilities. You will work closely with colleagues, clients..",
+      "profiles": {
+        "ana": {
+          "score": 78,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "office coordinator",
+            "administrative"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "5b69edaf7859fa54",
+      "title": "Consultant Back Office & Telesales",
+      "company": "M Plus",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/370079157594841498?aq=8895264890191780855&brelb=100&bscr=34.566963&cid=153&ckey=Back+Office&elckey=-7792116548531973697&jobAge=371&p=1&pos=28&rgn=9&scr=34.566963",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-11T20:11:21.6570000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...își dezvolte o carieră în domeniul serviciilor și vânzărilor. Vei face parte dintr-o echipă care gestionează activități de Back Office, apeluri outbound și telesales în sectorul energetic . Rolul presupune atât gestionarea informațiilor și a solicitărilor în aplicațiile...",
+      "profiles": {
+        "ana": {
+          "score": 78,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "back office"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "3cd9132b171f30b7",
+      "title": "Asistent Administrativ Logistic",
+      "company": "Synevo Romania Srl",
+      "location": "București",
+      "workmode": "on-site",
+      "url": "https://www.synevo.ro/cariere/asistent-administrativ-logistic",
+      "source": "peviitor.ro",
+      "sources": [
+        "peviitor.ro"
+      ],
+      "posted_at": "2026-12-25T13:02:15.967Z",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "asistent administrativ"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "8005f03d99082dfe",
+      "title": "Front desk - Recepție",
+      "company": "Eighteengym Srl",
+      "location": "Alba Iulia, Arad, Bacău, Baia Mare, Bistrița, Brașov, Brăila, București, Cluj-Napoca, Constanța, Mediaș, Oradea, Piatra Neamț, Satu-Mare, Târgu Mureș, Timișoara, Turda, Iași, Sibiu",
+      "workmode": "on-site",
+      "url": "https://18gym.ro/cariere",
+      "source": "peviitor.ro",
+      "sources": [
+        "peviitor.ro"
+      ],
+      "posted_at": "2026-12-25T13:28:13.375Z",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [
+        "fitness",
+        "sport"
+      ],
+      "excerpt": "",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "front desk"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "dc059d92ec8379ac",
+      "title": "Secretar Administrativ",
+      "company": "9to5 Match",
+      "location": "Bucureşti, Sectorul 4",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/4172537926140203849?aq=6296711777918961798&brelb=100&bscr=38.745377&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=371&p=1&pos=2&rgn=9&scr=38.745377",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-11T11:02:21.3930000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": "4325 - 5000 lei/luna",
+      "tags": [],
+      "excerpt": "...Despre acest job Post disponibil: Secretar Administrativ în Bucuresti Sectorul 4 . Detalii post Salariu: 4325 - 5000 RON brut (brut) Tip contract: Cu durată nedeterminată Program: Cu normă întreagă Data începerii: 2026-12-07 Domeniu: Altele...",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "secretar"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "07a4011adba251ac",
+      "title": "Office Manager",
+      "company": "Tosim Energy",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/jdp/-9136213210822204809?aq=6296711777918961798&brelb=100&bscr=26.907398&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=76&p=1&pos=18&rgn=9&scr=26.907398",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-23T06:53:11.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": "5000 - 7000 lei/luna",
+      "tags": [],
+      "excerpt": "...finanțare nerambursabilă: Electric-UP, Casa Verde Fotovoltaice, Start-UP Nation, Fondul de Modernizare Deschidem primul post administrativ din creșterea echipei în 2026. &##128188; Postul Cauți un job stabil într-o echipă mică, dar serioasă, unde munca ta chiar contează...",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "office manager"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "4fc45b1eb8230c96",
+      "title": "Asistent Manager",
+      "company": "MASPEX ROMANIA SRL",
+      "location": "Bucureşti, Sectorul 2",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/1074367576506727406?aq=6296711777918961798&brelb=100&bscr=26.273914&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=467&p=1&pos=20&rgn=9&scr=26.273914",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-07T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Despre acest job MASPEX ROMANIA SRL angajează Asistent Manager în Bucuresti Sectorul 2 . Ce ne dorim de la tine Să ai studii medii sau superioare și să te descurci cu programele de birou. Să te exprimi corect și clar, atât în scris, cât și în conversații...",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "asistent manager"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "66f303abeddbf0af",
+      "title": "Front Desk Associate",
+      "company": "Mindspace",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-1785051141358697917?aq=6296711777918961798&brelb=100&bscr=24.91277&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=251&p=1&pos=24&rgn=9&scr=24.91277",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-16T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...been bringing hospitality into the world of work, always putting service and experience first. A profitable operator, Mindspace has over... ...will report directly to the Senior Community Manager. The Front Desk Associate is an integral part of our family and is the heart and.",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "front desk"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "93a0efa92c0d3890",
+      "title": "Front Desk Receptionist - Dental Clinic",
+      "company": "TRK Professional",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-7988287111319906044?aq=6296711777918961798&brelb=110&bscr=24.91277&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=179&p=1&pos=25&rgn=9&scr=24.91277",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-19T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...menținerea unei bune organizări a agendei medicilor Înregistrarea și actualizarea datelor pacienților în sistem Încasarea serviciilor și emiterea documentelor fiscale Oferirea de informații despre servicii, tratamente și tarife Menținerea unei comunicări eficiente...",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "receptionist",
+            "front desk"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "70ca90ba314e5cdc",
+      "title": "Receptionist/a",
+      "company": "chimedical",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/1668079534780610879?aq=2083234438866665318&brelb=110&bscr=35.745625&cid=153&ckey=Data+Entry&elckey=6251961984796902563&jobAge=515&p=1&pos=25&rgn=9&scr=35.745625",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-05T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Căutăm o persoana organizată, calmă și fermă în comunicare, care își dorește să lucreze într-un mediu cu standarde înalte, ritm susținut și responsabilitate reală față de experiența pacientei. Responsabilitati: Întâmpinarea pacientelor, check-in, check-out și ghidare...",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "receptionist"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "016af899a6292e03",
+      "title": "Front Desk / Receptioner/a",
+      "company": "Epi TSA",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/5308436572313427710?aq=6637938082576145998&brelb=110&bscr=153.17883&cid=153&ckey=Service+Desk&elckey=6962554361560160206&jobAge=347&p=1&pos=8&rgn=9&scr=153.17883",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-12T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...Te căutăm! Epi TSA își mărește echipa și angajează Front Desk / Recepționer/ă. Căutăm o persoană organizată, atentă la detalii și apropiată de pacienți, care să ne ajute ca activitatea de la recepție să meargă bine în fiecare zi. Ce vei face: ➡ vei întâmpina pacienții...",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "front desk"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "8f508ab8d6676fd5",
+      "title": "Front Desk Receptionist",
+      "company": "Dr Leventer Centre",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/3868072798946748610?aq=6637938082576145998&brelb=110&bscr=136.99673&cid=153&ckey=Service+Desk&elckey=6962554361560160206&jobAge=131&p=1&pos=9&rgn=9&scr=136.99673",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-21T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...Front Desk Receptionist (Bucharest - Băneasa) Locație: Zona Băneasa, București Te invităm să te alături echipei Băneasa Tumor... ...actualizează datele pacienților în sistem; Se ocupă de încasarea serviciilor medicale și emiterea documentelor fiscale aferente; Verifică...",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "receptionist",
+            "front desk"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "85c7786a9ef0cadb",
+      "title": "Front Desk Officer",
+      "company": "Physio",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/5205604966588161407?aq=6637938082576145998&brelb=110&bscr=73.59629&cid=153&ckey=Service+Desk&elckey=6962554361560160206&jobAge=299&p=1&pos=17&rgn=9&scr=73.59629",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-14T00:00:00.0000000",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Căutăm colegă pentru recepția locația de pe Strada Polonă Nr. 95-99, București, Sector 1. Dacă îți place să lucrezi cu oamenii, ești organizată, atentă la detalii și îți dorești să faci parte dintr-o ̆ ̆ ̦̆̆̆ ̦ ̆, ne-ar plăcea să te cunoaștem. Program de lucru: Part...",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "front desk"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "822bdff81b6dfaa6",
+      "title": "Document Controller",
+      "company": "AECOM",
+      "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
+      "workmode": "hybrid",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000168218754",
+      "source": "smartrecruiters:AECOM2",
+      "sources": [
+        "smartrecruiters:AECOM2"
+      ],
+      "posted_at": "2026-12-21T12:21:51.513Z",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "document controller"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "8b5d355fd13cc948",
+      "title": "Office Manager",
+      "company": "Sophos",
+      "location": "Bucharest, Romania",
+      "workmode": "unknown",
+      "url": "https://jobs.ashbyhq.com/sophos/d75791ec-b549-4f83-892b-86df3aadd87b",
+      "source": "ashby:sophos",
+      "sources": [
+        "ashby:sophos"
+      ],
+      "posted_at": "2026-10-30T16:01:12.607+00:00",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities. ROLE SUMMARY Sophos is a global leader in cybersecurity, protecting organizations of all sizes from advanced cyber threats. The Office",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "office manager"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "c643dbd0a4b5b224",
+      "title": "Technical Support Advisor",
+      "company": "Microsoft",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/6806688508725825882?aq=-5469330584064556950&brelb=100&bscr=33.388145&cid=153&ckey=Helpdesk&elckey=3304960631117661475&jobAge=170&p=1&pos=30&rgn=9&scr=33.388145",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-19T08:47:45.5643023+00:00",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Overview Microsoft Customer and Partner Solutions-Core (MCAPS) accelerates customer outcomes and business growth. By uniting product, engineering, marketing, sales, customer success, and partners around a common customer mission, we help customers realize value faster...",
+      "profiles": {
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support"
+          ],
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "0aee08a050f8682b",
+      "title": "Travel Operations Specialist",
+      "company": "Canonical",
+      "location": "Home based - EMEA",
+      "workmode": "remote",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/5075146",
+      "source": "greenhouse:canonical",
+      "sources": [
+        "greenhouse:canonical"
+      ],
+      "posted_at": "2026-08-05T18:23:33-04:00",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
+      "profiles": {
+        "ana": {
+          "score": 65,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "operations specialist"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
+    {
+      "id": "8900dedd9b5d40a8",
+      "title": "Talent Operations Coordinator",
+      "company": "Supabase",
+      "location": "Remote, EMEA",
+      "workmode": "remote",
+      "url": "https://jobs.ashbyhq.com/supabase/56454582-c177-4e7b-97b7-afa10b1d113a",
+      "source": "ashby:supabase",
+      "sources": [
+        "ashby:supabase"
+      ],
+      "posted_at": "2026-12-09T19:56:01.946+00:00",
+      "first_seen_at": "2026-12-26T09:21:03Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABO",
+      "profiles": {
+        "ana": {
+          "score": 65,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "operations coordinator"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
     {
       "id": "e7336291ccacf740",
       "title": "Senior System Engineer for Mission Critical Systems",
@@ -121,18 +983,18 @@
       "excerpt": "Build the technologies that keep the world connected and safe. At Rohde & Schwarz, 15,000+ colleagues across 70+ countries carry forward 90+ years of independent, family-owned innovation. Combining deep engineering expertise with high vertical integration, we develop advanced sof",
       "profiles": {
         "personal": {
-          "score": 100,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "mission critical",
             "linux",
             "cisco",
             "hardware"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 100
         }
       }
     },
@@ -154,17 +1016,17 @@
       "excerpt": "Job Description The Technical Support Analyst is responsible for 1st level support for Oracle Hospitality OPERA product suite (OPERA PMS, OXI, OWS, S&C, Reporting & Analytics) and associated hotel interfaces. Oracle Hospitality is looking for talented professionals, this is your",
       "profiles": {
         "personal": {
-          "score": 78,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "troubleshooting",
             "vmware"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 78
         }
       }
     },
@@ -186,15 +1048,15 @@
       "excerpt": "Who We Are Worldline helps businesses of all shapes and sizes to accelerate their growth journey - quickly, simply, and securely. We are the innovators at the heart of the payments technology industry, shaping how the world pays and gets paid. Our technology powers the growth of",
       "profiles": {
         "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "service desk"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         }
       }
     },
@@ -256,6 +1118,17 @@
             "cabling"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 75,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -286,6 +1159,18 @@
             "datacenter",
             "cisco",
             "hardware",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 81,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "datacenter",
             "troubleshooting"
           ],
           "match_reason": "city_match"
@@ -320,6 +1205,17 @@
             "datacenter"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 75,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -342,6 +1238,17 @@
       "profiles": {
         "personal": {
           "score": 93,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 75,
           "role_group_id": "datacenter",
           "role_group_label": "Data Center & Infra Ops",
           "role_group_emoji": "🏢",
@@ -380,6 +1287,17 @@
             "data center"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 75,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -402,6 +1320,17 @@
       "profiles": {
         "personal": {
           "score": 93,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 75,
           "role_group_id": "datacenter",
           "role_group_label": "Data Center & Infra Ops",
           "role_group_emoji": "🏢",
@@ -440,6 +1369,62 @@
             "noc engineer"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 75,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "noc engineer"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "af3a85bf07f23abd",
+      "title": "IT Support Specialist (m/f/d)",
+      "company": "GOPA",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-6142609378572444095?aq=4507615508648659044&brelb=100&bscr=93.57538&cid=153&ckey=IT+Support&elckey=5889739632521026536&jobAge=191&p=1&pos=7&rgn=9&scr=93.57538",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-18T17:17:30.6227321+00:00",
+      "first_seen_at": "2026-12-25T21:32:22Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...qualification in IT, Computer Science or a related field, or equivalent practical experience Previous experience in IT support, helpdesk or IT service operations Experience working with IT service management or ticketing platforms, ideally Ivanti Neurons for ITSM....",
+      "profiles": {
+        "personal": {
+          "score": 70,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it support",
+            "support specialist",
+            "ticketing"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it support",
+            "support specialist",
+            "ticketing"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -461,6 +1446,18 @@
       "excerpt": "...via phone and electronic means, as well as, technical questions regarding the use of and troubleshooting for our Electronic Support Services. A primary point of contact for customers, you are responsible for facilitating customer relationships with Support and providing...",
       "profiles": {
         "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 71,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -502,6 +1499,18 @@
             "troubleshooting"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -523,6 +1532,18 @@
       "excerpt": "...Science, System Engineering, or a related field, or equivalent practical experience. At least 1 year of experience in IT support, helpdesk, or system administration. Confident use of Windows: installation, configuration, and troubleshooting. Experience with a...",
       "profiles": {
         "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "junior system administrator",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 71,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -564,36 +1585,16 @@
             "troubleshooting"
           ],
           "match_reason": "city_match"
-        }
-      }
-    },
-    {
-      "id": "af3a85bf07f23abd",
-      "title": "IT Support Specialist (m/f/d)",
-      "company": "GOPA",
-      "location": "Bucureşti",
-      "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/-6142609378572444095?aq=4507615508648659044&brelb=100&bscr=93.57538&cid=153&ckey=IT+Support&elckey=5889739632521026536&jobAge=191&p=1&pos=7&rgn=9&scr=93.57538",
-      "source": "jooble.org",
-      "sources": [
-        "jooble.org"
-      ],
-      "posted_at": "2026-12-18T17:17:30.6227321+00:00",
-      "first_seen_at": "2026-12-25T21:32:22Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "...qualification in IT, Computer Science or a related field, or equivalent practical experience Previous experience in IT support, helpdesk or IT service operations Experience working with IT service management or ticketing platforms, ideally Ivanti Neurons for ITSM....",
-      "profiles": {
-        "personal": {
-          "score": 70,
+        },
+        "ana": {
+          "score": 71,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
           "role_group_emoji": "🛠️",
           "badges": [],
           "matched_keywords": [
-            "it support",
-            "support specialist",
-            "ticketing"
+            "support engineer",
+            "troubleshooting"
           ],
           "match_reason": "city_match"
         }
@@ -617,6 +1618,17 @@
       "excerpt": "...Job Description Summary Job Description ADMS Solutions & Support Engineer Location: Hybrid / Remote (Europe) Powering the grid requires unwavering reliability. As a Solutions & Support Engineer for our Advanced Distribution Management System (ADMS) software...",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -656,6 +1668,17 @@
             "suport tehnic"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "suport tehnic"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -677,6 +1700,17 @@
       "excerpt": "Aera Technology is a pioneer in the growing category of Decision Intelligence Platforms and a Leader in the Gartner® Magic Quadrant™ for 2026 – the technology to digitize, augment, and automate decision-making processes with AI and machine learning. Through our AI decision...",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -717,6 +1751,18 @@
             "support engineer"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support engineer"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -738,6 +1784,17 @@
       "excerpt": "...the energy transition through the people behind our systems. Our global IT teams keep critical services running, secure, and accessible across borders and time zones. As an L2 Transverse Support Engineer in our Identity & Access department, you play a direct role in...",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -777,6 +1834,17 @@
             "field technician"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "field technician"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -798,6 +1866,17 @@
       "excerpt": "...employer prides itself on delivering excellence and fostering a supportive, high-performing workplace. ✔ Work model: Hybrid ✔ Office... ...Requirements Bachelor's degree. Previous experience in technical service. Fluent in English (spoken and written) - C1 level....",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -837,6 +1916,17 @@
             "support engineer"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -867,6 +1957,17 @@
             "systems support"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "systems support"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -888,6 +1989,18 @@
       "excerpt": "As a member of the Support organization, your focus is to deliver post-sales support and solutions to the Oracle customer base while serving as an advocate for customer needs. This involves resolving post-sales non-technical customer inquiries via phone and electronic means...",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support engineer"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -929,6 +2042,18 @@
             "support engineer"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it support",
+            "support engineer"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -950,6 +2075,18 @@
       "excerpt": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew. We seek to ignite that passion by setting high standards, championing teamwork, and creating work-life harmony as we collectively navigate rapid growth...",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support engineer"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -990,6 +2127,17 @@
             "support engineer"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -1011,6 +2159,18 @@
       "excerpt": "...About the role Join our Application Management Services team to provide Tier 2 support for the Millennium Capacity Management solution. You will help customers investigate and resolve application issues, manage support tickets, and maintain reliable healthcare workflows...",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support engineer"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -1052,6 +2212,18 @@
             "support engineer"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support engineer"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -1083,6 +2255,18 @@
             "support engineer"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support engineer"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -1104,6 +2288,17 @@
       "excerpt": "About Remote Labs SRL Remote Labs SRL is a Romanian education and training company, founded in 2019, that makes hands-on technical training available to anyone, anywhere. We connect real laboratory equipment, servers and test devices to the internet, so students, professionals...",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it support"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -1160,6 +2355,18 @@
             "ticketing"
           ],
           "match_reason": "remote_region_match"
+        },
+        "ana": {
+          "score": 66,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "service desk",
+            "ticketing"
+          ],
+          "match_reason": "remote_region_match"
         }
       }
     },
@@ -1194,6 +2401,19 @@
             "virtualization"
           ],
           "match_reason": "remote_region_match"
+        },
+        "ana": {
+          "score": 74,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "operations engineer",
+            "linux",
+            "troubleshooting"
+          ],
+          "match_reason": "remote_region_match"
         }
       }
     },
@@ -1226,6 +2446,19 @@
             "networking",
             "troubleshooting",
             "virtualization"
+          ],
+          "match_reason": "remote_region_match"
+        },
+        "ana": {
+          "score": 74,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux",
+            "troubleshooting"
           ],
           "match_reason": "remote_region_match"
         }
@@ -1296,6 +2529,21 @@
             "ticketing"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 84,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support specialist",
+            "sap",
+            "ticketing",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -1342,6 +2590,19 @@
             "jira"
           ],
           "match_reason": "remote_region_match"
+        },
+        "ana": {
+          "score": 74,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "operations engineer",
+            "jira",
+            "linux"
+          ],
+          "match_reason": "remote_region_match"
         }
       }
     },
@@ -1386,6 +2647,18 @@
             "linux"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 73,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "linux"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -1418,6 +2691,19 @@
             "ticketing"
           ],
           "match_reason": "remote_region_match"
+        },
+        "ana": {
+          "score": 74,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "ticketing",
+            "linux"
+          ],
+          "match_reason": "remote_region_match"
         }
       }
     },
@@ -1440,6 +2726,18 @@
       "profiles": {
         "personal": {
           "score": 70,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux"
+          ],
+          "match_reason": "remote_region_match"
+        },
+        "ana": {
+          "score": 68,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
           "role_group_emoji": "🛠️",
@@ -1480,6 +2778,18 @@
             "linux"
           ],
           "match_reason": "remote_region_match"
+        },
+        "ana": {
+          "score": 68,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux"
+          ],
+          "match_reason": "remote_region_match"
         }
       }
     },
@@ -1502,6 +2812,19 @@
       "profiles": {
         "personal": {
           "score": 70,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "linux support",
+            "linux"
+          ],
+          "match_reason": "remote_region_match"
+        },
+        "ana": {
+          "score": 68,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
           "role_group_emoji": "🛠️",
@@ -1574,6 +2897,18 @@
             "support engineer"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support engineer"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -1596,6 +2931,18 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "technical support",
+            "support specialist"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -1666,6 +3013,17 @@
             "suport tehnic"
           ],
           "match_reason": "city_match"
+        },
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "suport tehnic"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -1687,6 +3045,18 @@
       "excerpt": "",
       "profiles": {
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it support",
+            "support analyst"
+          ],
+          "match_reason": "city_match"
+        },
+        "ana": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
