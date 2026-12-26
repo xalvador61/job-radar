@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:21:02Z",
+  "generated_at": "2026-12-26T11:21:14Z",
   "total_jobs": 77,
   "profiles": [
     {
@@ -80,8 +80,8 @@
       "name": "jooble.org (RO)",
       "kind": "optional_api",
       "status": "ok",
-      "fetched": 300,
-      "errors": 0
+      "fetched": 180,
+      "errors": 4
     },
     {
       "name": "jsearch (Google Jobs)",
@@ -118,9 +118,9 @@
       "name": "ATS (workday)",
       "kind": "ats",
       "status": "partial",
-      "fetched": 171,
+      "fetched": 131,
       "companies": 6,
-      "errors": 1
+      "errors": 2
     }
   ],
   "jobs": [
@@ -456,16 +456,16 @@
       "excerpt": "...appropriate party of visitor arrival or direct visitors to appropriate office, department or employee. Maintain a professional and friendly... ...and confirm proper information for delivery. Office and Administrative Support Order office supplies, re-stock supply rooms, and...",
       "profiles": {
         "ana": {
-          "score": 78,
-          "role_group_id": "admin_work",
-          "role_group_label": "Admin & Operations",
-          "role_group_emoji": "📋",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "office manager",
             "administrative"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "📋",
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "score": 78
         }
       }
     },
@@ -942,26 +942,26 @@
       "excerpt": "Overview Microsoft Customer and Partner Solutions-Core (MCAPS) accelerates customer outcomes and business growth. By uniting product, engineering, marketing, sales, customer success, and partners around a common customer mission, we help customers realize value faster...",
       "profiles": {
         "ana": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "technical support"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         },
         "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "technical support"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         }
       }
     },
@@ -1108,27 +1108,27 @@
       "excerpt": "...SUMMARY LeadDell Technologies is enabling the next generation of AI and HPC infrastructure at unprecedented scale. Our Data Center Cabling Project Management team leads the successful deployment of complex physical network infrastructures that support large GPU clusters...",
       "profiles": {
         "ana": {
-          "score": 75,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 100,
+          "role_group_emoji": "🏢",
           "role_group_id": "datacenter",
           "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
+          "score": 75
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center",
             "cabling"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 100
         }
       }
     },
@@ -1150,30 +1150,30 @@
       "excerpt": "How do we picture you? You have availability to work in shifts. You have hardware troubleshooting experience. You own specific knowledge of equipment used by GTS: Cisco, Juniper, Huawei, Alcatel. You have technical knowledge and you like to put your passion ...",
       "profiles": {
         "ana": {
-          "score": 81,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "datacenter",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 100,
+          "role_group_emoji": "🏢",
           "role_group_id": "datacenter",
           "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
+          "score": 81
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "datacenter",
             "cisco",
             "hardware",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 100
         }
       }
     },
@@ -1195,27 +1195,27 @@
       "excerpt": "...este autonomy Un inginer bun în arhitectura retelei si intelege procesele tehnice si de fibra optica Ce vei face In rolul de Data Center Expert vei gestiona activitati de operare si mentenanta pentru echipamentele CORE asignate DataCenter, asigurand calitatea si...",
       "profiles": {
         "ana": {
-          "score": 75,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 100,
+          "role_group_emoji": "🏢",
           "role_group_id": "datacenter",
           "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
+          "score": 75
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center",
             "datacenter"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 100
         }
       }
     },
@@ -1237,26 +1237,26 @@
       "excerpt": "...The Data Center Deputy Design Manager supports the Design Manager in leading the multidisciplinary design delivery for complex Data Center projects across the EC portfolio. This role coordinates design teams, ensures adherence to AECOM’s design and delivery standards,...",
       "profiles": {
         "ana": {
-          "score": 75,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 75
         },
         "personal": {
-          "score": 93,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 93
         }
       }
     },
@@ -1278,26 +1278,26 @@
       "excerpt": "...third-party datacenters, in 190 countries and more than 400 locations. We deliver the work our clients order and engage independent technicians who live near those datacenters to carry out the hands-on jobs. Your contract is with RM Staffing B.V., the Reboot Monkey...",
       "profiles": {
         "ana": {
-          "score": 75,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 75
         },
         "personal": {
-          "score": 93,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 93
         }
       }
     },
@@ -1319,26 +1319,26 @@
       "excerpt": "...third-party datacenters, in 190 countries and more than 400 locations. We deliver the work our clients order and engage independent technicians who live near those datacenters to carry out the hands-on jobs. Your contract is with RM Staffing B.V., the Reboot Monkey...",
       "profiles": {
         "ana": {
-          "score": 75,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 75
         },
         "personal": {
-          "score": 93,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 93
         }
       }
     },
@@ -1360,71 +1360,26 @@
       "excerpt": "...provide cutting-edge connectivity solutions and technologies to ensure a vast array of devices stay seamlessly connected. Senior NOC Engineer - Romania About the role You will protect production service availability across the Wireless Logic estate. You will...",
       "profiles": {
         "ana": {
-          "score": 75,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "noc engineer"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 75,
+          "role_group_emoji": "🏢",
           "role_group_id": "datacenter",
           "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
+          "score": 75
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "noc engineer"
           ],
-          "match_reason": "city_match"
-        }
-      }
-    },
-    {
-      "id": "af3a85bf07f23abd",
-      "title": "IT Support Specialist (m/f/d)",
-      "company": "GOPA",
-      "location": "Bucureşti",
-      "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/-6142609378572444095?aq=4507615508648659044&brelb=100&bscr=93.57538&cid=153&ckey=IT+Support&elckey=5889739632521026536&jobAge=191&p=1&pos=7&rgn=9&scr=93.57538",
-      "source": "jooble.org",
-      "sources": [
-        "jooble.org"
-      ],
-      "posted_at": "2026-12-18T17:17:30.6227321+00:00",
-      "first_seen_at": "2026-12-25T21:32:22Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "...qualification in IT, Computer Science or a related field, or equivalent practical experience Previous experience in IT support, helpdesk or IT service operations Experience working with IT service management or ticketing platforms, ideally Ivanti Neurons for ITSM....",
-      "profiles": {
-        "ana": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
-          "badges": [],
-          "matched_keywords": [
-            "it support",
-            "support specialist",
-            "ticketing"
-          ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 70,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
-          "badges": [],
-          "matched_keywords": [
-            "it support",
-            "support specialist",
-            "ticketing"
-          ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 75
         }
       }
     },
@@ -1532,28 +1487,28 @@
       "excerpt": "...Science, System Engineering, or a related field, or equivalent practical experience. At least 1 year of experience in IT support, helpdesk, or system administration. Confident use of Windows: installation, configuration, and troubleshooting. Experience with a...",
       "profiles": {
         "ana": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "junior system administrator",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
         },
         "personal": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "junior system administrator",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
         }
       }
     },
@@ -1618,26 +1573,26 @@
       "excerpt": "...Job Description Summary Job Description ADMS Solutions & Support Engineer Location: Hybrid / Remote (Europe) Powering the grid requires unwavering reliability. As a Solutions & Support Engineer for our Advanced Distribution Management System (ADMS) software...",
       "profiles": {
         "ana": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         },
         "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         }
       }
     },
@@ -1659,26 +1614,26 @@
       "excerpt": "Junior Tehnician Suport Tehnic și Integrare Sisteme - București, Cotroceni CS Vision instalează și pune în funcțiune sisteme electronice și de rețea. Căutăm un absolvent sau o absolventă de facultate tehnică, la început de drum profesional, care vrea să învețe și să...",
       "profiles": {
         "ana": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "suport tehnic"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         },
         "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "suport tehnic"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         }
       }
     },
@@ -1825,26 +1780,26 @@
       "excerpt": "...Job Description: Field Technician Airbus Defence and Space is one of the three Divisions of the Airbus Group and Europe’s Number 1 defence and space company. It is the world’s second largest space company and one of the top 10 defence companies globally. Airbus Defence...",
       "profiles": {
         "ana": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "field technician"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         },
         "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "field technician"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         }
       }
     },
@@ -1866,26 +1821,26 @@
       "excerpt": "...employer prides itself on delivering excellence and fostering a supportive, high-performing workplace. ✔ Work model: Hybrid ✔ Office... ...Requirements Bachelor's degree. Previous experience in technical service. Fluent in English (spoken and written) - C1 level....",
       "profiles": {
         "ana": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "technical support"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         },
         "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "technical support"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         }
       }
     },
@@ -2009,6 +1964,49 @@
           "matched_keywords": [
             "technical support",
             "support engineer"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "af3a85bf07f23abd",
+      "title": "IT Support Specialist (m/f/d)",
+      "company": "GOPA",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-6142609378572444095?aq=4507615508648659044&brelb=100&bscr=93.57538&cid=153&ckey=IT+Support&elckey=5889739632521026536&jobAge=191&p=1&pos=7&rgn=9&scr=93.57538",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-18T17:17:30.6227321+00:00",
+      "first_seen_at": "2026-12-25T21:32:22Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...qualification in IT, Computer Science or a related field, or equivalent practical experience Previous experience in IT support, helpdesk or IT service operations Experience working with IT service management or ticketing platforms, ideally Ivanti Neurons for ITSM....",
+      "profiles": {
+        "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it support",
+            "support specialist"
+          ],
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it support",
+            "support specialist"
           ],
           "match_reason": "city_match"
         }
@@ -2724,27 +2722,27 @@
       "tags": [],
       "excerpt": "R31469",
       "profiles": {
-        "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
+        "ana": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "it asset management"
           ],
-          "match_reason": "city_match"
-        },
-        "ana": {
-          "score": 70,
+          "role_group_emoji": "📋",
           "role_group_id": "admin_work",
           "role_group_label": "Admin & Operations",
-          "role_group_emoji": "📋",
+          "score": 70
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "it asset management"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         }
       }
     },
@@ -2984,7 +2982,7 @@
       "tags": [],
       "excerpt": "REQ-10125320",
       "profiles": {
-        "personal": {
+        "ana": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
@@ -2995,7 +2993,7 @@
           ],
           "match_reason": "city_match"
         },
-        "ana": {
+        "personal": {
           "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
