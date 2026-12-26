@@ -54,6 +54,22 @@ class TestTelegramNotifier(unittest.TestCase):
         self.assertNotIn("9.", msg)
         self.assertIn("https://xalvador61.github.io/job-radar/", msg)
 
+    def test_resolve_bot_token_prefers_profile_secret_with_fallback(self) -> None:
+        import os
+        from src.notifier import TelegramNotifier
+
+        notifier = TelegramNotifier(bot_token="default_tok", dry_run=True)
+        ana_prof = {"id": "ana", "telegram": {"bot_token_env": "TELEGRAM_BOT_TOKEN_ANA_TEST"}}
+
+        os.environ.pop("TELEGRAM_BOT_TOKEN_ANA_TEST", None)
+        self.assertEqual(notifier.resolve_bot_token(ana_prof), "default_tok")
+
+        os.environ["TELEGRAM_BOT_TOKEN_ANA_TEST"] = "ana_tok"
+        try:
+            self.assertEqual(notifier.resolve_bot_token(ana_prof), "ana_tok")
+        finally:
+            os.environ.pop("TELEGRAM_BOT_TOKEN_ANA_TEST", None)
+
 
 if __name__ == "__main__":
     unittest.main()

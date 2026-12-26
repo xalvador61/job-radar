@@ -93,20 +93,36 @@ class TelegramNotifier:
     def configured(self) -> bool:
         return bool(self.bot_token)
 
+    def resolve_bot_token(self, profile: dict[str, Any]) -> str:
+        tg_cfg = profile.get("telegram", {}) or {}
+        env_name = tg_cfg.get("bot_token_env") or ""
+        if env_name:
+            per_profile = (os.environ.get(env_name) or "").strip()
+            if per_profile:
+                return per_profile
+        return self.bot_token
+
     def resolve_chat_id(self, profile: dict[str, Any]) -> str:
         tg_cfg = profile.get("telegram", {}) or {}
         env_name = tg_cfg.get("chat_id_env") or "TELEGRAM_CHAT_ID"
         chat_id = (os.environ.get(env_name) or tg_cfg.get("chat_id") or "").strip()
         return chat_id
 
-    def send_message(self, chat_id: str, html_text: str, reply_markup: dict[str, Any] | None = None) -> bool:
+    def send_message(
+        self,
+        chat_id: str,
+        html_text: str,
+        reply_markup: dict[str, Any] | None = None,
+        bot_token: str | None = None,
+    ) -> bool:
+        token = (bot_token or self.bot_token or "").strip()
         if self.dry_run:
             print(f"[DRY-RUN Telegram -> {chat_id}]\n{html_text}\n---")
             return True
-        if not self.bot_token or not chat_id:
+        if not token or not chat_id:
             return False
 
-        endpoint = f"https://api.telegram.org/bot{self.bot_token}/sendMessage"
+        endpoint = f"https://api.telegram.org/bot{token}/sendMessage"
         payload: dict[str, Any] = {
             "chat_id": chat_id,
             "text": html_text,
@@ -136,7 +152,13 @@ class TelegramNotifier:
                 time.sleep(1.5)
         return False
 
-    def send_job_alert(self, chat_id: str, record: dict[str, Any], profile_id: str) -> bool:
+    def send_job_alert(
+        self,
+        chat_id: str,
+        record: dict[str, Any],
+        profile_id: str,
+        bot_token: str | None = None,
+    ) -> bool:
         text = format_job_alert(record, profile_id)
         url = record.get("url", "")
         markup = (
@@ -144,7 +166,7 @@ class TelegramNotifier:
             if url.startswith("http")
             else None
         )
-        ok = self.send_message(chat_id, text, reply_markup=markup)
+        ok = self.send_message(chat_id, text, reply_markup=markup, bot_token=bot_token)
         if ok and not self.dry_run:
             time.sleep(0.4)  # gentle pacing to avoid Telegram flood limits
         return ok

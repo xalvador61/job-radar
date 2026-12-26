@@ -172,13 +172,15 @@ def run_scan(
     print(f"[INFO] Matched: {len(matched_jobs)} currently open ({new_count} brand-new in state).")
 
     # 4. Send Telegram notifications per profile (only for un-notified matches!)
-    sent_total = 0
     if not no_notify:
         for prof in profiles:
             pid = prof["id"]
+            bot_token = notifier.resolve_bot_token(prof)
             chat_id = notifier.resolve_chat_id(prof)
-            if not dry_run and (not notifier.configured or not chat_id):
-                print(f"[INFO] Telegram skipped for '{pid}' (set TELEGRAM_BOT_TOKEN and {prof.get('telegram', {}).get('chat_id_env', 'TELEGRAM_CHAT_ID')}).")
+            if not dry_run and (not bot_token or not chat_id):
+                tok_env = (prof.get("telegram", {}) or {}).get("bot_token_env") or "TELEGRAM_BOT_TOKEN"
+                chat_env = (prof.get("telegram", {}) or {}).get("chat_id_env") or "TELEGRAM_CHAT_ID"
+                print(f"[INFO] Telegram skipped for '{pid}' (set {tok_env} and {chat_env}).")
                 continue
 
             unnotified = [
@@ -189,14 +191,15 @@ def run_scan(
             if not unnotified:
                 continue
 
+            sent_for_profile = 0
             if not state.is_profile_bootstrapped(pid):
                 # First Telegram run -> send 1 concise welcome digest instead of flooding 20+ messages
                 digest = format_bootstrap_digest(unnotified, prof, dashboard_url=dashboard_url)
-                if notifier.send_message(chat_id or "DRY_RUN", digest):
+                if notifier.send_message(chat_id or "DRY_RUN", digest, bot_token=bot_token):
                     for rec in unnotified:
                         state.mark_notified(rec["id"], pid)
                     state.mark_profile_bootstrapped(pid)
-                    sent_total += 1
+                    sent_for_profile += 1
                     print(f"[INFO] Sent first-run Telegram welcome digest for '{pid}' ({len(unnotified)} jobs indexed).")
             else:
                 # Subsequent runs -> immediate individual alerts for every new job!
@@ -209,21 +212,21 @@ def run_scan(
                 overflow = unnotified[max_alerts:]
 
                 for rec in to_send:
-                    if notifier.send_job_alert(chat_id or "DRY_RUN", rec, pid):
+                    if notifier.send_job_alert(chat_id or "DRY_RUN", rec, pid, bot_token=bot_token):
                         state.mark_notified(rec["id"], pid)
-                        sent_total += 1
+                        sent_for_profile += 1
 
                 if overflow:
                     extra_msg = (
                         f"➕ Inca <b>{len(overflow)}</b> joburi noi au fost adaugate in Dashboard."
                         + (f'\n📊 <a href="{dashboard_url}">Vezi toate joburile</a>' if dashboard_url else "")
                     )
-                    if notifier.send_message(chat_id or "DRY_RUN", extra_msg):
+                    if notifier.send_message(chat_id or "DRY_RUN", extra_msg, bot_token=bot_token):
                         for rec in overflow:
                             state.mark_notified(rec["id"], pid)
-                        sent_total += 1
+                        sent_for_profile += 1
 
-                print(f"[INFO] Sent {sent_total} immediate Telegram alert(s) for '{pid}'.")
+                print(f"[INFO] Sent {sent_for_profile} immediate Telegram alert(s) for '{pid}'.")
 
     # 5. Persist state & export dashboard JSON
     state.data["last_scan_at"] = utc_now_iso()

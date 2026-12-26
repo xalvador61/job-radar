@@ -6,7 +6,9 @@ name: "Ana · Admin & IT Support"
 enabled: true
 
 telegram:
-  # Adauga ID-ul numeric de Telegram al Anei in GitHub Secrets sub numele TELEGRAM_CHAT_ID_ANA
+  # Daca Ana are propriul bot, adauga token-ul in GitHub Secrets ca TELEGRAM_BOT_TOKEN_ANA
+  # (daca nu il setezi, foloseste automat botul principal TELEGRAM_BOT_TOKEN)
+  bot_token_env: TELEGRAM_BOT_TOKEN_ANA
   chat_id_env: TELEGRAM_CHAT_ID_ANA
   max_alerts_per_run: 12
 
