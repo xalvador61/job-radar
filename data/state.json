@@ -9,7 +9,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "0023ee30ed99de48",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "București",
       "notified_profiles": [
         "ana"
@@ -123,6 +123,42 @@
       "url": "https://ro.jooble.org/desc/-61453066947463035?aq=3724007490691228112&brelb=110&bscr=2072.8237&cid=153&ckey=Data+Center&elckey=8640389394926336669&jobAge=47&p=1&pos=10&rgn=9&scr=2072.8237",
       "workmode": "unknown"
     },
+    "02aa0bda46b44873": {
+      "company": "Playson",
+      "excerpt": "About the Role We're looking for a People Operations Partner who can bring operational clarity into a fast-moving environment and help scale People Operations through strong execution, process thinking, coordination, and automation. To be considered for this specific role, you MU",
+      "first_seen_at": "2026-12-26T15:41:03Z",
+      "id": "02aa0bda46b44873",
+      "last_seen_at": "2026-12-26T15:41:03Z",
+      "location": "Europe",
+      "notified_profiles": [
+        "ana"
+      ],
+      "posted_at": "2026-12-26T12:36:00+00:00",
+      "profiles": {
+        "ana": {
+          "badges": [],
+          "match_reason": "remote_region_match",
+          "matched_keywords": [
+            "people operations"
+          ],
+          "role_group_emoji": "📋",
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "score": 65
+        }
+      },
+      "salary": null,
+      "source": "jobicy.com",
+      "sources": [
+        "jobicy.com"
+      ],
+      "tags": [
+        "HR & Recruiting"
+      ],
+      "title": "People Operations Partner",
+      "url": "https://jobicy.com/jobs/171830-people-operations-partner-3",
+      "workmode": "remote"
+    },
     "07a4011adba251ac": {
       "company": "Tosim Energy",
       "excerpt": "...finanțare nerambursabilă: Electric-UP, Casa Verde Fotovoltaice, Start-UP Nation, Fondul de Modernizare Deschidem primul post administrativ din creșterea echipei în 2026. &##128188; Postul Cauți un job stabil într-o echipă mică, dar serioasă, unde munca ta chiar contează...",
@@ -208,7 +244,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "0aee08a050f8682b",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Home based - EMEA",
       "notified_profiles": [
         "ana"
@@ -416,7 +452,7 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "160dc43b198e1b96",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Bucuresti",
       "notified_profiles": [
         "personal",
@@ -465,7 +501,7 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "1625af15b02962bb",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Bucuresti",
       "notified_profiles": [
         "personal",
@@ -560,13 +596,27 @@
       "excerpt": "Job Description The Technical Support Analyst is responsible for 1st level support for Oracle Hospitality OPERA product suite (OPERA PMS, OXI, OWS, S&C, Reporting & Analytics) and associated hotel interfaces. Oracle Hospitality is looking for talented professionals, this is your",
       "first_seen_at": "2026-12-25T21:37:19Z",
       "id": "3738ae1316d327b0",
-      "last_seen_at": "2026-12-26T07:25:46Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Bucharest, Bucharest, Romania",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-24T21:00:00.000Z",
       "profiles": {
+        "ana": {
+          "badges": [],
+          "match_reason": "city_match",
+          "matched_keywords": [
+            "support analyst",
+            "excel",
+            "troubleshooting"
+          ],
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 81
+        },
         "personal": {
           "badges": [],
           "match_reason": "city_match",
@@ -596,7 +646,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "3cd9132b171f30b7",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "București",
       "notified_profiles": [
         "ana"
@@ -841,13 +891,25 @@
       "excerpt": "Who We Are Worldline helps businesses of all shapes and sizes to accelerate their growth journey - quickly, simply, and securely. We are the innovators at the heart of the payments technology industry, shaping how the world pays and gets paid. Our technology powers the growth of",
       "first_seen_at": "2026-12-25T21:37:19Z",
       "id": "5691cb55d19f8f84",
-      "last_seen_at": "2026-12-26T07:25:46Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Bucharest, Bucharest, Romania",
       "notified_profiles": [
-        "personal"
+        "personal",
+        "ana"
       ],
       "posted_at": "2026-12-24T21:00:00.000Z",
       "profiles": {
+        "ana": {
+          "badges": [],
+          "match_reason": "city_match",
+          "matched_keywords": [
+            "service desk"
+          ],
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
+        },
         "personal": {
           "badges": [],
           "match_reason": "city_match",
@@ -875,7 +937,7 @@
       "excerpt": "Job description Ești o persoană organizată, îți place să găsești soluții și vorbești fluent limbile spaniolă și engleză? Alătură-te unei companii multinaționale de top, cu prezență în 130 de țări și peste 16.500 de angajați, specializată în soluții de igienă, curățenie...",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5955559345c27832",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "București",
       "notified_profiles": [
         "personal"
@@ -1029,7 +1091,7 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5dc95c529cbdaced",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "personal",
@@ -1077,7 +1139,7 @@
       "excerpt": "<p>This is a fast-paced engineering role in Linux-based software-defined infrastructure and applications, covering all layers of the stack, including bare metal, virtualization (KVM) and containerization (Docker and LXC/LXD), storage (Ceph and Linux filesystems), networking (OVS,",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "6348f25410520633",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -1129,7 +1191,7 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "63cf828550e8f57b",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "personal",
@@ -1443,7 +1505,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8005f03d99082dfe",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Alba Iulia, Arad, Bacău, Baia Mare, Bistrița, Brașov, Brăila, București, Cluj-Napoca, Constanța, Mediaș, Oradea, Piatra Neamț, Satu-Mare, Târgu Mureș, Timișoara, Turda, Iași, Sibiu",
       "notified_profiles": [
         "ana"
@@ -1480,7 +1542,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "822bdff81b6dfaa6",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
       "notified_profiles": [
         "ana"
@@ -1629,7 +1691,7 @@
       "excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABO",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8900dedd9b5d40a8",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "ana"
@@ -1663,7 +1725,7 @@
       "excerpt": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities. ROLE SUMMARY Sophos is a global leader in cybersecurity, protecting organizations of all sizes from advanced cyber threats. The Office",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8b5d355fd13cc948",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Bucharest, Romania",
       "notified_profiles": [
         "ana"
@@ -1952,7 +2014,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "a41365983c72d3c1",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "București",
       "notified_profiles": [
         "personal",
@@ -2076,12 +2138,64 @@
       "url": "https://ro.jooble.org/desc/473123629716086429?aq=6296711777918961798&brelb=110&bscr=34.45459&cid=153&ckey=Administrative+Assistant&elckey=7761414179610781137&jobAge=347&p=1&pos=10&rgn=9&scr=34.45459",
       "workmode": "unknown"
     },
+    "a61c611595779283": {
+      "company": "Webbing",
+      "excerpt": "About Webbing Founded in early 2010, Webbing is a global data MVNO that delivers enterprise grade, global connectivity and IoT services across more than 200 countries and 600+ mobile carriers' networks. Webbing's secured network delivers network protection and web content intelli",
+      "first_seen_at": "2026-12-26T15:41:03Z",
+      "id": "a61c611595779283",
+      "last_seen_at": "2026-12-26T15:41:03Z",
+      "location": "Bucharest, Bucharest, Romania",
+      "notified_profiles": [
+        "ana",
+        "personal"
+      ],
+      "posted_at": "2026-12-24T15:00:00.000Z",
+      "profiles": {
+        "ana": {
+          "badges": [],
+          "match_reason": "city_match",
+          "matched_keywords": [
+            "operations engineer",
+            "excel",
+            "linux",
+            "troubleshooting"
+          ],
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 89
+        },
+        "personal": {
+          "badges": [],
+          "match_reason": "city_match",
+          "matched_keywords": [
+            "operations engineer",
+            "linux",
+            "networking",
+            "troubleshooting"
+          ],
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 89
+        }
+      },
+      "salary": null,
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "tags": [],
+      "title": "Network Engineering Operations Engineer",
+      "url": "https://ro.linkedin.com/jobs/view/network-engineering-operations-engineer-at-webbing-4487484748",
+      "workmode": "unknown"
+    },
     "ae7aea9c4fd76e7f": {
       "company": "Canonical",
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ae7aea9c4fd76e7f",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -2181,7 +2295,7 @@
       "excerpt": "<h2>&nbsp;</h2> <h2>About the job</h2> <p>The world’s most critical--and at risk--business applications have been neglected for far too long. Onapsis eliminates this blind spot by providing cybersecurity solutions dedicated to business-critical applications. Whether running on pr",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "afefa34356aa6bb2",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Bucharest, Bucharest, Romania",
       "notified_profiles": [
         "personal",
@@ -2270,7 +2384,7 @@
       "excerpt": "clouddevops | DevOps | Senior | Python AWS Docker Cloud Linux Airflow AWS Ansible CI/CD Cloud Confluence DevOps Docker EC2 JIRA Kubernetes Linux Perl Python Terraform English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "b2ccc944cf456c7f",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "NJ, US, Romania",
       "notified_profiles": [
         "personal",
@@ -2380,7 +2494,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "b973e287e2dd23e7",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "București",
       "notified_profiles": [
         "personal",
@@ -2428,7 +2542,7 @@
       "excerpt": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 S",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "bb38ba25cf3e0155",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Worldwide",
       "notified_profiles": [
         "personal",
@@ -2634,7 +2748,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "c88b801fc21a4ee2",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -3028,7 +3142,7 @@
       "excerpt": "support | Support | Regular | API PHP CSS HTML5 Linux Support JavaScript Linux Marketing MongoDB PHP Web Vue API CSS HTML5 English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "f25f07932e65ba53",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Bucuresti, Romania",
       "notified_profiles": [
         "personal",
@@ -3279,7 +3393,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ff2d33c4e7756864",
-      "last_seen_at": "2026-12-26T11:21:14Z",
+      "last_seen_at": "2026-12-26T15:41:03Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -3325,9 +3439,9 @@
       "workmode": "remote"
     }
   },
-  "last_scan_at": "2026-12-26T11:21:14Z",
+  "last_scan_at": "2026-12-26T15:41:06Z",
   "source_last_run": {
-    "jsearch": "2026-12-26T07:25:39Z"
+    "jsearch": "2026-12-26T15:40:55Z"
   },
   "version": 1
 }
