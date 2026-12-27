@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T08:21:04Z",
-  "total_jobs": 80,
+  "generated_at": "2026-12-27T16:21:12Z",
+  "total_jobs": 81,
   "profiles": [
     {
       "id": "ana",
@@ -45,7 +45,7 @@
       "name": "peviitor.ro",
       "kind": "public_api",
       "status": "ok",
-      "fetched": 108,
+      "fetched": 107,
       "errors": 1
     },
     {
@@ -94,7 +94,7 @@
       "name": "ATS (greenhouse)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 3809,
+      "fetched": 3811,
       "companies": 17,
       "errors": 0
     },
@@ -118,12 +118,55 @@
       "name": "ATS (workday)",
       "kind": "ats",
       "status": "partial",
-      "fetched": 65,
+      "fetched": 40,
       "companies": 6,
-      "errors": 4
+      "errors": 5
     }
   ],
   "jobs": [
+    {
+      "id": "94372eedc4f6dca8",
+      "title": "Support Engineer",
+      "company": "Inetum",
+      "location": "Bucharest, Bucharest, Romania",
+      "workmode": "unknown",
+      "url": "https://ro.linkedin.com/jobs/view/support-engineer-at-inetum-4493006420",
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "posted_at": "2026-12-27T12:00:00.000Z",
+      "first_seen_at": "2026-12-27T16:21:10Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "About Inetum Inetum is a European leader in digital services. For businesses, public sector organizations, and society as a whole, the group’s 26,000 consultants and specialists work every day to create tangible digital impact: solutions that contribute to performance, innovation",
+      "profiles": {
+        "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
     {
       "id": "71e613e3d66175c9",
       "title": "IT Support Specialist",
@@ -193,32 +236,32 @@
       "excerpt": "About Webbing Founded in early 2010, Webbing is a global data MVNO that delivers enterprise grade, global connectivity and IoT services across more than 200 countries and 600+ mobile carriers' networks. Webbing's secured network delivers network protection and web content intelli",
       "profiles": {
         "ana": {
-          "score": 89,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "operations engineer",
             "excel",
             "linux",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 89,
+          "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
+          "score": 89
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "operations engineer",
             "linux",
             "networking",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 89
         }
       }
     },
@@ -1146,30 +1189,30 @@
       "excerpt": "Job Description The Technical Support Analyst is responsible for 1st level support for Oracle Hospitality OPERA product suite (OPERA PMS, OXI, OWS, S&C, Reporting & Analytics) and associated hotel interfaces. Oracle Hospitality is looking for talented professionals, this is your",
       "profiles": {
         "ana": {
-          "score": 81,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "excel",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 78,
+          "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
+          "score": 81
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "troubleshooting",
             "vmware"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 78
         }
       }
     },
@@ -1191,26 +1234,26 @@
       "excerpt": "Who We Are Worldline helps businesses of all shapes and sizes to accelerate their growth journey - quickly, simply, and securely. We are the innovators at the heart of the payments technology industry, shaping how the world pays and gets paid. Our technology powers the growth of",
       "profiles": {
         "ana": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "service desk"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         },
         "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "service desk"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         }
       }
     },
@@ -1720,37 +1763,38 @@
       "url": "https://ro.jooble.org/desc/-1957783514513881582?aq=4507615508648659044&brelb=100&bscr=79.52188&cid=153&ckey=IT+Support&elckey=5889739632521026536&jobAge=935&p=1&pos=17&rgn=9&scr=79.52188",
       "source": "jooble.org",
       "sources": [
-        "jooble.org"
+        "jooble.org",
+        "jsearch:LinkedIn"
       ],
       "posted_at": "2026-11-17T00:00:00.0000000",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "salary": null,
       "tags": [],
-      "excerpt": "...solving, and making a meaningful impact? Join Oracle Health as a Support Engineer and help support the technology that connects... ...troubleshooting. Good understanding of databases, applications, or general IT concepts. Excellent written and verbal communication skills...",
+      "excerpt": "Job Description Are you passionate about technology, problem-solving, and making a meaningful impact? Join Oracle Health as a Support Engineer and help support the technology that connects healthcare systems and enables efficient patient care. As part of our Interoperability & In",
       "profiles": {
         "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         }
       }
     },
