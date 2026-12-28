@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:01:35Z",
+  "generated_at": "2026-12-28T17:21:11Z",
   "total_jobs": 83,
   "profiles": [
     {
@@ -45,7 +45,7 @@
       "name": "peviitor.ro",
       "kind": "public_api",
       "status": "ok",
-      "fetched": 107,
+      "fetched": 121,
       "errors": 1
     },
     {
@@ -59,7 +59,7 @@
       "name": "remotive.com",
       "kind": "remote_board",
       "status": "ok",
-      "fetched": 11,
+      "fetched": 10,
       "errors": 0
     },
     {
@@ -87,14 +87,14 @@
       "name": "jsearch (openwebninja:v2)",
       "kind": "optional_api",
       "status": "ok",
-      "fetched": 20,
+      "fetched": 19,
       "errors": 0
     },
     {
       "name": "ATS (greenhouse)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 3809,
+      "fetched": 3801,
       "companies": 17,
       "errors": 0
     },
@@ -102,7 +102,7 @@
       "name": "ATS (smartrecruiters)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 321,
+      "fetched": 323,
       "companies": 9,
       "errors": 0
     },
@@ -110,7 +110,7 @@
       "name": "ATS (ashby)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 580,
+      "fetched": 577,
       "companies": 7,
       "errors": 0
     },
@@ -118,9 +118,9 @@
       "name": "ATS (workday)",
       "kind": "ats",
       "status": "partial",
-      "fetched": 65,
+      "fetched": 40,
       "companies": 6,
-      "errors": 4
+      "errors": 5
     }
   ],
   "jobs": [
@@ -278,25 +278,22 @@
       "excerpt": "Job Description Join an international organization from the retail sector, operating a modern warehouse infrastructure supporting large-scale distribution operations. The company focuses on maintaining high operational standards, ensuring business continuity, and minimizing downt",
       "profiles": {
         "ana": {
-          "score": 77,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "it support",
             "support specialist",
             "jira",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 100,
+          "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
+          "score": 77
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "it support",
             "support specialist",
@@ -307,7 +304,10 @@
             "troubleshooting",
             "jira"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 100
         }
       }
     },
@@ -936,15 +936,15 @@
       "excerpt": "",
       "profiles": {
         "ana": {
-          "score": 70,
-          "role_group_id": "admin_work",
-          "role_group_label": "Admin & Operations",
-          "role_group_emoji": "📋",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "front desk"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "📋",
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "score": 70
         }
       }
     },
