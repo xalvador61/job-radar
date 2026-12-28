@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:21:19Z",
+  "generated_at": "2026-12-28T09:01:35Z",
   "total_jobs": 83,
   "profiles": [
     {
@@ -84,10 +84,10 @@
       "errors": 10
     },
     {
-      "name": "jsearch (Google Jobs)",
+      "name": "jsearch (openwebninja:v2)",
       "kind": "optional_api",
-      "status": "throttled (runs every 8h)",
-      "fetched": 0,
+      "status": "ok",
+      "fetched": 20,
       "errors": 0
     },
     {
@@ -110,7 +110,7 @@
       "name": "ATS (ashby)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 579,
+      "fetched": 580,
       "companies": 7,
       "errors": 0
     },
@@ -147,26 +147,26 @@
       "excerpt": "What are we looking for? We're hiring a Technical Support Engineer for weekend coverage (Thursday to Monday) to help our top customers successfully build and scale their apps.",
       "profiles": {
         "ana": {
-          "score": 60,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "remote_region_match",
           "matched_keywords": [
             "support engineer"
           ],
-          "match_reason": "remote_region_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 60
         },
         "personal": {
-          "score": 60,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "remote_region_match",
           "matched_keywords": [
             "support engineer"
           ],
-          "match_reason": "remote_region_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 60
         }
       }
     },
@@ -188,21 +188,24 @@
       "excerpt": "Job Description Summary Job Description ADMS Solutions & Support Engineer Location: Hybrid / Remote (Europe) Powering the grid requires unwavering reliability. As a Solutions & Support Engineer for our Advanced Distribution Management System (ADMS) software, you ensure critical e",
       "profiles": {
         "ana": {
+          "score": 79,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "linux",
             "itil"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 79
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 93,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "linux",
@@ -210,10 +213,7 @@
             "aws",
             "itil"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 93
+          "match_reason": "city_match"
         }
       }
     },
@@ -235,28 +235,28 @@
       "excerpt": "About Inetum Inetum is a European leader in digital services. For businesses, public sector organizations, and society as a whole, the group’s 26,000 consultants and specialists work every day to create tangible digital impact: solutions that contribute to performance, innovation",
       "profiles": {
         "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         }
       }
     },
@@ -278,22 +278,25 @@
       "excerpt": "Job Description Join an international organization from the retail sector, operating a modern warehouse infrastructure supporting large-scale distribution operations. The company focuses on maintaining high operational standards, ensuring business continuity, and minimizing downt",
       "profiles": {
         "ana": {
+          "score": 77,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "it support",
             "support specialist",
             "jira",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 77
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 100,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "it support",
             "support specialist",
@@ -304,10 +307,7 @@
             "troubleshooting",
             "jira"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 100
+          "match_reason": "city_match"
         }
       }
     },
@@ -1866,28 +1866,28 @@
       "excerpt": "Job Description Are you passionate about technology, problem-solving, and making a meaningful impact? Join Oracle Health as a Support Engineer and help support the technology that connects healthcare systems and enables efficient patient care. As part of our Interoperability & In",
       "profiles": {
         "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         }
       }
     },
