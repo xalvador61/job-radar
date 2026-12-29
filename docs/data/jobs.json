@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T09:41:09Z",
-  "total_jobs": 88,
+  "generated_at": "2026-12-29T18:01:41Z",
+  "total_jobs": 89,
   "profiles": [
     {
       "id": "ana",
@@ -45,7 +45,7 @@
       "name": "peviitor.ro",
       "kind": "public_api",
       "status": "ok",
-      "fetched": 109,
+      "fetched": 119,
       "errors": 1
     },
     {
@@ -94,7 +94,7 @@
       "name": "ATS (greenhouse)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 3795,
+      "fetched": 3781,
       "companies": 17,
       "errors": 0
     },
@@ -110,7 +110,7 @@
       "name": "ATS (ashby)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 578,
+      "fetched": 577,
       "companies": 7,
       "errors": 0
     },
@@ -118,12 +118,59 @@
       "name": "ATS (workday)",
       "kind": "ats",
       "status": "partial",
-      "fetched": 65,
+      "fetched": 40,
       "companies": 6,
-      "errors": 4
+      "errors": 5
     }
   ],
   "jobs": [
+    {
+      "id": "d8a9468415553030",
+      "title": "IT Service Desk Analyst",
+      "company": "Bontropdt EU",
+      "location": "Bucharest, Romania",
+      "workmode": "unknown",
+      "url": "https://ro.linkedin.com/jobs/view/it-service-desk-analyst-at-bontropdt-eu-4505073886",
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "posted_at": "2026-12-29T13:00:00.000Z",
+      "first_seen_at": "2026-12-29T18:01:40Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Company Description Bontropdt EU is a multinational technology service provider specializing in digital intelligence operations for global clients. With service centers across Greater China, Europe, the Middle East, the Americas, and Southeast Asia, the company delivers integrate",
+      "profiles": {
+        "ana": {
+          "score": 83,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "service desk",
+            "ticketing",
+            "troubleshooting",
+            "itil"
+          ],
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 82,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "service desk",
+            "troubleshooting",
+            "itil",
+            "ticketing"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
     {
       "id": "23a51cb1ea1533a1",
       "title": "Desktop Support Engineer",
@@ -187,29 +234,29 @@
       "excerpt": "Short Company Description Factbird helps manufacturers turn real-time production data into decisions they can actually act on. We help manufacturers see why their lines stop and what to fix first. Its production monitoring and OEE software collects live data from machines and ope",
       "profiles": {
         "ana": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support specialist",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 79,
+          "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
+          "score": 71
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support specialist",
             "hardware",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 79
         }
       }
     },
@@ -380,24 +427,21 @@
       "excerpt": "Job Description Summary Job Description ADMS Solutions & Support Engineer Location: Hybrid / Remote (Europe) Powering the grid requires unwavering reliability. As a Solutions & Support Engineer for our Advanced Distribution Management System (ADMS) software, you ensure critical e",
       "profiles": {
         "ana": {
-          "score": 79,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "linux",
             "itil"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 93,
+          "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
+          "score": 79
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "linux",
@@ -405,7 +449,10 @@
             "aws",
             "itil"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 93
         }
       }
     },
@@ -427,28 +474,28 @@
       "excerpt": "About Inetum Inetum is a European leader in digital services. For businesses, public sector organizations, and society as a whole, the group’s 26,000 consultants and specialists work every day to create tangible digital impact: solutions that contribute to performance, innovation",
       "profiles": {
         "ana": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
         },
         "personal": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
         }
       }
     },
@@ -1474,30 +1521,30 @@
       "excerpt": "Job Description The Technical Support Analyst is responsible for 1st level support for Oracle Hospitality OPERA product suite (OPERA PMS, OXI, OWS, S&C, Reporting & Analytics) and associated hotel interfaces. Oracle Hospitality is looking for talented professionals, this is your",
       "profiles": {
         "ana": {
+          "score": 81,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "excel",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 81
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 78,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "troubleshooting",
             "vmware"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 78
+          "match_reason": "city_match"
         }
       }
     },
@@ -1706,11 +1753,12 @@
       "title": "Data Center Deputy Design Manager",
       "company": "AECOM",
       "location": "Bucureşti",
-      "workmode": "unknown",
+      "workmode": "hybrid",
       "url": "https://ro.jooble.org/desc/7419041791505634418?aq=3724007490691228112&brelb=100&bscr=2102.652&cid=153&ckey=Data+Center&elckey=8640389394926336669&jobAge=229&p=1&pos=5&rgn=9&scr=2102.652",
       "source": "jooble.org",
       "sources": [
-        "jooble.org"
+        "jooble.org",
+        "smartrecruiters:AECOM2"
       ],
       "posted_at": "2026-12-16T10:26:47.2201156+00:00",
       "first_seen_at": "2026-12-25T21:32:22Z",
@@ -1719,26 +1767,26 @@
       "excerpt": "...The Data Center Deputy Design Manager supports the Design Manager in leading the multidisciplinary design delivery for complex Data Center projects across the EC portfolio. This role coordinates design teams, ensures adherence to AECOM’s design and delivery standards,...",
       "profiles": {
         "ana": {
+          "score": 75,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "role_group_emoji": "🏢",
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "score": 75
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 93,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "role_group_emoji": "🏢",
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "score": 93
+          "match_reason": "city_match"
         }
       }
     },
@@ -3550,28 +3598,28 @@
       "excerpt": "",
       "profiles": {
         "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "it support",
             "support analyst"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "it support",
             "support analyst"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "match_reason": "city_match"
         }
       }
     }
