@@ -9,7 +9,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "0023ee30ed99de48",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "București",
       "notified_profiles": [
         "ana"
@@ -244,7 +244,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "0aee08a050f8682b",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Home based - EMEA",
       "notified_profiles": [
         "ana"
@@ -452,7 +452,7 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "160dc43b198e1b96",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Bucuresti",
       "notified_profiles": [
         "personal",
@@ -501,7 +501,7 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "1625af15b02962bb",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Bucuresti",
       "notified_profiles": [
         "personal",
@@ -590,6 +590,56 @@
       "title": "Support Specialist (Tier 1) - Remote",
       "url": "https://ro.jooble.org/desc/-4166798740434363198?aq=-7019817411957289114&brelb=110&bscr=79.59702&cid=153&ckey=Service+Desk&elckey=91204417510729283&jobAge=26&p=1&pos=18&rgn=9&scr=79.59702",
       "workmode": "remote"
+    },
+    "23a51cb1ea1533a1": {
+      "company": "ThunderSoft",
+      "excerpt": "Main responsibilities: 1. Provide user support and resolve common desktop issues encountered by users during usage. 2. Assist in writing and updating desktop operation manuals to ensure their accuracy. 3. Cooperate with other IT teams on related work involving desktop devices. Jo",
+      "first_seen_at": "2026-12-29T09:41:07Z",
+      "id": "23a51cb1ea1533a1",
+      "last_seen_at": "2026-12-29T09:41:07Z",
+      "location": "Bucharest, Romania",
+      "notified_profiles": [
+        "ana",
+        "personal"
+      ],
+      "posted_at": "2026-12-29T06:00:00.000Z",
+      "profiles": {
+        "ana": {
+          "badges": [],
+          "match_reason": "city_match",
+          "matched_keywords": [
+            "desktop support",
+            "support engineer",
+            "troubleshooting"
+          ],
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
+        },
+        "personal": {
+          "badges": [],
+          "match_reason": "city_match",
+          "matched_keywords": [
+            "desktop support",
+            "support engineer",
+            "troubleshooting"
+          ],
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
+        }
+      },
+      "salary": null,
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "tags": [],
+      "title": "Desktop Support Engineer",
+      "url": "https://ro.linkedin.com/jobs/view/desktop-support-engineer-at-thundersoft-4505839663",
+      "workmode": "unknown"
     },
     "2c5c4f9cc57269f3": {
       "company": "ING Hubs Romania",
@@ -743,7 +793,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "3cd9132b171f30b7",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "București",
       "notified_profiles": [
         "ana"
@@ -1034,7 +1084,7 @@
       "excerpt": "Job description Ești o persoană organizată, îți place să găsești soluții și vorbești fluent limbile spaniolă și engleză? Alătură-te unei companii multinaționale de top, cu prezență în 130 de țări și peste 16.500 de angajați, specializată în soluții de igienă, curățenie...",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5955559345c27832",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "București",
       "notified_profiles": [
         "personal"
@@ -1188,7 +1238,7 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5dc95c529cbdaced",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "personal",
@@ -1271,7 +1321,7 @@
       "excerpt": "<p>This is a fast-paced engineering role in Linux-based software-defined infrastructure and applications, covering all layers of the stack, including bare metal, virtualization (KVM) and containerization (Docker and LXC/LXD), storage (Ceph and Linux filesystems), networking (OVS,",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "6348f25410520633",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -1323,7 +1373,7 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "63cf828550e8f57b",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "personal",
@@ -1693,7 +1743,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8005f03d99082dfe",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Alba Iulia, Arad, Bacău, Baia Mare, Bistrița, Brașov, Brăila, București, Cluj-Napoca, Constanța, Mediaș, Oradea, Piatra Neamț, Satu-Mare, Târgu Mureș, Timișoara, Turda, Iași, Sibiu",
       "notified_profiles": [
         "ana"
@@ -1730,7 +1780,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "822bdff81b6dfaa6",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
       "notified_profiles": [
         "ana"
@@ -1879,7 +1929,7 @@
       "excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABO",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8900dedd9b5d40a8",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "ana"
@@ -1913,7 +1963,7 @@
       "excerpt": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities. ROLE SUMMARY Sophos is a global leader in cybersecurity, protecting organizations of all sizes from advanced cyber threats. The Office",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8b5d355fd13cc948",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Bucharest, Romania",
       "notified_profiles": [
         "ana"
@@ -2064,7 +2114,7 @@
       "excerpt": "About Inetum Inetum is a European leader in digital services. For businesses, public sector organizations, and society as a whole, the group’s 26,000 consultants and specialists work every day to create tangible digital impact: solutions that contribute to performance, innovation",
       "first_seen_at": "2026-12-27T16:21:10Z",
       "id": "94372eedc4f6dca8",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Bucharest, Bucharest, Romania",
       "notified_profiles": [
         "ana",
@@ -2250,7 +2300,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "a41365983c72d3c1",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "București",
       "notified_profiles": [
         "personal",
@@ -2431,7 +2481,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ae7aea9c4fd76e7f",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -2533,7 +2583,7 @@
       "excerpt": "<h2>&nbsp;</h2> <h2>About the job</h2> <p>The world’s most critical--and at risk--business applications have been neglected for far too long. Onapsis eliminates this blind spot by providing cybersecurity solutions dedicated to business-critical applications. Whether running on pr",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "afefa34356aa6bb2",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Bucharest, Bucharest, Romania",
       "notified_profiles": [
         "personal",
@@ -2622,7 +2672,7 @@
       "excerpt": "clouddevops | DevOps | Senior | Python AWS Docker Cloud Linux Airflow AWS Ansible CI/CD Cloud Confluence DevOps Docker EC2 JIRA Kubernetes Linux Perl Python Terraform English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "b2ccc944cf456c7f",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "NJ, US, Romania",
       "notified_profiles": [
         "personal",
@@ -2780,7 +2830,7 @@
       "excerpt": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 S",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "bb38ba25cf3e0155",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Worldwide",
       "notified_profiles": [
         "personal",
@@ -3021,7 +3071,7 @@
       "excerpt": "Job Description Summary Job Description ADMS Solutions & Support Engineer Location: Hybrid / Remote (Europe) Powering the grid requires unwavering reliability. As a Solutions & Support Engineer for our Advanced Distribution Management System (ADMS) software, you ensure critical e",
       "first_seen_at": "2026-12-28T00:41:08Z",
       "id": "c7df7a06d7003c72",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Bucharest, Bucharest, Romania",
       "notified_profiles": [
         "ana",
@@ -3073,7 +3123,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "c88b801fc21a4ee2",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -3467,7 +3517,7 @@
       "excerpt": "support | Support | Regular | API PHP CSS HTML5 Linux Support JavaScript Linux Marketing MongoDB PHP Web Vue API CSS HTML5 English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "f25f07932e65ba53",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Bucuresti, Romania",
       "notified_profiles": [
         "personal",
@@ -3576,7 +3626,7 @@
       "excerpt": "Short Company Description Factbird helps manufacturers turn real-time production data into decisions they can actually act on. We help manufacturers see why their lines stop and what to fix first. Its production monitoring and OEE software collects live data from machines and ope",
       "first_seen_at": "2026-12-29T01:21:18Z",
       "id": "f495be438b1c1dc6",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Ilfov, Romania",
       "notified_profiles": [
         "ana",
@@ -3768,7 +3818,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ff2d33c4e7756864",
-      "last_seen_at": "2026-12-29T01:21:18Z",
+      "last_seen_at": "2026-12-29T09:41:07Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -3814,9 +3864,9 @@
       "workmode": "remote"
     }
   },
-  "last_scan_at": "2026-12-29T01:21:19Z",
+  "last_scan_at": "2026-12-29T09:41:09Z",
   "source_last_run": {
-    "jsearch": "2026-12-29T01:21:09Z"
+    "jsearch": "2026-12-29T09:40:56Z"
   },
   "version": 1
 }
