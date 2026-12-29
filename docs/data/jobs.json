@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T00:21:07Z",
-  "total_jobs": 86,
+  "generated_at": "2026-12-29T01:21:19Z",
+  "total_jobs": 87,
   "profiles": [
     {
       "id": "ana",
@@ -84,10 +84,10 @@
       "errors": 0
     },
     {
-      "name": "jsearch (Google Jobs)",
+      "name": "jsearch (openwebninja:v2)",
       "kind": "optional_api",
-      "status": "throttled (runs every 8h)",
-      "fetched": 0,
+      "status": "ok",
+      "fetched": 19,
       "errors": 0
     },
     {
@@ -124,6 +124,50 @@
     }
   ],
   "jobs": [
+    {
+      "id": "f495be438b1c1dc6",
+      "title": "Support Specialist (Tier 1) - Remote",
+      "company": "Hipo.ro",
+      "location": "Ilfov, Romania",
+      "workmode": "remote",
+      "url": "https://ro.linkedin.com/jobs/view/support-specialist-tier-1-remote-at-hipo-ro-4506851261",
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "posted_at": "2026-12-28T17:00:00.000Z",
+      "first_seen_at": "2026-12-29T01:21:18Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Short Company Description Factbird helps manufacturers turn real-time production data into decisions they can actually act on. We help manufacturers see why their lines stop and what to fix first. Its production monitoring and OEE software collects live data from machines and ope",
+      "profiles": {
+        "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support specialist",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 79,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support specialist",
+            "hardware",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
     {
       "id": "5f8f564a4382cad3",
       "title": "Office Manager",
@@ -291,21 +335,24 @@
       "excerpt": "Job Description Summary Job Description ADMS Solutions & Support Engineer Location: Hybrid / Remote (Europe) Powering the grid requires unwavering reliability. As a Solutions & Support Engineer for our Advanced Distribution Management System (ADMS) software, you ensure critical e",
       "profiles": {
         "ana": {
+          "score": 79,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "linux",
             "itil"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 79
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 93,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "linux",
@@ -313,10 +360,7 @@
             "aws",
             "itil"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 93
+          "match_reason": "city_match"
         }
       }
     },
@@ -338,28 +382,28 @@
       "excerpt": "About Inetum Inetum is a European leader in digital services. For businesses, public sector organizations, and society as a whole, the group’s 26,000 consultants and specialists work every day to create tangible digital impact: solutions that contribute to performance, innovation",
       "profiles": {
         "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         }
       }
     },
@@ -1839,28 +1883,28 @@
       "excerpt": "...via phone and electronic means, as well as, technical questions regarding the use of and troubleshooting for our Electronic Support Services. A primary point of contact for customers, you are responsible for facilitating customer relationships with Support and providing...",
       "profiles": {
         "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "technical support",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "technical support",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         }
       }
     },
