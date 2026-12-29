@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:01:40Z",
+  "generated_at": "2026-12-29T00:21:07Z",
   "total_jobs": 86,
   "profiles": [
     {
@@ -94,7 +94,7 @@
       "name": "ATS (greenhouse)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 3796,
+      "fetched": 3795,
       "companies": 17,
       "errors": 0
     },
@@ -125,37 +125,6 @@
   ],
   "jobs": [
     {
-      "id": "bf8552136dfa470e",
-      "title": "Secretara",
-      "company": "9to5 Match",
-      "location": "Bucureşti, Sectorul 3",
-      "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/-5302973204497624864?aq=24943212062269970&brelb=100&bscr=36.488182&cid=153&ckey=Administrative+Assistant&elckey=890064235561350214&jobAge=50&p=1&pos=8&rgn=9&scr=36.488182",
-      "source": "jooble.org",
-      "sources": [
-        "jooble.org"
-      ],
-      "posted_at": "2026-12-27T00:00:00.0000000",
-      "first_seen_at": "2026-12-29T00:01:37Z",
-      "salary": "4325 lei/luna",
-      "tags": [],
-      "excerpt": "...organizarea dosarelor de recrutare și asigurarea suportului administrativ pentru conducerea societății. Ce ne dorim de la tine Să... .... Vei sprijini conducerea cu documentele și activitățile administrative de zi cu zi. Detaliile despre program, responsabilități...",
-      "profiles": {
-        "ana": {
-          "score": 78,
-          "role_group_id": "admin_work",
-          "role_group_label": "Admin & Operations",
-          "role_group_emoji": "📋",
-          "badges": [],
-          "matched_keywords": [
-            "secretara",
-            "administrative"
-          ],
-          "match_reason": "city_match"
-        }
-      }
-    },
-    {
       "id": "5f8f564a4382cad3",
       "title": "Office Manager",
       "company": "Sales Consulting",
@@ -180,6 +149,37 @@
           "badges": [],
           "matched_keywords": [
             "office manager",
+            "administrative"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "bf8552136dfa470e",
+      "title": "Secretara",
+      "company": "9to5 Match",
+      "location": "Bucureşti, Sectorul 3",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-5302973204497624864?aq=24943212062269970&brelb=100&bscr=36.488182&cid=153&ckey=Administrative+Assistant&elckey=890064235561350214&jobAge=50&p=1&pos=8&rgn=9&scr=36.488182",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-27T00:00:00.0000000",
+      "first_seen_at": "2026-12-29T00:01:37Z",
+      "salary": "4325 lei/luna",
+      "tags": [],
+      "excerpt": "...organizarea dosarelor de recrutare și asigurarea suportului administrativ pentru conducerea societății. Ce ne dorim de la tine Să... .... Vei sprijini conducerea cu documentele și activitățile administrative de zi cu zi. Detaliile despre program, responsabilități...",
+      "profiles": {
+        "ana": {
+          "score": 78,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "secretara",
             "administrative"
           ],
           "match_reason": "city_match"
