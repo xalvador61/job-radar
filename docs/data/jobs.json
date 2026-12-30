@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:41:16Z",
+  "generated_at": "2026-12-30T18:41:36Z",
   "total_jobs": 109,
   "profiles": [
     {
@@ -45,7 +45,7 @@
       "name": "peviitor.ro",
       "kind": "public_api",
       "status": "ok",
-      "fetched": 119,
+      "fetched": 120,
       "errors": 1
     },
     {
@@ -94,7 +94,7 @@
       "name": "ATS (greenhouse)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 3776,
+      "fetched": 3774,
       "companies": 17,
       "errors": 0
     },
@@ -118,9 +118,9 @@
       "name": "ATS (workday)",
       "kind": "ats",
       "status": "partial",
-      "fetched": 65,
+      "fetched": 71,
       "companies": 6,
-      "errors": 4
+      "errors": 3
     }
   ],
   "jobs": [
