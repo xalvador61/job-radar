@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:02:04Z",
+  "generated_at": "2026-12-30T00:21:05Z",
   "total_jobs": 109,
   "profiles": [
     {
@@ -125,37 +125,6 @@
   ],
   "jobs": [
     {
-      "id": "d96d88705007eeba",
-      "title": "Secretar",
-      "company": "Liceul Teoretic „Ady Endre”",
-      "location": "Bucureşti",
-      "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/-7425725134283387728?aq=-4090505874992940352&brelb=100&bscr=35.345818&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=146&p=1&pos=8&rgn=9&scr=35.345818",
-      "source": "jooble.org",
-      "sources": [
-        "jooble.org"
-      ],
-      "posted_at": "2026-12-24T00:00:00.0000000",
-      "first_seen_at": "2026-12-30T00:01:51Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "Ferdinand nr. 89, sector 2, organizează concurs pentru ocuparea unui post contractual vacant de SECRETAR – personal didactic auxiliar, normă întreagă (8 ore/zi, 40 de ore/săptămână), pe perioadă nedeterminată. What you need Excel PowerPoint MS Office Job details...",
-      "profiles": {
-        "ana": {
-          "score": 80,
-          "role_group_id": "admin_work",
-          "role_group_label": "Admin & Operations",
-          "role_group_emoji": "📋",
-          "badges": [],
-          "matched_keywords": [
-            "secretar",
-            "excel"
-          ],
-          "match_reason": "city_match"
-        }
-      }
-    },
-    {
       "id": "a47a9331d7fa4148",
       "title": "secretar",
       "company": "Universitatea din București",
@@ -187,31 +156,31 @@
       }
     },
     {
-      "id": "42cd8ca058c37c27",
-      "title": "Secretară",
-      "company": "Succes Plus",
+      "id": "d96d88705007eeba",
+      "title": "Secretar",
+      "company": "Liceul Teoretic „Ady Endre”",
       "location": "Bucureşti",
       "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/-6570780276807903959?aq=-4090505874992940352&brelb=100&bscr=36.494385&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=962&p=1&pos=3&rgn=9&scr=36.494385",
+      "url": "https://ro.jooble.org/desc/-7425725134283387728?aq=-4090505874992940352&brelb=100&bscr=35.345818&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=146&p=1&pos=8&rgn=9&scr=35.345818",
       "source": "jooble.org",
       "sources": [
         "jooble.org"
       ],
-      "posted_at": "2026-11-20T00:00:00.0000000",
+      "posted_at": "2026-12-24T00:00:00.0000000",
       "first_seen_at": "2026-12-30T00:01:51Z",
       "salary": null,
       "tags": [],
-      "excerpt": "...Căutăm o Secretară pentru a ne sprijini în activitățile administrative și de comunicare comercială la sediul nostru din zona Băneasa, București. Vei prelua apelurile telefonice și vei întâmpina vizitatorii, asigurând o comunicare eficientă prin e-mail cu clienții și partenerii",
+      "excerpt": "Ferdinand nr. 89, sector 2, organizează concurs pentru ocuparea unui post contractual vacant de SECRETAR – personal didactic auxiliar, normă întreagă (8 ore/zi, 40 de ore/săptămână), pe perioadă nedeterminată. What you need Excel PowerPoint MS Office Job details...",
       "profiles": {
         "ana": {
-          "score": 78,
+          "score": 80,
           "role_group_id": "admin_work",
           "role_group_label": "Admin & Operations",
           "role_group_emoji": "📋",
           "badges": [],
           "matched_keywords": [
-            "secretara",
-            "administrative"
+            "secretar",
+            "excel"
           ],
           "match_reason": "city_match"
         }
@@ -242,6 +211,37 @@
           "badges": [],
           "matched_keywords": [
             "back office"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "42cd8ca058c37c27",
+      "title": "Secretară",
+      "company": "Succes Plus",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-6570780276807903959?aq=-4090505874992940352&brelb=100&bscr=36.494385&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=962&p=1&pos=3&rgn=9&scr=36.494385",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-11-20T00:00:00.0000000",
+      "first_seen_at": "2026-12-30T00:01:51Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...Căutăm o Secretară pentru a ne sprijini în activitățile administrative și de comunicare comercială la sediul nostru din zona Băneasa, București. Vei prelua apelurile telefonice și vei întâmpina vizitatorii, asigurând o comunicare eficientă prin e-mail cu clienții și partenerii",
+      "profiles": {
+        "ana": {
+          "score": 78,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "secretara",
+            "administrative"
           ],
           "match_reason": "city_match"
         }
@@ -332,21 +332,21 @@
       }
     },
     {
-      "id": "c5587a4d5d692cda",
-      "title": "Secretar S",
-      "company": "Liceul Teoretic “george Călinescu”",
+      "id": "389ec2d29f8f4ed4",
+      "title": "secretar",
+      "company": "Instituție publică",
       "location": "Bucureşti",
       "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/7787868713781824109?aq=-4090505874992940352&brelb=100&bscr=36.494385&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=338&p=1&pos=4&rgn=9&scr=36.494385",
+      "url": "https://ro.jooble.org/desc/-7890037886125310128?aq=-4090505874992940352&brelb=100&bscr=32.905216&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=146&p=1&pos=23&rgn=9&scr=32.905216",
       "source": "jooble.org",
       "sources": [
         "jooble.org"
       ],
-      "posted_at": "2026-12-16T00:00:00.0000000",
+      "posted_at": "2026-12-24T00:00:00.0000000",
       "first_seen_at": "2026-12-30T00:01:51Z",
       "salary": null,
       "tags": [],
-      "excerpt": "Anunt concurs pentru post contractual conform H.G. 1336/2022 A. LICEUL TEORETIC “GEORGE CALINESCU” cu sediul în BUCURESTI strada BISERICA AMZEI, nr.20-24, SECTOR 1, organizează concurs, pentru ocuparea următorului post contractual, conform H.G. nr. 1336/ 2022 Nivelul postului...",
+      "excerpt": "1 post de secretar (cod COR 412001), cu normă întreagă, program de lucru de 8 ore/zi, 40 de ore/săptămână, salarizarea realizându-se în regim de tarif orar, pentru un număr de maximum 168 de ore/lună, în funcție de numărul de ore efectiv lucrate și pontate. What you need...",
       "profiles": {
         "ana": {
           "score": 70,
@@ -392,6 +392,36 @@
       }
     },
     {
+      "id": "502bda8de7ede20a",
+      "title": "Referent de specialitate; secretar",
+      "company": "Universitatea din București",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-7784548714269516333?aq=-4090505874992940352&brelb=100&bscr=31.174183&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=290&p=1&pos=30&rgn=9&scr=31.174183",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-18T00:00:00.0000000",
+      "first_seen_at": "2026-12-30T00:01:51Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "1 post referent de specialitate, post unic, în cadrul Centrului de Învățare al Universității din București: Condiții specifice de participare la concurs: Studii universitare finalizate cu diplomă de licență în domeniul științele educației. Experiența profesională solicitată...",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "secretar"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
       "id": "a79480b10c6272be",
       "title": "Secretar - Serviciul Administrativ, Compartiment Administrativ-Tehnic",
       "company": "Institutul de Pneumoftiziologie „Marius Nasta” organizează c...",
@@ -407,66 +437,6 @@
       "salary": null,
       "tags": [],
       "excerpt": "1 post – secretar – Serviciul Administrativ, Compartiment Administrativ- tehnic Poate ocupa un post vacant sau temporar vacant persoana care îndeplineşte condiţiile prevăzute de Legea nr. 53/2003 – Codul muncii, republicată, cu modificările şi completările ulterioare, şi...",
-      "profiles": {
-        "ana": {
-          "score": 70,
-          "role_group_id": "admin_work",
-          "role_group_label": "Admin & Operations",
-          "role_group_emoji": "📋",
-          "badges": [],
-          "matched_keywords": [
-            "secretar"
-          ],
-          "match_reason": "city_match"
-        }
-      }
-    },
-    {
-      "id": "389ec2d29f8f4ed4",
-      "title": "secretar",
-      "company": "Instituție publică",
-      "location": "Bucureşti",
-      "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/-7890037886125310128?aq=-4090505874992940352&brelb=100&bscr=32.905216&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=146&p=1&pos=23&rgn=9&scr=32.905216",
-      "source": "jooble.org",
-      "sources": [
-        "jooble.org"
-      ],
-      "posted_at": "2026-12-24T00:00:00.0000000",
-      "first_seen_at": "2026-12-30T00:01:51Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "1 post de secretar (cod COR 412001), cu normă întreagă, program de lucru de 8 ore/zi, 40 de ore/săptămână, salarizarea realizându-se în regim de tarif orar, pentru un număr de maximum 168 de ore/lună, în funcție de numărul de ore efectiv lucrate și pontate. What you need...",
-      "profiles": {
-        "ana": {
-          "score": 70,
-          "role_group_id": "admin_work",
-          "role_group_label": "Admin & Operations",
-          "role_group_emoji": "📋",
-          "badges": [],
-          "matched_keywords": [
-            "secretar"
-          ],
-          "match_reason": "city_match"
-        }
-      }
-    },
-    {
-      "id": "c33d6a6b2840241b",
-      "title": "Secretar scoala",
-      "company": "Colegiul Economic „A. D. Xenopol” București",
-      "location": "Bucureşti",
-      "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/-6832451916123061004?aq=-4090505874992940352&brelb=100&bscr=32.464996&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=218&p=1&pos=25&rgn=9&scr=32.464996",
-      "source": "jooble.org",
-      "sources": [
-        "jooble.org"
-      ],
-      "posted_at": "2026-12-21T00:00:00.0000000",
-      "first_seen_at": "2026-12-30T00:01:51Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "Secretar pe perioadă nedeterminată, studii superioare B.) Documente solicitate candidaţilor pentru întocmirea dosarului de concurs, conform art. 35 din H.G. 1336/2022 formular de înscriere la concurs, conform modelului prevăzut la anexa; copia actului de identitate sau...",
       "profiles": {
         "ana": {
           "score": 70,
@@ -512,21 +482,21 @@
       }
     },
     {
-      "id": "502bda8de7ede20a",
-      "title": "Referent de specialitate; secretar",
-      "company": "Universitatea din București",
+      "id": "c33d6a6b2840241b",
+      "title": "Secretar scoala",
+      "company": "Colegiul Economic „A. D. Xenopol” București",
       "location": "Bucureşti",
       "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/-7784548714269516333?aq=-4090505874992940352&brelb=100&bscr=31.174183&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=290&p=1&pos=30&rgn=9&scr=31.174183",
+      "url": "https://ro.jooble.org/desc/-6832451916123061004?aq=-4090505874992940352&brelb=100&bscr=32.464996&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=218&p=1&pos=25&rgn=9&scr=32.464996",
       "source": "jooble.org",
       "sources": [
         "jooble.org"
       ],
-      "posted_at": "2026-12-18T00:00:00.0000000",
+      "posted_at": "2026-12-21T00:00:00.0000000",
       "first_seen_at": "2026-12-30T00:01:51Z",
       "salary": null,
       "tags": [],
-      "excerpt": "1 post referent de specialitate, post unic, în cadrul Centrului de Învățare al Universității din București: Condiții specifice de participare la concurs: Studii universitare finalizate cu diplomă de licență în domeniul științele educației. Experiența profesională solicitată...",
+      "excerpt": "Secretar pe perioadă nedeterminată, studii superioare B.) Documente solicitate candidaţilor pentru întocmirea dosarului de concurs, conform art. 35 din H.G. 1336/2022 formular de înscriere la concurs, conform modelului prevăzut la anexa; copia actului de identitate sau...",
       "profiles": {
         "ana": {
           "score": 70,
@@ -542,21 +512,51 @@
       }
     },
     {
-      "id": "439bc05febd2c442",
-      "title": "Technical Support Engineer, L2 - Romania",
-      "company": "Tufin",
+      "id": "c5587a4d5d692cda",
+      "title": "Secretar S",
+      "company": "Liceul Teoretic “george Călinescu”",
       "location": "Bucureşti",
       "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/9222528731112649719?aq=4440509169420148424&brelb=100&bscr=103.010864&cid=153&ckey=IT+Support&elckey=2223520901663085614&jobAge=170&p=1&pos=1&rgn=9&scr=103.010864",
+      "url": "https://ro.jooble.org/desc/7787868713781824109?aq=-4090505874992940352&brelb=100&bscr=36.494385&cid=153&ckey=Administrative+Assistant&elckey=6639508635837031910&jobAge=338&p=1&pos=4&rgn=9&scr=36.494385",
       "source": "jooble.org",
       "sources": [
         "jooble.org"
       ],
-      "posted_at": "2026-12-23T00:00:00.0000000",
+      "posted_at": "2026-12-16T00:00:00.0000000",
       "first_seen_at": "2026-12-30T00:01:51Z",
       "salary": null,
       "tags": [],
-      "excerpt": "...Orchestration, allows enterprises to streamline the management of security policies across complex, heterogeneous environments. As a Technical Support Engineer- Tier 2 at Tufin you will: Maintain individual ticket queue and responsible for all communication with customer, incl",
+      "excerpt": "Anunt concurs pentru post contractual conform H.G. 1336/2022 A. LICEUL TEORETIC “GEORGE CALINESCU” cu sediul în BUCURESTI strada BISERICA AMZEI, nr.20-24, SECTOR 1, organizează concurs, pentru ocuparea următorului post contractual, conform H.G. nr. 1336/ 2022 Nivelul postului...",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "role_group_emoji": "📋",
+          "badges": [],
+          "matched_keywords": [
+            "secretar"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "09c22bd70553f4fa",
+      "title": "Technical Support Engineer (PCBA/SMT/AOI Equipment)",
+      "company": "Shanghai BSF Human Resources Co.",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/5343887920492548340?aq=4440509169420148424&brelb=100&bscr=94.85185&cid=153&ckey=IT+Support&elckey=2223520901663085614&jobAge=218&p=1&pos=8&rgn=9&scr=94.85185",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-12-21T00:00:00.0000000",
+      "first_seen_at": "2026-12-30T00:01:51Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...This role will focus on providing on-site technical support for our client's core AOI optical inspection equipment, ensuring smooth operation, optimizing performance, and delivering exceptional customer service to clients in the local region. What you'll do Spare Parts...",
       "profiles": {
         "ana": {
           "score": 65,
@@ -626,21 +626,21 @@
       }
     },
     {
-      "id": "e9c46ffba8b4e41b",
-      "title": "IT Support Specialist (m/f/d)",
-      "company": "Gopagroup",
+      "id": "2b25c2614a9bfbcd",
+      "title": "ADMS Solutions & Support Engineer",
+      "company": "GE Renewable Energy Technologies",
       "location": "Bucureşti",
       "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/8489745168315187767?aq=4440509169420148424&brelb=100&bscr=97.054436&cid=153&ckey=IT+Support&elckey=2223520901663085614&jobAge=266&p=1&pos=6&rgn=9&scr=97.054436",
+      "url": "https://ro.jooble.org/desc/-6969702576394653347?aq=4440509169420148424&brelb=100&bscr=77.80231&cid=153&ckey=IT+Support&elckey=2223520901663085614&jobAge=170&p=1&pos=28&rgn=9&scr=77.80231",
       "source": "jooble.org",
       "sources": [
         "jooble.org"
       ],
-      "posted_at": "2026-12-19T00:00:00.0000000",
+      "posted_at": "2026-12-23T00:00:00.0000000",
       "first_seen_at": "2026-12-30T00:01:51Z",
       "salary": null,
       "tags": [],
-      "excerpt": "...In this role, you will provide first-level IT support and handle selected second-level support tasks. Based in our Bucharest office, you will be an integral part of GOPA's international IT & Systems team, working closely with colleagues at our headquarters in Germany....",
+      "excerpt": "...Powering the grid requires unwavering reliability. As a Solutions & Support Engineer for our Advanced Distribution Management System (ADMS) software, you ensure critical energy infrastructure across the Nordics operates smoothly every single day. You are a collaborative...",
       "profiles": {
         "ana": {
           "score": 65,
@@ -649,8 +649,7 @@
           "role_group_emoji": "🛠️",
           "badges": [],
           "matched_keywords": [
-            "it support",
-            "support specialist"
+            "support engineer"
           ],
           "match_reason": "city_match"
         },
@@ -661,29 +660,28 @@
           "role_group_emoji": "🛠️",
           "badges": [],
           "matched_keywords": [
-            "it support",
-            "support specialist"
+            "support engineer"
           ],
           "match_reason": "city_match"
         }
       }
     },
     {
-      "id": "09c22bd70553f4fa",
-      "title": "Technical Support Engineer (PCBA/SMT/AOI Equipment)",
-      "company": "Shanghai BSF Human Resources Co.",
+      "id": "439bc05febd2c442",
+      "title": "Technical Support Engineer, L2 - Romania",
+      "company": "Tufin",
       "location": "Bucureşti",
       "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/5343887920492548340?aq=4440509169420148424&brelb=100&bscr=94.85185&cid=153&ckey=IT+Support&elckey=2223520901663085614&jobAge=218&p=1&pos=8&rgn=9&scr=94.85185",
+      "url": "https://ro.jooble.org/desc/9222528731112649719?aq=4440509169420148424&brelb=100&bscr=103.010864&cid=153&ckey=IT+Support&elckey=2223520901663085614&jobAge=170&p=1&pos=1&rgn=9&scr=103.010864",
       "source": "jooble.org",
       "sources": [
         "jooble.org"
       ],
-      "posted_at": "2026-12-21T00:00:00.0000000",
+      "posted_at": "2026-12-23T00:00:00.0000000",
       "first_seen_at": "2026-12-30T00:01:51Z",
       "salary": null,
       "tags": [],
-      "excerpt": "...This role will focus on providing on-site technical support for our client's core AOI optical inspection equipment, ensuring smooth operation, optimizing performance, and delivering exceptional customer service to clients in the local region. What you'll do Spare Parts...",
+      "excerpt": "...Orchestration, allows enterprises to streamline the management of security policies across complex, heterogeneous environments. As a Technical Support Engineer- Tier 2 at Tufin you will: Maintain individual ticket queue and responsible for all communication with customer, incl",
       "profiles": {
         "ana": {
           "score": 65,
@@ -794,21 +792,21 @@
       }
     },
     {
-      "id": "2b25c2614a9bfbcd",
-      "title": "ADMS Solutions & Support Engineer",
-      "company": "GE Renewable Energy Technologies",
+      "id": "e9c46ffba8b4e41b",
+      "title": "IT Support Specialist (m/f/d)",
+      "company": "Gopagroup",
       "location": "Bucureşti",
       "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/-6969702576394653347?aq=4440509169420148424&brelb=100&bscr=77.80231&cid=153&ckey=IT+Support&elckey=2223520901663085614&jobAge=170&p=1&pos=28&rgn=9&scr=77.80231",
+      "url": "https://ro.jooble.org/desc/8489745168315187767?aq=4440509169420148424&brelb=100&bscr=97.054436&cid=153&ckey=IT+Support&elckey=2223520901663085614&jobAge=266&p=1&pos=6&rgn=9&scr=97.054436",
       "source": "jooble.org",
       "sources": [
         "jooble.org"
       ],
-      "posted_at": "2026-12-23T00:00:00.0000000",
+      "posted_at": "2026-12-19T00:00:00.0000000",
       "first_seen_at": "2026-12-30T00:01:51Z",
       "salary": null,
       "tags": [],
-      "excerpt": "...Powering the grid requires unwavering reliability. As a Solutions & Support Engineer for our Advanced Distribution Management System (ADMS) software, you ensure critical energy infrastructure across the Nordics operates smoothly every single day. You are a collaborative...",
+      "excerpt": "...In this role, you will provide first-level IT support and handle selected second-level support tasks. Based in our Bucharest office, you will be an integral part of GOPA's international IT & Systems team, working closely with colleagues at our headquarters in Germany....",
       "profiles": {
         "ana": {
           "score": 65,
@@ -817,7 +815,8 @@
           "role_group_emoji": "🛠️",
           "badges": [],
           "matched_keywords": [
-            "support engineer"
+            "it support",
+            "support specialist"
           ],
           "match_reason": "city_match"
         },
@@ -828,7 +827,8 @@
           "role_group_emoji": "🛠️",
           "badges": [],
           "matched_keywords": [
-            "support engineer"
+            "it support",
+            "support specialist"
           ],
           "match_reason": "city_match"
         }
