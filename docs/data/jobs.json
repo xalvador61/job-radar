@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T18:41:36Z",
-  "total_jobs": 109,
+  "generated_at": "2026-12-30T22:41:10Z",
+  "total_jobs": 110,
   "profiles": [
     {
       "id": "ana",
@@ -84,17 +84,17 @@
       "errors": 10
     },
     {
-      "name": "jsearch (openwebninja:v2)",
+      "name": "jsearch (Google Jobs)",
       "kind": "optional_api",
-      "status": "ok",
-      "fetched": 20,
+      "status": "throttled (runs every 8h)",
+      "fetched": 0,
       "errors": 0
     },
     {
       "name": "ATS (greenhouse)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 3774,
+      "fetched": 3769,
       "companies": 17,
       "errors": 0
     },
@@ -110,7 +110,7 @@
       "name": "ATS (ashby)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 575,
+      "fetched": 576,
       "companies": 7,
       "errors": 0
     },
@@ -118,12 +118,55 @@
       "name": "ATS (workday)",
       "kind": "ats",
       "status": "partial",
-      "fetched": 71,
+      "fetched": 65,
       "companies": 6,
-      "errors": 3
+      "errors": 4
     }
   ],
   "jobs": [
+    {
+      "id": "491220af6ff79d2e",
+      "title": "Senior Technical Program Manager - New Data Center Launches",
+      "company": "Nebius",
+      "location": "Europe",
+      "workmode": "remote",
+      "url": "https://jobicy.com/jobs/173553-senior-technical-program-manager-new-data-center-launches",
+      "source": "jobicy.com",
+      "sources": [
+        "jobicy.com"
+      ],
+      "posted_at": "2026-12-30T19:30:51+00:00",
+      "first_seen_at": "2026-12-30T22:41:08Z",
+      "salary": null,
+      "tags": [
+        "Project & Program Management"
+      ],
+      "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b",
+      "profiles": {
+        "ana": {
+          "score": 70,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "remote_region_match"
+        },
+        "personal": {
+          "score": 88,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "remote_region_match"
+        }
+      }
+    },
     {
       "id": "a47a9331d7fa4148",
       "title": "secretar",
@@ -852,32 +895,32 @@
       "excerpt": "Company Description Bontropdt EU is a multinational technology service provider specializing in digital intelligence operations for global clients. With service centers across Greater China, Europe, the Middle East, the Americas, and Southeast Asia, the company delivers integrate",
       "profiles": {
         "ana": {
-          "score": 83,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "service desk",
             "ticketing",
             "troubleshooting",
             "itil"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 82,
+          "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
+          "score": 83
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "service desk",
             "troubleshooting",
             "itil",
             "ticketing"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 82
         }
       }
     },
@@ -899,30 +942,30 @@
       "excerpt": "Main responsibilities: 1. Provide user support and resolve common desktop issues encountered by users during usage. 2. Assist in writing and updating desktop operation manuals to ensure their accuracy. 3. Cooperate with other IT teams on related work involving desktop devices. Jo",
       "profiles": {
         "ana": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "desktop support",
             "support engineer",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
         },
         "personal": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "desktop support",
             "support engineer",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
         }
       }
     },
@@ -2231,30 +2274,30 @@
       "excerpt": "Job Description The Technical Support Analyst is responsible for 1st level support for Oracle Hospitality OPERA product suite (OPERA PMS, OXI, OWS, S&C, Reporting & Analytics) and associated hotel interfaces. Oracle Hospitality is looking for talented professionals, this is your",
       "profiles": {
         "ana": {
-          "score": 81,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "excel",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 78,
+          "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
+          "score": 81
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "troubleshooting",
             "vmware"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 78
         }
       }
     },
