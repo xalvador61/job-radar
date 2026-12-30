@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:21:05Z",
+  "generated_at": "2026-12-30T02:21:18Z",
   "total_jobs": 109,
   "profiles": [
     {
@@ -84,10 +84,10 @@
       "errors": 0
     },
     {
-      "name": "jsearch (Google Jobs)",
+      "name": "jsearch (openwebninja:v2)",
       "kind": "optional_api",
-      "status": "throttled (runs every 8h)",
-      "fetched": 0,
+      "status": "ok",
+      "fetched": 19,
       "errors": 0
     },
     {
@@ -117,10 +117,10 @@
     {
       "name": "ATS (workday)",
       "kind": "ats",
-      "status": "partial",
-      "fetched": 65,
+      "status": "ok",
+      "fetched": 176,
       "companies": 6,
-      "errors": 4
+      "errors": 0
     }
   ],
   "jobs": [
@@ -852,32 +852,32 @@
       "excerpt": "Company Description Bontropdt EU is a multinational technology service provider specializing in digital intelligence operations for global clients. With service centers across Greater China, Europe, the Middle East, the Americas, and Southeast Asia, the company delivers integrate",
       "profiles": {
         "ana": {
+          "score": 83,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "service desk",
             "ticketing",
             "troubleshooting",
             "itil"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 83
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 82,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "service desk",
             "troubleshooting",
             "itil",
             "ticketing"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 82
+          "match_reason": "city_match"
         }
       }
     },
@@ -899,30 +899,30 @@
       "excerpt": "Main responsibilities: 1. Provide user support and resolve common desktop issues encountered by users during usage. 2. Assist in writing and updating desktop operation manuals to ensure their accuracy. 3. Cooperate with other IT teams on related work involving desktop devices. Jo",
       "profiles": {
         "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "desktop support",
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "desktop support",
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         }
       }
     },
@@ -2231,30 +2231,30 @@
       "excerpt": "Job Description The Technical Support Analyst is responsible for 1st level support for Oracle Hospitality OPERA product suite (OPERA PMS, OXI, OWS, S&C, Reporting & Analytics) and associated hotel interfaces. Oracle Hospitality is looking for talented professionals, this is your",
       "profiles": {
         "ana": {
+          "score": 81,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "excel",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 81
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 78,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "troubleshooting",
             "vmware"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 78
+          "match_reason": "city_match"
         }
       }
     },
@@ -3967,26 +3967,26 @@
       "excerpt": "R31469",
       "profiles": {
         "ana": {
-          "badges": [],
-          "match_reason": "city_match",
-          "matched_keywords": [
-            "it asset management"
-          ],
-          "role_group_emoji": "📋",
+          "score": 70,
           "role_group_id": "admin_work",
           "role_group_label": "Admin & Operations",
-          "score": 70
-        },
-        "personal": {
+          "role_group_emoji": "📋",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "it asset management"
           ],
-          "role_group_emoji": "🛠️",
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it asset management"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
@@ -4228,26 +4228,26 @@
       "excerpt": "REQ-10125320",
       "profiles": {
         "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "operations engineer"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "operations engineer"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "match_reason": "city_match"
         }
       }
     },
