@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:41:00Z",
+  "generated_at": "2026-12-31T03:01:45Z",
   "total_jobs": 114,
   "profiles": [
     {
@@ -84,17 +84,17 @@
       "errors": 0
     },
     {
-      "name": "jsearch (Google Jobs)",
+      "name": "jsearch (openwebninja:v2)",
       "kind": "optional_api",
-      "status": "throttled (runs every 8h)",
-      "fetched": 0,
+      "status": "ok",
+      "fetched": 20,
       "errors": 0
     },
     {
       "name": "ATS (greenhouse)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 3769,
+      "fetched": 3768,
       "companies": 17,
       "errors": 0
     },
@@ -118,9 +118,9 @@
       "name": "ATS (workday)",
       "kind": "ats",
       "status": "partial",
-      "fetched": 65,
+      "fetched": 40,
       "companies": 6,
-      "errors": 4
+      "errors": 5
     }
   ],
   "jobs": [
@@ -142,27 +142,27 @@
       "excerpt": "...We deliver the work our clients order and engage independent technicians who live near those datacenters to carry out the hands-on jobs... ...of datacenter or IT infrastructure work. Level 4: lead technician for installs and migrations; at least 5 years of datacenter work...",
       "profiles": {
         "ana": {
-          "score": 75,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 100,
+          "role_group_emoji": "🏢",
           "role_group_id": "datacenter",
           "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
+          "score": 75
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center",
             "datacenter"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 100
         }
       }
     },
@@ -1038,32 +1038,32 @@
       "excerpt": "Company Description Bontropdt EU is a multinational technology service provider specializing in digital intelligence operations for global clients. With service centers across Greater China, Europe, the Middle East, the Americas, and Southeast Asia, the company delivers integrate",
       "profiles": {
         "ana": {
+          "score": 83,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "service desk",
             "ticketing",
             "troubleshooting",
             "itil"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 83
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 82,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "service desk",
             "troubleshooting",
             "itil",
             "ticketing"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 82
+          "match_reason": "city_match"
         }
       }
     },
@@ -1085,30 +1085,30 @@
       "excerpt": "Main responsibilities: 1. Provide user support and resolve common desktop issues encountered by users during usage. 2. Assist in writing and updating desktop operation manuals to ensure their accuracy. 3. Cooperate with other IT teams on related work involving desktop devices. Jo",
       "profiles": {
         "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "desktop support",
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "desktop support",
             "support engineer",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 71
+          "match_reason": "city_match"
         }
       }
     },
@@ -2417,30 +2417,30 @@
       "excerpt": "Job Description The Technical Support Analyst is responsible for 1st level support for Oracle Hospitality OPERA product suite (OPERA PMS, OXI, OWS, S&C, Reporting & Analytics) and associated hotel interfaces. Oracle Hospitality is looking for talented professionals, this is your",
       "profiles": {
         "ana": {
+          "score": 81,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "excel",
             "troubleshooting"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 81
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 78,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "troubleshooting",
             "vmware"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 78
+          "match_reason": "city_match"
         }
       }
     },
@@ -2705,26 +2705,26 @@
       "excerpt": "...third-party datacenters, in 190 countries and more than 400 locations. We deliver the work our clients order and engage independent technicians who live near those datacenters to carry out the hands-on jobs. Your contract is with RM Staffing B.V., the Reboot Monkey...",
       "profiles": {
         "ana": {
+          "score": 75,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "role_group_emoji": "🏢",
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "score": 75
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 93,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "role_group_emoji": "🏢",
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "score": 93
+          "match_reason": "city_match"
         }
       }
     },
@@ -3376,26 +3376,26 @@
       "excerpt": "...solution providers next-generation managed services, enabling them to create world-class... ...experts, we provide an elevated managed service experience for a variety of clients. At Jolera... ...high-profile issues to the Service Desk Manager for appropriate handling and rout",
       "profiles": {
         "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "systems support"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "systems support"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "match_reason": "city_match"
         }
       }
     },
@@ -3417,28 +3417,28 @@
       "excerpt": "As a member of the Support organization, your focus is to deliver post-sales support and solutions to the Oracle customer base while serving as an advocate for customer needs. This involves resolving post-sales non-technical customer inquiries via phone and electronic means...",
       "profiles": {
         "ana": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "technical support",
             "support engineer"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "match_reason": "city_match"
         },
         "personal": {
+          "score": 65,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "technical support",
             "support engineer"
           ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "match_reason": "city_match"
         }
       }
     },
