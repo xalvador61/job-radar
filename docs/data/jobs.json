@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:21:20Z",
+  "generated_at": "2026-12-31T19:41:36Z",
   "total_jobs": 115,
   "profiles": [
     {
@@ -94,7 +94,7 @@
       "name": "ATS (greenhouse)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 3761,
+      "fetched": 3754,
       "companies": 17,
       "errors": 0
     },
