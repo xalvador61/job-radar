@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T00:02:04Z",
-  "total_jobs": 113,
+  "generated_at": "2026-12-31T00:41:00Z",
+  "total_jobs": 114,
   "profiles": [
     {
       "id": "ana",
@@ -94,7 +94,7 @@
       "name": "ATS (greenhouse)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 3770,
+      "fetched": 3769,
       "companies": 17,
       "errors": 0
     },
@@ -124,6 +124,48 @@
     }
   ],
   "jobs": [
+    {
+      "id": "1d730d323ac07365",
+      "title": "Data Center Technician (freelance), levels 3-4: Voluntari, Romania",
+      "company": "RM Staffing B.V.",
+      "location": "Voluntari, județul Ilfov",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/9197772688174178122?aq=-212198140298254090&brelb=100&bscr=37.089058&cid=153&ckey=NOC+Technician&elckey=-4867532814852119525&jobAge=842&p=1&pos=16&rgn=9&scr=37.089058",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2026-11-26T00:00:00.0000000",
+      "first_seen_at": "2026-12-31T00:40:58Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...We deliver the work our clients order and engage independent technicians who live near those datacenters to carry out the hands-on jobs... ...of datacenter or IT infrastructure work. Level 4: lead technician for installs and migrations; at least 5 years of datacenter work...",
+      "profiles": {
+        "ana": {
+          "score": 75,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 100,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center",
+            "datacenter"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
     {
       "id": "16978992965bc58d",
       "title": "Secretar",
@@ -2663,26 +2705,26 @@
       "excerpt": "...third-party datacenters, in 190 countries and more than 400 locations. We deliver the work our clients order and engage independent technicians who live near those datacenters to carry out the hands-on jobs. Your contract is with RM Staffing B.V., the Reboot Monkey...",
       "profiles": {
         "ana": {
-          "score": 75,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 75
         },
         "personal": {
-          "score": 93,
-          "role_group_id": "datacenter",
-          "role_group_label": "Data Center & Infra Ops",
-          "role_group_emoji": "🏢",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "data center"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🏢",
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "score": 93
         }
       }
     },
@@ -3375,28 +3417,28 @@
       "excerpt": "As a member of the Support organization, your focus is to deliver post-sales support and solutions to the Oracle customer base while serving as an advocate for customer needs. This involves resolving post-sales non-technical customer inquiries via phone and electronic means...",
       "profiles": {
         "ana": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "technical support",
             "support engineer"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         },
         "personal": {
-          "score": 65,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "technical support",
             "support engineer"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 65
         }
       }
     },
