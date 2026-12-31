@@ -9,7 +9,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "0023ee30ed99de48",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "București",
       "notified_profiles": [
         "ana"
@@ -292,7 +292,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "0aee08a050f8682b",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Home based - EMEA",
       "notified_profiles": [
         "ana"
@@ -488,7 +488,7 @@
       "excerpt": "...The Data Center Deputy Design Manager supports the Design Manager in leading the multidisciplinary design delivery for complex Data Center projects across the EC portfolio. This role coordinates design teams, ensures adherence to AECOM’s design and delivery standards,...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "1380d5f661af511e",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Bucureşti",
       "notified_profiles": [
         "personal",
@@ -535,7 +535,7 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "160dc43b198e1b96",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Bucuresti",
       "notified_profiles": [
         "personal",
@@ -585,7 +585,7 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "1625af15b02962bb",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Bucuresti",
       "notified_profiles": [
         "personal",
@@ -1084,7 +1084,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "3cd9132b171f30b7",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "București",
       "notified_profiles": [
         "ana"
@@ -1282,7 +1282,7 @@
       "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b",
       "first_seen_at": "2026-12-30T22:41:08Z",
       "id": "491220af6ff79d2e",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Europe",
       "notified_profiles": [
         "ana",
@@ -1662,12 +1662,56 @@
       "url": "https://ro.linkedin.com/jobs/view/client-service-desk-agent-at-worldline-4506179189",
       "workmode": "unknown"
     },
+    "572e831464c6901a": {
+      "company": "Luudo LLC",
+      "excerpt": "Luudo LLC | Remote from Latin America or the Philippines | USD $4–$6 per hour | 20–40 hours per week | Monday–Friday I’m Nazeer, founder of Luudo, a Florida software and marketing company.",
+      "first_seen_at": "2026-12-31T04:01:42Z",
+      "id": "572e831464c6901a",
+      "last_seen_at": "2026-12-31T04:01:42Z",
+      "location": "Worldwide",
+      "notified_profiles": [
+        "ana"
+      ],
+      "posted_at": "2026-12-31T03:32:01Z",
+      "profiles": {
+        "ana": {
+          "badges": [],
+          "match_reason": "remote_region_match",
+          "matched_keywords": [
+            "executive assistant",
+            "administrative"
+          ],
+          "role_group_emoji": "📋",
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "score": 73
+        }
+      },
+      "salary": "4-6 USD",
+      "source": "himalayas.app",
+      "sources": [
+        "himalayas.app"
+      ],
+      "tags": [
+        "Executive-Assistant-To-The-Founders",
+        "Executive-Operations-Assistant",
+        "Executive-Operations-Coordinator",
+        "Executive-Assistant-To-CEO",
+        "CEO-Executive-Assistant",
+        "CEO-Administrative-Assistant",
+        "Executive-Assistant-To-Leadership",
+        "Administrative-and-Operations-Assistant"
+      ],
+      "title": "Executive Assistant to the Founder – Operations & Outreach",
+      "url": "https://himalayas.app/companies/luudo-llc/jobs/executive-assistant-to-the-founder-operations-outreach",
+      "workmode": "remote"
+    },
     "5955559345c27832": {
       "company": "Randstad Romania Srl",
       "excerpt": "Job description Ești o persoană organizată, îți place să găsești soluții și vorbești fluent limbile spaniolă și engleză? Alătură-te unei companii multinaționale de top, cu prezență în 130 de țări și peste 16.500 de angajați, specializată în soluții de igienă, curățenie...",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5955559345c27832",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "București",
       "notified_profiles": [
         "personal"
@@ -1821,7 +1865,7 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5dc95c529cbdaced",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "personal",
@@ -1904,7 +1948,7 @@
       "excerpt": "<p>This is a fast-paced engineering role in Linux-based software-defined infrastructure and applications, covering all layers of the stack, including bare metal, virtualization (KVM) and containerization (Docker and LXC/LXD), storage (Ceph and Linux filesystems), networking (OVS,",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "6348f25410520633",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -1956,7 +2000,7 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "63cf828550e8f57b",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "personal",
@@ -2326,7 +2370,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8005f03d99082dfe",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Alba Iulia, Arad, Bacău, Baia Mare, Bistrița, Brașov, Brăila, București, Cluj-Napoca, Constanța, Mediaș, Oradea, Piatra Neamț, Satu-Mare, Târgu Mureș, Timișoara, Turda, Iași, Sibiu",
       "notified_profiles": [
         "ana"
@@ -2363,7 +2407,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "822bdff81b6dfaa6",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
       "notified_profiles": [
         "ana"
@@ -2512,7 +2556,7 @@
       "excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABO",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8900dedd9b5d40a8",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "ana"
@@ -2546,7 +2590,7 @@
       "excerpt": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities. ROLE SUMMARY Sophos is a global leader in cybersecurity, protecting organizations of all sizes from advanced cyber threats. The Office",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8b5d355fd13cc948",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Bucharest, Romania",
       "notified_profiles": [
         "ana"
@@ -2931,7 +2975,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "a41365983c72d3c1",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "București",
       "notified_profiles": [
         "personal",
@@ -3227,7 +3271,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ae7aea9c4fd76e7f",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -3329,7 +3373,7 @@
       "excerpt": "<h2>&nbsp;</h2> <h2>About the job</h2> <p>The world’s most critical--and at risk--business applications have been neglected for far too long. Onapsis eliminates this blind spot by providing cybersecurity solutions dedicated to business-critical applications. Whether running on pr",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "afefa34356aa6bb2",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Bucharest, Bucharest, Romania",
       "notified_profiles": [
         "personal",
@@ -3418,7 +3462,7 @@
       "excerpt": "clouddevops | DevOps | Senior | Python AWS Docker Cloud Linux Airflow AWS Ansible CI/CD Cloud Confluence DevOps Docker EC2 JIRA Kubernetes Linux Perl Python Terraform English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "b2ccc944cf456c7f",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "NJ, US, Romania",
       "notified_profiles": [
         "personal",
@@ -3528,7 +3572,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "b973e287e2dd23e7",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "București",
       "notified_profiles": [
         "personal",
@@ -3576,7 +3620,7 @@
       "excerpt": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 S",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "bb38ba25cf3e0155",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Worldwide",
       "notified_profiles": [
         "personal",
@@ -3971,7 +4015,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "c88b801fc21a4ee2",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -4580,7 +4624,7 @@
       "excerpt": "support | Support | Regular | API PHP CSS HTML5 Linux Support JavaScript Linux Marketing MongoDB PHP Web Vue API CSS HTML5 English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "f25f07932e65ba53",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Bucuresti, Romania",
       "notified_profiles": [
         "personal",
@@ -4881,7 +4925,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ff2d33c4e7756864",
-      "last_seen_at": "2026-12-31T03:01:44Z",
+      "last_seen_at": "2026-12-31T04:01:42Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -4927,7 +4971,7 @@
       "workmode": "remote"
     }
   },
-  "last_scan_at": "2026-12-31T03:01:45Z",
+  "last_scan_at": "2026-12-31T04:01:43Z",
   "source_last_run": {
     "jsearch": "2026-12-31T03:01:32Z"
   },
