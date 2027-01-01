@@ -9,7 +9,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "0023ee30ed99de48",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "București",
       "notified_profiles": [
         "ana"
@@ -292,7 +292,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "0aee08a050f8682b",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Home based - EMEA",
       "notified_profiles": [
         "ana"
@@ -488,7 +488,7 @@
       "excerpt": "...The Data Center Deputy Design Manager supports the Design Manager in leading the multidisciplinary design delivery for complex Data Center projects across the EC portfolio. This role coordinates design teams, ensures adherence to AECOM’s design and delivery standards,...",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "1380d5f661af511e",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Bucureşti",
       "notified_profiles": [
         "personal",
@@ -535,7 +535,7 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "160dc43b198e1b96",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Bucuresti",
       "notified_profiles": [
         "personal",
@@ -585,7 +585,7 @@
       "excerpt": "<div class=\"content-intro\"><p>Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trus",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "1625af15b02962bb",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Bucuresti",
       "notified_profiles": [
         "personal",
@@ -1084,7 +1084,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "3cd9132b171f30b7",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "București",
       "notified_profiles": [
         "ana"
@@ -1711,7 +1711,7 @@
       "excerpt": "Job description Ești o persoană organizată, îți place să găsești soluții și vorbești fluent limbile spaniolă și engleză? Alătură-te unei companii multinaționale de top, cu prezență în 130 de țări și peste 16.500 de angajați, specializată în soluții de igienă, curățenie...",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5955559345c27832",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "București",
       "notified_profiles": [
         "personal"
@@ -1741,6 +1741,54 @@
       "tags": [],
       "title": "technical support with spanish",
       "url": "https://www.randstad.ro/locuri-de-munca/technical-support-with-spanish_bucuresti_5549",
+      "workmode": "unknown"
+    },
+    "5a844f00b0b0edc8": {
+      "company": "Oracle",
+      "excerpt": "Job Description Performs configuration tasks for customers using assigned Oracle Health products and troubleshoots configuration and product issues. Serves as a point of contact for customers, responding to inquiries by phone and through electronic channels. Works with more exper",
+      "first_seen_at": "2027-01-01T12:21:24Z",
+      "id": "5a844f00b0b0edc8",
+      "last_seen_at": "2027-01-01T12:21:24Z",
+      "location": "Bucharest, Bucharest, Romania",
+      "notified_profiles": [
+        "ana",
+        "personal"
+      ],
+      "posted_at": "2026-12-31T12:00:00.000Z",
+      "profiles": {
+        "ana": {
+          "badges": [],
+          "match_reason": "city_match",
+          "matched_keywords": [
+            "support engineer",
+            "troubleshooting"
+          ],
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
+        },
+        "personal": {
+          "badges": [],
+          "match_reason": "city_match",
+          "matched_keywords": [
+            "support engineer",
+            "troubleshooting"
+          ],
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
+        }
+      },
+      "salary": null,
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "tags": [],
+      "title": "Support Engineer - Oracle Health (evening shift)",
+      "url": "https://ro.linkedin.com/jobs/view/support-engineer-oracle-health-evening-shift-at-oracle-4505330276",
       "workmode": "unknown"
     },
     "5ae8f7d4dfc9c7e7": {
@@ -1865,7 +1913,7 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "5dc95c529cbdaced",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "personal",
@@ -1948,7 +1996,7 @@
       "excerpt": "<p>This is a fast-paced engineering role in Linux-based software-defined infrastructure and applications, covering all layers of the stack, including bare metal, virtualization (KVM) and containerization (Docker and LXC/LXD), storage (Ceph and Linux filesystems), networking (OVS,",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "6348f25410520633",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -2000,7 +2048,7 @@
       "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "63cf828550e8f57b",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "personal",
@@ -2370,7 +2418,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8005f03d99082dfe",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Alba Iulia, Arad, Bacău, Baia Mare, Bistrița, Brașov, Brăila, București, Cluj-Napoca, Constanța, Mediaș, Oradea, Piatra Neamț, Satu-Mare, Târgu Mureș, Timișoara, Turda, Iași, Sibiu",
       "notified_profiles": [
         "ana"
@@ -2407,7 +2455,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "822bdff81b6dfaa6",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Bucharest, 11-15 TIPOGRAFILOR S, ro",
       "notified_profiles": [
         "ana"
@@ -2441,7 +2489,7 @@
       "excerpt": "",
       "first_seen_at": "2027-01-01T11:01:20Z",
       "id": "82fadfd05303395b",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "București",
       "notified_profiles": [
         "ana",
@@ -2602,7 +2650,7 @@
       "excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABO",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8900dedd9b5d40a8",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Remote, EMEA",
       "notified_profiles": [
         "ana"
@@ -2636,7 +2684,7 @@
       "excerpt": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities. ROLE SUMMARY Sophos is a global leader in cybersecurity, protecting organizations of all sizes from advanced cyber threats. The Office",
       "first_seen_at": "2026-12-26T09:21:03Z",
       "id": "8b5d355fd13cc948",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Bucharest, Romania",
       "notified_profiles": [
         "ana"
@@ -2832,10 +2880,10 @@
     },
     "95619c2eaf722b04": {
       "company": "Orion Innovation",
-      "excerpt": "...cloud resource utilization. Role Overview As part of the support center for our Partner's EU Customers, we are seeking the most... ...major telecom Customers. Telecom experience is essential because it provides a foundation for understanding the technical components...",
+      "excerpt": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, an",
       "first_seen_at": "2026-12-25T21:32:22Z",
       "id": "95619c2eaf722b04",
-      "last_seen_at": "2027-01-01T01:20:57Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Bucureşti",
       "notified_profiles": [
         "personal",
@@ -2847,29 +2895,32 @@
           "badges": [],
           "match_reason": "city_match",
           "matched_keywords": [
-            "support engineer"
+            "support engineer",
+            "troubleshooting"
           ],
           "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "score": 71
         },
         "personal": {
           "badges": [],
           "match_reason": "city_match",
           "matched_keywords": [
-            "support engineer"
+            "support engineer",
+            "troubleshooting"
           ],
           "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "score": 71
         }
       },
       "salary": null,
       "source": "jooble.org",
       "sources": [
-        "jooble.org"
+        "jooble.org",
+        "jsearch:LinkedIn"
       ],
       "tags": [],
       "title": "206107 - Support Engineer",
@@ -3057,7 +3108,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "a41365983c72d3c1",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "București",
       "notified_profiles": [
         "personal",
@@ -3353,7 +3404,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and I",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ae7aea9c4fd76e7f",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -3455,7 +3506,7 @@
       "excerpt": "<h2>&nbsp;</h2> <h2>About the job</h2> <p>The world’s most critical--and at risk--business applications have been neglected for far too long. Onapsis eliminates this blind spot by providing cybersecurity solutions dedicated to business-critical applications. Whether running on pr",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "afefa34356aa6bb2",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Bucharest, Bucharest, Romania",
       "notified_profiles": [
         "personal",
@@ -3544,7 +3595,7 @@
       "excerpt": "clouddevops | DevOps | Senior | Python AWS Docker Cloud Linux Airflow AWS Ansible CI/CD Cloud Confluence DevOps Docker EC2 JIRA Kubernetes Linux Perl Python Terraform English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "b2ccc944cf456c7f",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "NJ, US, Romania",
       "notified_profiles": [
         "personal",
@@ -3654,7 +3705,7 @@
       "excerpt": "",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "b973e287e2dd23e7",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "București",
       "notified_profiles": [
         "personal",
@@ -3702,7 +3753,7 @@
       "excerpt": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 S",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "bb38ba25cf3e0155",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Worldwide",
       "notified_profiles": [
         "personal",
@@ -4097,7 +4148,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "c88b801fc21a4ee2",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -4706,7 +4757,7 @@
       "excerpt": "support | Support | Regular | API PHP CSS HTML5 Linux Support JavaScript Linux Marketing MongoDB PHP Web Vue API CSS HTML5 English",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "f25f07932e65ba53",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Bucuresti, Romania",
       "notified_profiles": [
         "personal",
@@ -5007,7 +5058,7 @@
       "excerpt": "<p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and Io",
       "first_seen_at": "2026-12-25T20:43:01Z",
       "id": "ff2d33c4e7756864",
-      "last_seen_at": "2027-01-01T11:01:20Z",
+      "last_seen_at": "2027-01-01T12:21:24Z",
       "location": "Home based - Worldwide",
       "notified_profiles": [
         "personal",
@@ -5053,9 +5104,9 @@
       "workmode": "remote"
     }
   },
-  "last_scan_at": "2027-01-01T11:01:21Z",
+  "last_scan_at": "2027-01-01T12:21:26Z",
   "source_last_run": {
-    "jsearch": "2027-01-01T04:01:23Z"
+    "jsearch": "2027-01-01T12:21:16Z"
   },
   "version": 1
 }

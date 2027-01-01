@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T11:01:21Z",
-  "total_jobs": 117,
+  "generated_at": "2027-01-01T12:21:26Z",
+  "total_jobs": 118,
   "profiles": [
     {
       "id": "ana",
@@ -84,10 +84,10 @@
       "errors": 10
     },
     {
-      "name": "jsearch (Google Jobs)",
+      "name": "jsearch (openwebninja:v2)",
       "kind": "optional_api",
-      "status": "throttled (runs every 8h)",
-      "fetched": 0,
+      "status": "ok",
+      "fetched": 16,
       "errors": 0
     },
     {
@@ -124,6 +124,49 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5a844f00b0b0edc8",
+      "title": "Support Engineer - Oracle Health (evening shift)",
+      "company": "Oracle",
+      "location": "Bucharest, Bucharest, Romania",
+      "workmode": "unknown",
+      "url": "https://ro.linkedin.com/jobs/view/support-engineer-oracle-health-evening-shift-at-oracle-4505330276",
+      "source": "jsearch:LinkedIn",
+      "sources": [
+        "jsearch:LinkedIn"
+      ],
+      "posted_at": "2026-12-31T12:00:00.000Z",
+      "first_seen_at": "2027-01-01T12:21:24Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Job Description Performs configuration tasks for customers using assigned Oracle Health products and troubleshoots configuration and product issues. Serves as a point of contact for customers, responding to inquiries by phone and through electronic channels. Works with more exper",
+      "profiles": {
+        "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
     {
       "id": "82fadfd05303395b",
       "title": "Data Center Technician",
@@ -2924,6 +2967,50 @@
       }
     },
     {
+      "id": "95619c2eaf722b04",
+      "title": "206107 - Support Engineer",
+      "company": "Orion Innovation",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/-1428075139816154295?aq=4507615508648659044&brelb=100&bscr=86.123764&cid=153&ckey=IT+Support&elckey=5889739632521026536&jobAge=663&p=1&pos=11&rgn=9&scr=86.123764",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org",
+        "jsearch:LinkedIn"
+      ],
+      "posted_at": "2026-11-28T08:31:53.0968934+00:00",
+      "first_seen_at": "2026-12-25T21:32:22Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, an",
+      "profiles": {
+        "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
       "id": "af3a85bf07f23abd",
       "title": "IT Support Specialist (m/f/d)",
       "company": "GOPA",
@@ -3422,47 +3509,6 @@
           "match_reason": "city_match",
           "matched_keywords": [
             "technical support"
-          ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
-        }
-      }
-    },
-    {
-      "id": "95619c2eaf722b04",
-      "title": "206107 - Support Engineer",
-      "company": "Orion Innovation",
-      "location": "Bucureşti",
-      "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/-1428075139816154295?aq=4507615508648659044&brelb=100&bscr=86.123764&cid=153&ckey=IT+Support&elckey=5889739632521026536&jobAge=663&p=1&pos=11&rgn=9&scr=86.123764",
-      "source": "jooble.org",
-      "sources": [
-        "jooble.org"
-      ],
-      "posted_at": "2026-11-28T08:31:53.0968934+00:00",
-      "first_seen_at": "2026-12-25T21:32:22Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "...cloud resource utilization. Role Overview As part of the support center for our Partner's EU Customers, we are seeking the most... ...major telecom Customers. Telecom experience is essential because it provides a foundation for understanding the technical components...",
-      "profiles": {
-        "ana": {
-          "badges": [],
-          "match_reason": "city_match",
-          "matched_keywords": [
-            "support engineer"
-          ],
-          "role_group_emoji": "🛠️",
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "score": 65
-        },
-        "personal": {
-          "badges": [],
-          "match_reason": "city_match",
-          "matched_keywords": [
-            "support engineer"
           ],
           "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
