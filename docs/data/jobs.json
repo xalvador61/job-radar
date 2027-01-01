@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T04:01:34Z",
-  "total_jobs": 116,
+  "generated_at": "2027-01-01T11:01:21Z",
+  "total_jobs": 117,
   "profiles": [
     {
       "id": "ana",
@@ -84,10 +84,10 @@
       "errors": 10
     },
     {
-      "name": "jsearch (openwebninja:v2)",
+      "name": "jsearch (Google Jobs)",
       "kind": "optional_api",
-      "status": "ok",
-      "fetched": 20,
+      "status": "throttled (runs every 8h)",
+      "fetched": 0,
       "errors": 0
     },
     {
@@ -124,6 +124,47 @@
     }
   ],
   "jobs": [
+    {
+      "id": "82fadfd05303395b",
+      "title": "Data Center Technician",
+      "company": "Gts Telecom Srl",
+      "location": "București",
+      "workmode": "on-site",
+      "url": "https://www.gts.ro/ro/jobs/data-center-technician",
+      "source": "peviitor.ro",
+      "sources": [
+        "peviitor.ro"
+      ],
+      "posted_at": "2027-01-01T10:51:25.966Z",
+      "first_seen_at": "2027-01-01T11:01:20Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "",
+      "profiles": {
+        "ana": {
+          "score": 75,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 93,
+          "role_group_id": "datacenter",
+          "role_group_label": "Data Center & Infra Ops",
+          "role_group_emoji": "🏢",
+          "badges": [],
+          "matched_keywords": [
+            "data center"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
     {
       "id": "a1e9210948847178",
       "title": "Technical Support with Spanish",
@@ -1110,32 +1151,32 @@
       "excerpt": "Company Description Bontropdt EU is a multinational technology service provider specializing in digital intelligence operations for global clients. With service centers across Greater China, Europe, the Middle East, the Americas, and Southeast Asia, the company delivers integrate",
       "profiles": {
         "ana": {
-          "score": 83,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "service desk",
             "ticketing",
             "troubleshooting",
             "itil"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 82,
+          "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
+          "score": 83
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "service desk",
             "troubleshooting",
             "itil",
             "ticketing"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 82
         }
       }
     },
@@ -1157,30 +1198,30 @@
       "excerpt": "Main responsibilities: 1. Provide user support and resolve common desktop issues encountered by users during usage. 2. Assist in writing and updating desktop operation manuals to ensure their accuracy. 3. Cooperate with other IT teams on related work involving desktop devices. Jo",
       "profiles": {
         "ana": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "desktop support",
             "support engineer",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
         },
         "personal": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "desktop support",
             "support engineer",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 71
         }
       }
     },
@@ -2489,30 +2530,30 @@
       "excerpt": "Job Description The Technical Support Analyst is responsible for 1st level support for Oracle Hospitality OPERA product suite (OPERA PMS, OXI, OWS, S&C, Reporting & Analytics) and associated hotel interfaces. Oracle Hospitality is looking for talented professionals, this is your",
       "profiles": {
         "ana": {
-          "score": 81,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "excel",
             "troubleshooting"
           ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 78,
+          "role_group_emoji": "🛠️",
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
+          "score": 81
+        },
+        "personal": {
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "support analyst",
             "troubleshooting",
             "vmware"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "🛠️",
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "score": 78
         }
       }
     },
