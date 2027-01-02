@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:01:22Z",
+  "generated_at": "2027-01-02T13:21:07Z",
   "total_jobs": 124,
   "profiles": [
     {
@@ -45,7 +45,7 @@
       "name": "peviitor.ro",
       "kind": "public_api",
       "status": "ok",
-      "fetched": 118,
+      "fetched": 119,
       "errors": 1
     },
     {
@@ -94,7 +94,7 @@
       "name": "ATS (greenhouse)",
       "kind": "ats",
       "status": "ok",
-      "fetched": 3749,
+      "fetched": 3754,
       "companies": 17,
       "errors": 0
     },
@@ -118,9 +118,9 @@
       "name": "ATS (workday)",
       "kind": "ats",
       "status": "partial",
-      "fetched": 105,
+      "fetched": 65,
       "companies": 6,
-      "errors": 3
+      "errors": 4
     }
   ],
   "jobs": [
@@ -2457,15 +2457,15 @@
       "excerpt": "",
       "profiles": {
         "ana": {
-          "score": 70,
-          "role_group_id": "admin_work",
-          "role_group_label": "Admin & Operations",
-          "role_group_emoji": "📋",
           "badges": [],
+          "match_reason": "city_match",
           "matched_keywords": [
             "front desk"
           ],
-          "match_reason": "city_match"
+          "role_group_emoji": "📋",
+          "role_group_id": "admin_work",
+          "role_group_label": "Admin & Operations",
+          "score": 70
         }
       }
     },
@@ -4615,7 +4615,8 @@
       "url": "https://jobs.ashbyhq.com/supabase/c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
       "source": "ashby:supabase",
       "sources": [
-        "ashby:supabase"
+        "ashby:supabase",
+        "jobicy.com"
       ],
       "posted_at": "2025-05-30T20:36:32.528+00:00",
       "first_seen_at": "2026-12-25T20:43:01Z",
