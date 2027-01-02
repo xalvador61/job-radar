@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:01:33Z",
+  "generated_at": "2027-01-02T00:21:10Z",
   "total_jobs": 124,
   "profiles": [
     {
@@ -118,9 +118,9 @@
       "name": "ATS (workday)",
       "kind": "ats",
       "status": "partial",
-      "fetched": 65,
+      "fetched": 74,
       "companies": 6,
-      "errors": 4
+      "errors": 2
     }
   ],
   "jobs": [
@@ -151,49 +151,6 @@
             "front desk",
             "excel",
             "data entry"
-          ],
-          "match_reason": "city_match"
-        }
-      }
-    },
-    {
-      "id": "a3f2fb9fde99277a",
-      "title": "Support Engineer - Oracle Health (evening shift) - Oracle",
-      "company": "Top Jobs Romania",
-      "location": "Bucureşti",
-      "workmode": "unknown",
-      "url": "https://ro.jooble.org/desc/3107386019097878605?aq=5493706781817626999&brelb=115&bscr=109.55979&cid=153&ckey=IT+Support&elckey=9138526093597864956&jobAge=26&p=1&pos=3&rgn=9&scr=109.55979",
-      "source": "jooble.org",
-      "sources": [
-        "jooble.org"
-      ],
-      "posted_at": "2027-01-01T00:00:00.0000000",
-      "first_seen_at": "2027-01-02T00:01:26Z",
-      "salary": null,
-      "tags": [],
-      "excerpt": "...channels. Works with more experienced peers to report and help resolve product design, reliability, and maintenance issues. Maintains service request and product documentation and learns to create knowledge base articles and troubleshooting guides. Assists internal teams...",
-      "profiles": {
-        "ana": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
-          "badges": [],
-          "matched_keywords": [
-            "support engineer",
-            "troubleshooting"
-          ],
-          "match_reason": "city_match"
-        },
-        "personal": {
-          "score": 71,
-          "role_group_id": "it_support",
-          "role_group_label": "IT Support & Service Desk",
-          "role_group_emoji": "🛠️",
-          "badges": [],
-          "matched_keywords": [
-            "support engineer",
-            "troubleshooting"
           ],
           "match_reason": "city_match"
         }
@@ -237,6 +194,49 @@
           "matched_keywords": [
             "technical support",
             "itil"
+          ],
+          "match_reason": "city_match"
+        }
+      }
+    },
+    {
+      "id": "a3f2fb9fde99277a",
+      "title": "Support Engineer - Oracle Health (evening shift) - Oracle",
+      "company": "Top Jobs Romania",
+      "location": "Bucureşti",
+      "workmode": "unknown",
+      "url": "https://ro.jooble.org/desc/3107386019097878605?aq=5493706781817626999&brelb=115&bscr=109.55979&cid=153&ckey=IT+Support&elckey=9138526093597864956&jobAge=26&p=1&pos=3&rgn=9&scr=109.55979",
+      "source": "jooble.org",
+      "sources": [
+        "jooble.org"
+      ],
+      "posted_at": "2027-01-01T00:00:00.0000000",
+      "first_seen_at": "2027-01-02T00:01:26Z",
+      "salary": null,
+      "tags": [],
+      "excerpt": "...channels. Works with more experienced peers to report and help resolve product design, reliability, and maintenance issues. Maintains service request and product documentation and learns to create knowledge base articles and troubleshooting guides. Assists internal teams...",
+      "profiles": {
+        "ana": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "troubleshooting"
+          ],
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 71,
+          "role_group_id": "it_support",
+          "role_group_label": "IT Support & Service Desk",
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "support engineer",
+            "troubleshooting"
           ],
           "match_reason": "city_match"
         }
@@ -4540,26 +4540,26 @@
       "excerpt": "R31469",
       "profiles": {
         "ana": {
-          "badges": [],
-          "match_reason": "city_match",
-          "matched_keywords": [
-            "it asset management"
-          ],
-          "role_group_emoji": "📋",
+          "score": 70,
           "role_group_id": "admin_work",
           "role_group_label": "Admin & Operations",
-          "score": 70
-        },
-        "personal": {
+          "role_group_emoji": "📋",
           "badges": [],
-          "match_reason": "city_match",
           "matched_keywords": [
             "it asset management"
           ],
-          "role_group_emoji": "🛠️",
+          "match_reason": "city_match"
+        },
+        "personal": {
+          "score": 65,
           "role_group_id": "it_support",
           "role_group_label": "IT Support & Service Desk",
-          "score": 65
+          "role_group_emoji": "🛠️",
+          "badges": [],
+          "matched_keywords": [
+            "it asset management"
+          ],
+          "match_reason": "city_match"
         }
       }
     },
